@@ -37,7 +37,9 @@ def resolve(c):
     if f == "url":
         return c["ref"], c.get("lic", "?"), "?", c.get("titulo")
 def main(lista, out):
-    os.makedirs(out, exist_ok=True); C = json.load(open(lista)); led = []; thumbs = []
+    os.makedirs(out, exist_ok=True); C = json.load(open(lista))
+    if isinstance(C, dict): C = json.load(open(C.get("lista", "voz/candidatas.json")))
+    led = []; thumbs = []
     for n, c in enumerate(C, 1):
         row = {"n": n, **c}
         try:
