@@ -11,8 +11,8 @@ al = json.load(open(R / "voz/alinhamento.json")); gw = [w for w in global_words(
 OVK = ("dissolve", "flare", "mist")
 PLANOS = [
  ("LOC-MARMORTO", "E agora a pergunta que a história deixa: por quê?", [.30,.40,.90], [.55,.45,.65], {"haze": 0.10}, "dissolve"),
- ("LOC-HOMEM-CAVALO", "O pecado de Sodoma costuma ser resumido de um jeito só.", [.55,.30,.90], [.70,.33,.70], {"haze": 0.08}, "mist"),
- ("LOC-HOMEM-CAVALO", "A Bíblia, em mais de um livro, aponta mais de um aspecto.", [.70,.33,.70], [.45,.35,.58], {"haze": 0.08}, "cut"),
+ ("LOC-HOMEM-CAVALO", "O pecado de Sodoma costuma ser resumido de um jeito só.", [.15,.72,.85], [.25,.76,.62], {"haze": 0.08}, "mist"),
+ ("LOC-HOMEM-CAVALO", "A Bíblia, em mais de um livro, aponta mais de um aspecto.", [.25,.76,.62], [.20,.76,.58], {"haze": 0.08}, "cut"),
  ("EZEQUIEL", "Séculos depois, o profeta Ezequiel escreve, em nome de Deus:", [.52,.28,.95], [.58,.28,.70], {"rays": 0.12}, "flare"),
  ("BASSANO-FARTURA", "a culpa de Sodoma foi soberba, fartura e tranquilidade,", [.30,.45,.90], [.45,.50,.62], {"haze": 0.06}, "dissolve"),
  ("WALDMULLER-POBRES", "sem estender a mão ao pobre e ao necessitado.", [.50,.40,.90], [.55,.30,.62], {"haze": 0.06}, "dissolve"),
