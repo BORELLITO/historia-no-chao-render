@@ -11,10 +11,12 @@ FACES = {
  "MULHER-OLHA": [(.50,.41)],
  "LO-FUGA": [(.14,.19),(.28,.17),(.42,.17)],
  "EZEQUIEL": [(.35,.20),(.14,.17)],
+ "ALDEGREVER-LAZARO": [(.12,.27),(.35,.21),(.52,.22),(.62,.20)],
+ "FUGA-V42": [(.44,.44),(.63,.43),(.76,.43)],
  "BASSANO-FARTURA": [(.25,.42),(.39,.55),(.50,.48),(.64,.36),(.74,.37),(.82,.37)],
  "WALDMULLER-POBRES": [(.33,.34),(.46,.37),(.66,.27),(.75,.30),(.86,.27),(.15,.44)],
 }
-PAISAGEM = {"NOITE-RUA", "MARTIN-LITO", "ROBERTS-VALE", "ROBERTS-LUA", "ROBERTS-JORDAO", "ROBERTS-ACAMPAMENTO", "CAFARNAUM-RUINA", "MERCADO-COTIDIANO", "COLHEITA-COTIDIANO", "ARADO-COTIDIANO", "GALLE-MULTIDAO", "BLOCKLANDT-LO"}  # os dois ultimos: mesmas cameras ja aprovadas (b3, b4b)
+PAISAGEM = {"NOITE-RUA","MARTIN-LITO","CAFARNAUM-RUINA","MERCADO-COTIDIANO","COLHEITA-COTIDIANO","ARADO-COTIDIANO","LOC-MARMORTO","LOC-HOMEM-CAVALO","TURNER-RUINAS","BLES-FOGO","COROT-SODOMA","MARTIN-MEZZOTINTA","LOC-CARVALHO","LOC-HEBRON","WEST-FUGA"}  # os dois ultimos: mesmas cameras ja aprovadas (b3, b4b)
 def janela(size, box, cam):
     W, H = size; x0, y0, x1, y1 = box[0]*W, box[1]*H, box[2]*W, box[3]*H; bw, bh = x1-x0, y1-y0
     cx, cy, wf = cam; w = wf*bw; h = w*9/16
