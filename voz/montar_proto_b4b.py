@@ -12,7 +12,7 @@ OVK = ("dissolve", "flare", "mist")
 PLANOS = [
  ("ROBERTS-JORDAO", "E a conversa termina. O relato não diz por que Abraão parou no dez.", [.30, .55, .95], [.68, .50, .60], {"haze": 0.10, "rays": 0.08}, "dissolve"),
  ("ROBERTS-ACAMPAMENTO", "Só diz que o Senhor se retira, e Abraão volta para o seu lugar.", [.70, .55, .95], [.38, .60, .60], {"haze": 0.10}, "dissolve"),
- ("BLOCKLANDT-LO", "Em Sodoma morava Ló, sobrinho dele. O texto não diz que era em Ló que Abraão pensava. Mas é difícil não se perguntar.", [.55, .45, .95], [.30, .45, .60], {"bloom": 0.3, "haze": 0.06}, "mist"),
+ ("BLOCKLANDT-LO", "Em Sodoma morava Ló, sobrinho dele. O texto não diz que era em Ló que Abraão pensava. Mas é difícil não se perguntar.", [.62, .21, .62], [.28, .22, .58], {"bloom": 0.3, "haze": 0.06}, "mist"),
 ]
 GRADE = {"sat": 0.62, "warm": 1.0, "contrast": 1.14}
 TONE = {"sh": [0.07, 0.10, 0.17], "hi": [1.0, 0.86, 0.62], "m": 0.42}  # sombras azul-petroleo profundo, luzes ambar: UMA assinatura para todas as chapas
