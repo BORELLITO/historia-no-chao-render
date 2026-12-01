@@ -1,0 +1,67 @@
+name: HNC prototipo bloco 2 (publico)
+# Prototipo de 30 s do bloco 1 (T1): voz real + direcao revisada + som. ARTE PROVISORIA (dominio publico). Nao gasta credito, nao publica.
+# Resultado: mp4 960x540 na branch orfa "proto-b2" (nao e merge nem publicacao).
+on:
+  push:
+    branches: ["main"]
+    paths: ["run/proto_b2.json"]
+permissions:
+  contents: write
+concurrency:
+  group: hnc-proto-b2
+  cancel-in-progress: false
+jobs:
+  proto:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python -m pip install --disable-pip-version-check -q pillow numpy imageio-ffmpeg opencv-python-headless
+      - run: python -m pip install --disable-pip-version-check -q torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install --disable-pip-version-check -q transformers
+      - name: Monta shots e manifesto
+        run: python voz/montar_proto_b2.py | tee /tmp/montagem.log
+      - name: Busca obras (licenca conferida pela API de cada acervo)
+        run: mkdir -p hnc/quarentena && python voz/baixar_proto.py voz/proto_b2_obras.json
+      - name: Trilha Mixkit Drawing the Sky (licenca conferida na pagina)
+        run: python voz/musica_mixkit.py drawing-the-sky
+      - name: Converte formatos
+        run: |
+          cd hnc && python - <<'PY'
+          import glob, os
+          from PIL import Image
+          Image.MAX_IMAGE_PIXELS = None
+          for f in glob.glob("quarentena/*"):
+              b, e = os.path.splitext(f)
+              if e.lower() in (".png", ".jpeg", ".tif", ".tiff"):
+                  Image.open(f).convert("RGB").save(b + ".jpg", quality=92); os.remove(f)
+              elif e == ".jpg":
+                  im = Image.open(f)
+                  if max(im.size) > 4200:
+                      im = im.convert("RGB"); r = 4200 / max(im.size); im.resize((int(im.width * r), int(im.height * r)), Image.LANCZOS).save(f, quality=92)
+          PY
+      - name: Render
+        run: set -o pipefail; python hnc/engine_d.py hnc/shots_proto_b2.json /tmp/video_mudo.mp4 preview 2>&1 | grep -v "^[A-Za-z0-9+/=]\{200,\}" | tail -40
+      - name: Audio e mux
+        run: |
+          D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/video_mudo.mp4)
+          ls -l hnc/quarentena | grep MUS || true
+          MAIN=hnc/quarentena/MUS-MK-drawing-the-sky.mp3; [ -f "$MAIN" ] || { echo "ERRO: trilha Drawing the Sky ausente"; exit 1; }
+          python voz/audio_proto_b2.py /tmp/som.wav hnc/quarentena "$D" "$MAIN"
+          ffmpeg -y -loglevel error -i /tmp/video_mudo.mp4 -i /tmp/som.wav -c:v libx264 -crf 24 -preset medium -pix_fmt yuv420p -c:a aac -b:a 160k -shortest -movflags +faststart /tmp/HNC_EP01_PROTO_B2_v1.mp4
+          ls -l /tmp/*.mp4 hnc/ledger_obras.json || true
+          ffprobe -v error -show_entries format=duration,size -of default=nw=1 /tmp/HNC_EP01_PROTO_B2_v1.mp4
+      - name: Publica na branch proto-b2 e consome gatilho
+        run: |
+          mkdir /tmp/pv && cp /tmp/HNC_EP01_PROTO_B2_v1.mp4 hnc/ledger_obras.json /tmp/ledger_musica.json /tmp/video_mudo.mp4.sheet.jpg hnc/shots_proto_b2.json /tmp/montagem.log /tmp/pv/ 2>/dev/null || true
+          cp hnc/ledger.json /tmp/pv/ 2>/dev/null || true
+          git config user.name "hnc-proto"; git config user.email "hnc-proto@users.noreply.github.com"
+          git checkout -q --orphan proto-b2; git rm -rfq . ; cp -r /tmp/pv/. .
+          git add -A; git commit -q -m "HNC EP01: prototipo bloco 2 (arte provisoria, nao aprovada)"
+          git push -q -f origin proto-b2
+          git checkout -q -f main 2>/dev/null || git checkout -q -f ${{ github.sha }}
+          git rm -q run/proto_b2.json && git commit -q -m "HNC EP01: prototipo gerado (gatilho consumido)" && for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
