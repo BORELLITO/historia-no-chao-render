@@ -3,8 +3,8 @@ Vento e drone sao SINTETIZADOS aqui (ffmpeg), sem licenca de terceiros. Uso: pyt
 import subprocess, sys
 from pathlib import Path
 R = Path(__file__).resolve().parent.parent
-saida, qdir, DUR = sys.argv[1], Path(sys.argv[2]), float(sys.argv[3])
-voz = str(R / "voz/orig/T1.mp3"); bach = qdir / "MUS-P8.ogg"
+saida, qdir, DUR = sys.argv[1], Path(sys.argv[2]), float(sys.argv[3]); MUS = sys.argv[4] if len(sys.argv) > 4 else str(Path(sys.argv[2]) / "MUS-P8.ogg")
+voz = str(R / "voz/orig/T1.mp3"); bach = Path(MUS)
 dip = "clip((t-19.4)/0.9,0,1)*clip((24.6-t)/0.9,0,1)"  # silencio desenhado: "sentiu ... viu"
 f = [
  f"[0:a]aformat=sample_rates=44100:channel_layouts=stereo,loudnorm=I=-18:TP=-2,apad=whole_dur={DUR},atrim=0:{DUR},asplit[v1][v2]",
@@ -16,10 +16,10 @@ f = [
 ]
 ins = ["-i", voz]
 if bach.exists():
-    ins += ["-ss", "30", "-i", str(bach)]
-    f.append(f"[1:a]aformat=sample_rates=44100:channel_layouts=stereo,atrim=0:{DUR - 11.0},asetpts=PTS-STARTPTS,loudnorm=I=-36:TP=-6:LRA=7,"
-             f"afade=t=in:d=3,afade=t=out:st={DUR - 11.0 - 4}:d=4,adelay=11000|11000,apad=whole_dur={DUR}[mus]")
-    f.append("[mus][v1]sidechaincompress=threshold=0.02:ratio=5:attack=60:release=900[md]")
+    ins += ["-ss", "0", "-i", str(bach)]
+    f.append(f"[1:a]aformat=sample_rates=44100:channel_layouts=stereo,aloop=loop=-1:size=2e9,atrim=0:{DUR},asetpts=PTS-STARTPTS,loudnorm=I=-24:TP=-3:LRA=7,"
+             f"volume='0.55+0.45*clip((t-9)/4,0,1)':eval=frame,afade=t=in:d=2,afade=t=out:st={DUR - 4}:d=4[mus]")
+    f.append("[mus][v1]sidechaincompress=threshold=0.03:ratio=3:attack=80:release=1200[md]")
     f.append("[v2][md][wind][drone]amix=inputs=4:normalize=0,alimiter=limit=0.9[o]")
 else:
     print("SEM BACH: sem trilha (arquivo ausente)")

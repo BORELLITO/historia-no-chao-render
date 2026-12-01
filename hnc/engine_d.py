@@ -54,13 +54,13 @@ def cap_masks(text, ref=None, center=False):
     if not CAPV2:
         big = Image.new("L", (W * 2, H * 2), 0); d = ImageDraw.Draw(big); w = d.textlength(text, font=FTBIG); x = (W * 2 - w) / 2; y = H * 2 - int(164 * SC); d.text((x, y), text, font=FTBIG, fill=255)
         mf = max(3, int(9 * SC) | 1); ol = big.filter(ImageFilter.MaxFilter(mf)).filter(ImageFilter.GaussianBlur(2 * SC)); return f_(big), np.clip(f_(ol) * 1.4, 0, 1), None
-    big = Image.new("L", (W * 2, H * 2), 0); d = ImageDraw.Draw(big); fs = int(92 * SC); ft, fname = _font(fs); maxw = W * 2 * 0.78; lines = []; cur = ""
+    big = Image.new("L", (W * 2, H * 2), 0); d = ImageDraw.Draw(big); fs = int(cfg.get("cap_px", 92) * SC); ft, fname = _font(fs); maxw = W * 2 * 0.78; lines = []; cur = ""; CH = cfg.get("cap_chars", 999)
     for wd in text.split():
         t = (cur + " " + wd).strip()
-        if d.textlength(t, font=ft) <= maxw or not cur: cur = t
+        if (d.textlength(t, font=ft) <= maxw and len(t) <= CH) or not cur: cur = t
         else: lines.append(cur); cur = wd
     if cur: lines.append(cur)
-    lh = int(fs * 1.3); top = (int(H * 2 * 0.635) - lh * len(lines) // 2) if center == 'mid_low' else ((H * 2 - lh * len(lines)) // 2 if center else H * 2 - int(190 * SC) - lh * len(lines))
+    lh = int(fs * 1.3); top = (int(H * 2 * 0.635) - lh * len(lines) // 2) if center == 'mid_low' else ((H * 2 - lh * len(lines)) // 2 if center else H * 2 - int(cfg.get("cap_bottom", 190) * SC) - lh * len(lines))
     wl = []; tot = sum(len(w_) + 1 for w_ in text.split()) or 1; acc = 0
     for n, ln in enumerate(lines):
         x0 = (W * 2 - d.textlength(ln, font=ft)) / 2; y0 = top + n * lh; d.text((x0, y0), ln, font=ft, fill=255); pre = ""
@@ -70,7 +70,7 @@ def cap_masks(text, ref=None, center=False):
     if ref:
         fr_, _ = _font(int(56 * SC)); d.text((W * 2 - int(120 * SC) - d.textlength(ref, font=fr_), int(100 * SC)), ref, font=fr_, fill=255)
     ol = big.filter(ImageFilter.MaxFilter(max(3, int(11 * SC) | 1))).filter(ImageFilter.GaussianBlur(5 * SC)); return f_(big), np.clip(f_(ol) * 1.7, 0, 1), wl
-_by = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]; BAND = (0.55 * np.clip((_by - 0.60) / 0.40, 0, 1) ** 1.6).astype(np.float32)
+_by = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]; BAND = (0.50 * np.clip((_by - 0.74) / 0.26, 0, 1) ** 1.4).astype(np.float32)
 MIDBAND = (0.42 * np.exp(-(((_by - 0.635) / 0.14) ** 2))).astype(np.float32)  # faixa suave atras da legenda centralizada (um pouco abaixo do meio)
 def cap_al(i, F):
     if not CAPV2: return min(1, i / 14, (F - 1 - i) / 14)
@@ -124,6 +124,10 @@ class Prep:
                 w1 = np.clip((dist - 0.12) / 0.18, 0, 1); w2 = np.clip((dist - 0.30) / 0.25, 0, 1); a = a * (1 - w1) + b1 * w1; a = a * (1 - w2) + b2 * w2
             else: a = a.copy()
             g = cv2.cvtColor(a, GRAY)[..., None]; a = g + (a - g) * sat; a = np.clip((a - 0.5) * con + 0.5 + 0.02, 0, 1); a[..., 0] *= 1.0 + 0.06 * warm; a[..., 2] *= 1.0 - 0.10 * warm
+            tn = fx.get("tone")
+            if tn:
+                lm = np.clip(cv2.cvtColor(np.ascontiguousarray(a, dtype=np.float32), GRAY), 0, 1)[..., None]; lm = lm * lm * (3 - 2 * lm)
+                S_ = np.array(tn["sh"], np.float32); H_ = np.array(tn["hi"], np.float32); a = a * (1 - tn["m"]) + (S_ + (H_ - S_) * lm) * tn["m"]
             if bl: hi = np.clip(a - 0.70, 0, 1); a = a + blur(hi, 16 * SC * k) * bl * WARMC
             if ry:
                 hi2 = np.clip(cv2.cvtColor(np.ascontiguousarray(a, dtype=np.float32), GRAY) - 0.78, 0, 1).astype(np.float32); ys, xs = np.nonzero(hi2[::4, ::4] > 0.05)

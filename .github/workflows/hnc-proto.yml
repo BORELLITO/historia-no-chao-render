@@ -29,6 +29,8 @@ jobs:
         run: |
           cd hnc && python hnc_fetch.py --manifest manifest_proto_b1.json --mode fetch || true
           ls -l quarentena
+      - name: Trilhas Mixkit (Mixkit License; marcador conferido; 4 arquivos)
+        run: python voz/musica_mixkit.py silent-descent the-farewell vastness drawing-the-sky || true
       - name: Converte formatos
         run: |
           cd hnc && python - <<'PY'
@@ -49,13 +51,18 @@ jobs:
       - name: Audio e mux
         run: |
           D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/video_mudo.mp4)
-          python voz/audio_proto_b1.py /tmp/som.wav hnc/quarentena "$D"
-          ffmpeg -y -loglevel error -i /tmp/video_mudo.mp4 -i /tmp/som.wav -c:v libx264 -crf 24 -preset medium -pix_fmt yuv420p -c:a aac -b:a 160k -shortest -movflags +faststart /tmp/HNC_EP01_PROTO_B1.mp4
-          ls -l /tmp/HNC_EP01_PROTO_B1.mp4; ffprobe -v error -show_entries format=duration,size -of default=nw=1 /tmp/HNC_EP01_PROTO_B1.mp4
-          ls hnc/quarentena | grep -c MUS-P8 || echo "SEM TRILHA"
+          ls -l hnc/quarentena | grep MUS || true
+          MAIN=hnc/quarentena/MUS-MK-silent-descent.mp3; [ -f "$MAIN" ] || MAIN=hnc/quarentena/MUS-P8.ogg
+          python voz/audio_proto_b1.py /tmp/som.wav hnc/quarentena "$D" "$MAIN"
+          ffmpeg -y -loglevel error -i /tmp/video_mudo.mp4 -i /tmp/som.wav -c:v libx264 -crf 24 -preset medium -pix_fmt yuv420p -c:a aac -b:a 160k -shortest -movflags +faststart /tmp/HNC_EP01_PROTO_B1_v2.mp4
+          for t in the-farewell vastness drawing-the-sky; do
+            f=hnc/quarentena/MUS-MK-$t.mp3; [ -f "$f" ] && python voz/audio_proto_b1.py /tmp/alt_$t.wav hnc/quarentena "$D" "$f" && ffmpeg -y -loglevel error -i /tmp/alt_$t.wav -b:a 160k /tmp/OPCAO_$t.mp3
+          done
+          ls -l /tmp/*.mp4 /tmp/OPCAO_*.mp3 || true
+          ffprobe -v error -show_entries format=duration,size -of default=nw=1 /tmp/HNC_EP01_PROTO_B1_v2.mp4
       - name: Publica na branch proto-b1 e consome gatilho
         run: |
-          mkdir /tmp/pv && cp /tmp/HNC_EP01_PROTO_B1.mp4 /tmp/video_mudo.mp4.sheet.jpg hnc/shots_proto_b1.json /tmp/montagem.log /tmp/pv/ 2>/dev/null || true
+          mkdir /tmp/pv && cp /tmp/HNC_EP01_PROTO_B1_v2.mp4 /tmp/OPCAO_*.mp3 /tmp/ledger_musica.json /tmp/video_mudo.mp4.sheet.jpg hnc/shots_proto_b1.json /tmp/montagem.log /tmp/pv/ 2>/dev/null || true
           cp hnc/ledger.json /tmp/pv/ 2>/dev/null || true
           git config user.name "hnc-proto"; git config user.email "hnc-proto@users.noreply.github.com"
           git checkout -q --orphan proto-b1; git rm -rfq . ; cp -r /tmp/pv/. .

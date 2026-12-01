@@ -5,6 +5,9 @@
  "overlap_s": 0.5,
  "caption_style": "v2",
  "karaoke": true,
+ "cap_px": 60,
+ "cap_chars": 42,
+ "cap_bottom": 150,
  "plates": {
   "DORE-011": {
    "box": [
@@ -22,11 +25,11 @@
     0.99,
     0.99
    ],
-   "sepia": true
+   "sepia": false
   },
   "RB-HEBRON": {
    "box": "auto",
-   "sepia": true
+   "sepia": false
   },
   "RB-MARMORTO-BM": {
    "box": "auto",
@@ -43,7 +46,7 @@
     1.0,
     0.41
    ],
-   "sepia": true
+   "sepia": false
   }
  },
  "shots": [
@@ -112,7 +115,7 @@
      5.48
     ]
    ],
-   "cap_pos": "mid_low",
+   "cap_pos": "bottom",
    "in": "cut",
    "src": "RB-HEBRON",
    "a": [
@@ -127,12 +130,25 @@
    ],
    "fx": {
     "parallax": 12,
-    "bloom": 0.35,
+    "bloom": 0.45,
     "haze": 0.05,
     "grade": {
-     "sat": 0.3,
-     "warm": 1.25,
-     "contrast": 0.95
+     "sat": 0.62,
+     "warm": 1.0,
+     "contrast": 1.14
+    },
+    "tone": {
+     "sh": [
+      0.07,
+      0.1,
+      0.17
+     ],
+     "hi": [
+      1.0,
+      0.86,
+      0.62
+     ],
+     "m": 0.42
     }
    }
   },
@@ -209,7 +225,7 @@
      6.15
     ]
    ],
-   "cap_pos": "mid_low",
+   "cap_pos": "bottom",
    "in": "dissolve",
    "src": "WH-ESCAPE-BODE",
    "a": [
@@ -224,12 +240,25 @@
    ],
    "fx": {
     "parallax": 12,
-    "bloom": 0.35,
+    "bloom": 0.45,
     "haze": 0.1,
     "grade": {
-     "sat": 0.3,
-     "warm": 1.25,
-     "contrast": 0.95
+     "sat": 0.62,
+     "warm": 1.0,
+     "contrast": 1.14
+    },
+    "tone": {
+     "sh": [
+      0.07,
+      0.1,
+      0.17
+     ],
+     "hi": [
+      1.0,
+      0.86,
+      0.62
+     ],
+     "m": 0.42
     },
     "smoke": {
      "t0": 2.16,
@@ -263,7 +292,7 @@
      2.212
     ]
    ],
-   "cap_pos": "mid_low",
+   "cap_pos": "bottom",
    "in": "dissolve",
    "src": "DORE-011",
    "a": [
@@ -278,12 +307,25 @@
    ],
    "fx": {
     "parallax": 12,
-    "bloom": 0.35,
+    "bloom": 0.45,
     "haze": 0.05,
     "grade": {
-     "sat": 0.3,
-     "warm": 1.25,
-     "contrast": 0.95
+     "sat": 0.62,
+     "warm": 1.0,
+     "contrast": 1.14
+    },
+    "tone": {
+     "sh": [
+      0.07,
+      0.1,
+      0.17
+     ],
+     "hi": [
+      1.0,
+      0.86,
+      0.62
+     ],
+     "m": 0.42
     }
    }
   },
@@ -324,7 +366,7 @@
      2.878
     ]
    ],
-   "cap_pos": "mid_low",
+   "cap_pos": "bottom",
    "in": "cut",
    "src": "JM-SODOMA",
    "a": [
@@ -339,12 +381,25 @@
    ],
    "fx": {
     "parallax": 12,
-    "bloom": 0.35,
+    "bloom": 0.45,
     "haze": 0.05,
     "grade": {
-     "sat": 0.3,
-     "warm": 1.25,
-     "contrast": 0.95
+     "sat": 0.62,
+     "warm": 1.0,
+     "contrast": 1.14
+    },
+    "tone": {
+     "sh": [
+      0.07,
+      0.1,
+      0.17
+     ],
+     "hi": [
+      1.0,
+      0.86,
+      0.62
+     ],
+     "m": 0.42
     },
     "embers": 0.5,
     "fire": true
@@ -411,7 +466,7 @@
      4.965
     ]
    ],
-   "cap_pos": "mid_low",
+   "cap_pos": "bottom",
    "in": "dissolve",
    "src": "RB-MARMORTO-BM",
    "a": [
@@ -426,12 +481,25 @@
    ],
    "fx": {
     "parallax": 12,
-    "bloom": 0.35,
+    "bloom": 0.45,
     "haze": 0.04,
     "grade": {
-     "sat": 0.3,
-     "warm": 1.25,
-     "contrast": 0.95
+     "sat": 0.62,
+     "warm": 1.0,
+     "contrast": 1.14
+    },
+    "tone": {
+     "sh": [
+      0.07,
+      0.1,
+      0.17
+     ],
+     "hi": [
+      1.0,
+      0.86,
+      0.62
+     ],
+     "m": 0.42
     }
    }
   },
@@ -500,7 +568,7 @@
      6.567
     ]
    ],
-   "cap_pos": "mid_low",
+   "cap_pos": "bottom",
    "in": "dissolve",
    "src": "RB-RIJKS-TERRASANTA",
    "a": [
@@ -515,12 +583,25 @@
    ],
    "fx": {
     "parallax": 12,
-    "bloom": 0.35,
+    "bloom": 0.45,
     "haze": 0.05,
     "grade": {
-     "sat": 0.3,
-     "warm": 1.25,
-     "contrast": 0.95
+     "sat": 0.62,
+     "warm": 1.0,
+     "contrast": 1.14
+    },
+    "tone": {
+     "sh": [
+      0.07,
+      0.1,
+      0.17
+     ],
+     "hi": [
+      1.0,
+      0.86,
+      0.62
+     ],
+     "m": 0.42
     }
    }
   }

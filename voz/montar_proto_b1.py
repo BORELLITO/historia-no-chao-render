@@ -16,7 +16,8 @@ PLANOS = [
  ("RB-MARMORTO-BM", "O texto não registra o que ele sentiu. Só registra o que ele viu.", [.35, .45, .75], [.50, .50, .60], {"haze": 0.04}, "dissolve"),
  ("RB-RIJKS-TERRASANTA", "Para entender, precisamos voltar para a véspera. E para um número em que Abraão parou.", [.50, .50, 1.0], [.50, .55, .70], {}, "dissolve"),
 ]
-GRADE = {"sat": 0.30, "warm": 1.25, "contrast": 0.95}
+GRADE = {"sat": 0.62, "warm": 1.0, "contrast": 1.14}
+TONE = {"sh": [0.07, 0.10, 0.17], "hi": [1.0, 0.86, 0.62], "m": 0.42}  # sombras azul-petroleo profundo, luzes ambar: UMA assinatura para todas as chapas
 k = 0; seg = []
 for _, txt, *_ in PLANOS:
     toks = txt.split(); s = gw[k:k + len(toks)]
@@ -33,13 +34,13 @@ for i, ((src, txt, a, b, fx, ent), s) in enumerate(zip(PLANOS, seg)):
     own_ov = int(OVS * FPS) if (i > 0 and ent == "dissolve") else 0
     dur = ((f1 - f0) + own_ov) / FPS; t0 = f0 / FPS - own_ov / FPS
     kara = [[round(w["ini"] - t0, 3), round(w["fim"] - t0, 3)] for w in s]
-    f = {"parallax": 12, "bloom": 0.35, "haze": 0.05, "grade": GRADE}; f.update(fx)
-    shots.append({"dur": dur + 0.001, "cap": txt, "kara": kara, "cap_pos": "mid_low", "in": ent, "src": src, "a": a, "b": b, "fx": f})
+    f = {"parallax": 12, "bloom": 0.45, "haze": 0.05, "grade": GRADE, "tone": TONE}; f.update(fx)
+    shots.append({"dur": dur + 0.001, "cap": txt, "kara": kara, "cap_pos": "bottom", "in": ent, "src": src, "a": a, "b": b, "fx": f})
 plates = {}
 for f in glob.glob(str(R / "hnc/shots_*.json")): plates.update(json.load(open(f)).get("plates", {}))
 plates.update(json.load(open(R / "voz/storyboard_v8.json"))["novas"])
-usadas = sorted({s["src"] for s in shots}); P = {u: dict(plates[u], sepia=True) for u in usadas}
-cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "caption_style": "v2", "karaoke": True, "plates": P, "shots": shots}
+usadas = sorted({s["src"] for s in shots}); P = {u: dict(plates[u], sepia=(u in {"DORE-011", "RB-MARMORTO-BM", "RB-RIJKS-TERRASANTA"})) for u in usadas}
+cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "caption_style": "v2", "karaoke": True, "cap_px": 60, "cap_chars": 42, "cap_bottom": 150, "plates": P, "shots": shots}
 json.dump(cfg, open(R / "hnc/shots_proto_b1.json", "w"), ensure_ascii=False, indent=1)
 ids = set(usadas) | {"MUS-P8"}; assets = []
 for mf in glob.glob(str(R / "hnc/manifest_*.json")):
