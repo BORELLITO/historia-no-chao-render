@@ -19,8 +19,8 @@ PLANOS = [
  ("EZEQUIEL", "E acrescenta que foram arrogantes e cometeram abominações diante do Senhor.", [.42,.245,.72], [.44,.245,.60], {"haze": 0.06}, "dissolve"),
  ("MARTIN-LITO", "Judas diz que Sodoma, Gomorra e as cidades vizinhas se entregaram à imoralidade sexual,", [.40,.40,.90], [.55,.45,.70], {"bloom": 0.5, "haze": 0.10}, "dissolve"),
  ("MARTIN-LITO", "foram atrás de outra carne, e foram postas como exemplo do castigo.", [.55,.45,.70], [.62,.35,.58], {"bloom": 0.5, "embers": 0.4}, "cut"),
- ("GRUNER-TENDA", "E Jesus fala de Sodoma ao falar de outras cidades:", [.62,.50,.95], [.45,.50,.70], {"haze": 0.08}, "dissolve"),
- ("GRUNER-TENDA", "no Dia do Juízo, haverá menos rigor para Sodoma", [.45,.50,.70], [.30,.50,.58], {"haze": 0.08}, "cut"),
+ ("ROBERTS-ACAMPAMENTO", "E Jesus fala de Sodoma ao falar de outras cidades:", [.70,.55,.95], [.55,.58,.75], {"haze": 0.08}, "dissolve"),
+ ("ROBERTS-ACAMPAMENTO", "no Dia do Juízo, haverá menos rigor para Sodoma", [.55,.58,.75], [.38,.60,.60], {"haze": 0.08}, "cut"),
  ("CAFARNAUM-RUINA", "do que para cidades onde ele fez milagres e que não se arrependeram, como Cafarnaum.", [.35,.50,.95], [.62,.50,.62], {"haze": 0.06}, "mist"),
  ("MERCADO-COTIDIANO", "Em outro momento, ele descreve gente vivendo o cotidiano,", [.20,.60,.90], [.50,.60,.62], {"haze": 0.06}, "dissolve"),
  ("MERCADO-COTIDIANO", "comendo, bebendo, comprando, vendendo,", [.50,.60,.62], [.85,.60,.58], {"haze": 0.06}, "cut"),
@@ -55,7 +55,7 @@ for i, ((src, txt, a, b, fx, ent), s) in enumerate(zip(PLANOS, seg)):
     kara = [[round(w["ini"] - t0, 3), round(w["fim"] - t0, 3)] for w in s]
     f = {"parallax": 120, "bloom": 0.45, "haze": 0.05, "grade": GRADE, "tone": TONE}; f.update(fx)
     shots.append({"dur": dur + 0.001, "cap": txt, "kara": kara, "cap_pos": "bottom", "in": ent, "src": src, "a": a, "b": b, "fx": f})
-BOX = {"ROBERTS-VALE": [0,0,1,1], "ROBERTS-LUA": [0,0,1,1], "GALLE-MULTIDAO": [0.03,0.03,0.97,0.70], "GRUNER-TENDA": [0,0.12,1,0.93], "ROBERTS-JORDAO": [0.05,0.04,0.95,0.88],
+BOX = {"ROBERTS-VALE": [0,0,1,1], "ROBERTS-LUA": [0,0,1,1], "GALLE-MULTIDAO": [0.03,0.03,0.97,0.70], "ROBERTS-ACAMPAMENTO": [0.05,0.04,0.95,0.86], "ROBERTS-JORDAO": [0.05,0.04,0.95,0.88],
        "BLOCKLANDT-LO": [0.03,0.04,0.97,0.86], "MARTIN-LITO": [0.03,0.03,0.97,0.90], "EZEQUIEL": [0.03,0.03,0.97,0.95], "BASSANO-FARTURA": [0,0,1,1],
        "WALDMULLER-POBRES": [0.05,0.03,0.95,0.97], "CAFARNAUM-RUINA": [0.05,0.66,0.95,0.98], "MERCADO-COTIDIANO": [0,0.05,1,0.98], "COLHEITA-COTIDIANO": [0,0,1,1], "ARADO-COTIDIANO": [0,0,1,1]}
 usadas = sorted({s["src"] for s in shots}); P = {u: {"box": BOX[u], "sepia": False} for u in usadas}

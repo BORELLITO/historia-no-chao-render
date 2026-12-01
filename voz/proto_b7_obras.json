@@ -15,11 +15,6 @@
   "ref": "V0034238"
  },
  {
-  "id": "GRUNER-TENDA",
-  "fonte": "wellcome",
-  "ref": "V0035286"
- },
- {
   "id": "ROBERTS-JORDAO",
   "fonte": "cleveland",
   "ref": "1927.78"
@@ -68,5 +63,10 @@
   "id": "ARADO-COTIDIANO",
   "fonte": "commons",
   "ref": "Van Gogh - Acker mit pflügenden Bauern.jpeg"
+ },
+ {
+  "id": "ROBERTS-ACAMPAMENTO",
+  "fonte": "cleveland",
+  "ref": "1927.74"
  }
 ]
