@@ -1,0 +1,101 @@
+[
+ {
+  "fonte": "wellcome",
+  "ref": "V0035229",
+  "cena": 2,
+  "titulo": "John Martin - mezzotinta Sodoma (Wellcome)"
+ },
+ {
+  "fonte": "wellcome",
+  "ref": "V0034238",
+  "cena": 3,
+  "titulo": "Litografia colorida apos Martin - fuga (Wellcome)"
+ },
+ {
+  "fonte": "wellcome",
+  "ref": "V0049461",
+  "cena": 1,
+  "titulo": "Roberts/Haghe - Mar Morto de En-Gedi (Wellcome)"
+ },
+ {
+  "fonte": "wellcome",
+  "ref": "V0034237",
+  "cena": 6,
+  "titulo": "Galle - anjos cegam a multidao (Wellcome)"
+ },
+ {
+  "fonte": "wellcome",
+  "ref": "V0035286",
+  "cena": 4,
+  "titulo": "Gruner/Rafael - Abraao e 3 anjos colorida (Wellcome)"
+ },
+ {
+  "fonte": "wellcome",
+  "ref": "V0049462",
+  "cena": 7,
+  "titulo": "Roberts/Haghe - montanhas Mar Saba (Wellcome)"
+ },
+ {
+  "fonte": "url",
+  "ref": "https://lh3.googleusercontent.com/mQaHA8ejVFA71OVlvVD3nn3ZTn1Aexh-uXWxpZgR4LT6gDyKZcM9wqzV1KTPl5xpBeSepVTZFHlAq9bib9XFT2ajEzc=s0",
+  "cena": 1,
+  "titulo": "Vellert - vitral Abraao ve Sodoma arder (Rijks)",
+  "lic": "PDM 1.0 (Europeana 90402/BK_NM_12564)"
+ },
+ {
+  "fonte": "url",
+  "ref": "https://lh6.ggpht.com/3dz6NT8sD17TCKzEGLcEoWXArjoaRL5QdIcm9Qbvh4pTr62ekiEHd5kP4EmcxX8sErxLSOF55xJIHL2FHBUnizRgDI8=s0",
+  "cena": 5,
+  "titulo": "Cornelis Bos - Abraao suplica por Sodoma (Rijks)",
+  "lic": "PDM 1.0 (Europeana 90402/RP_P_1879_A_2935)"
+ },
+ {
+  "fonte": "url",
+  "ref": "https://tile.loc.gov/storage-services/master/pnp/ppmsc/05900/05904u.tif",
+  "cena": 7,
+  "titulo": "Photochrom - Mar Morto (LoC)",
+  "lic": "LoC: No known restrictions"
+ },
+ {
+  "fonte": "url",
+  "ref": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/03000/03028u.tif",
+  "cena": 7,
+  "titulo": "Photochrom - homem e cavalo no Mar Morto (LoC)",
+  "lic": "LoC: No known restrictions"
+ },
+ {
+  "fonte": "url",
+  "ref": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/02600/02678u.tif",
+  "cena": 4,
+  "titulo": "Photochrom - Carvalho de Abraao, Manre (LoC)",
+  "lic": "LoC: No known restrictions"
+ },
+ {
+  "fonte": "url",
+  "ref": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/02600/02677u.tif",
+  "cena": 4,
+  "titulo": "Photochrom - Hebron vista geral (LoC)",
+  "lic": "LoC: No known restrictions"
+ },
+ {
+  "fonte": "url",
+  "ref": "https://tile.loc.gov/storage-services/master/pnp/matpc/01700/01779u.tif",
+  "cena": 3,
+  "titulo": "Foto 1900 - pilar de sal, Jebel Usdum (LoC)",
+  "lic": "LoC Matson: No known restrictions"
+ },
+ {
+  "fonte": "url",
+  "ref": "https://tile.loc.gov/storage-services/master/pnp/matpc/01700/01781u.tif",
+  "cena": 1,
+  "titulo": "Foto 1900 - amanhecer do Monte Sodoma (LoC)",
+  "lic": "LoC Matson: No known restrictions"
+ },
+ {
+  "fonte": "url",
+  "ref": "https://tile.loc.gov/storage-services/master/pnp/ppmsca/02700/02718u.tif",
+  "cena": 7,
+  "titulo": "Photochrom - estrada de Jerico (LoC)",
+  "lic": "LoC: No known restrictions"
+ }
+]

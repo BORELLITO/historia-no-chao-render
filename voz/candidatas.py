@@ -33,7 +33,7 @@ def resolve(c):
         lic = md.get("LicenseShortName", {}).get("value", "?") + " | " + md.get("License", {}).get("value", "?")
         return ii.get("thumburl") or ii["url"], lic, f"{ii['width']}x{ii['height']}", pg.get("title")
     if f == "wellcome":
-        return f"https://iiif.wellcomecollection.org/image/{c['ref']}/full/2400,/0/default.jpg", "PDM (API Wellcome)", "?", c["ref"]
+        return f"https://iiif.wellcomecollection.org/image/{c['ref']}/full/full/0/default.jpg", "PDM (API Wellcome)", "?", c["ref"]
     if f == "url":
         return c["ref"], c.get("lic", "?"), "?", c.get("titulo")
 def main(lista, out):
