@@ -5,15 +5,15 @@ from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(R / "voz"))
 from mapa_planos import global_words
-OVS = 0.5; FPS = 24
+OVS = 1.0; FPS = 24
 al = json.load(open(R / "voz/alinhamento.json")); gw = [w for w in global_words(al) if w["tid"] == "T1"]
 # (chapa, texto, mov a, mov b, fx extra, entrada)
 PLANOS = [
- ("LEAR-MASADA", "Ele acordou cedo. Foi até o lugar onde, na véspera, tinha estado diante do Senhor.", [.55, .62, 1.0], [.45, .50, .70], {"rays": 0.25, "haze": 0.08}, "cut"),
- ("HUNT-MARMORTO", "Olhou para o vale. E viu a fumaça subindo da terra, como a fumaça de uma fornalha.", [.30, .55, .80], [.62, .50, .62], {"smoke": {"t0": 2.16, "k": 0.85, "x": 0.55}, "haze": 0.10}, "dissolve"),
- ("VELLERT-VITRAL", "O nome dele era Abraão.", [.40, .50, .80], [.40, .45, .62], {"bloom": 0.6, "parallax": 6}, "dissolve"),
- ("MARTIN-SODOMA", "A cidade que ardia lá embaixo era Sodoma.", [.42, .45, .70], [.48, .42, .95], {"embers": 0.8, "fire": True, "bloom": 0.7}, "cut"),
- ("PATINIR-SODOMA", "O texto não registra o que ele sentiu. Só registra o que ele viu.", [.35, .45, .62], [.40, .42, .85], {"embers": 0.3, "fire": True}, "dissolve"),
+ ("LEAR-MASADA", "Ele acordou cedo. Foi até o lugar onde, na véspera, tinha estado diante do Senhor.", [.58, .64, 1.0], [.42, .48, .62], {"rays": 0.25, "haze": 0.08}, "dissolve"),
+ ("HUNT-MARMORTO", "Olhou para o vale. E viu a fumaça subindo da terra, como a fumaça de uma fornalha.", [.22, .55, .80], [.70, .50, .56], {"smoke": {"t0": 2.16, "k": 0.85, "x": 0.55}, "haze": 0.10}, "dissolve"),
+ ("VELLERT-VITRAL", "O nome dele era Abraão.", [.40, .50, .80], [.40, .45, .62], {"bloom": 0.6, "parallax": 30}, "dissolve"),
+ ("MARTIN-SODOMA", "A cidade que ardia lá embaixo era Sodoma.", [.38, .46, .66], [.50, .40, 1.0], {"embers": 0.8, "fire": True, "bloom": 0.7}, "dissolve"),
+ ("PATINIR-SODOMA", "O texto não registra o que ele sentiu. Só registra o que ele viu.", [.30, .46, .58], [.42, .40, .90], {"embers": 0.3, "fire": True}, "dissolve"),
  ("ROBERTS-HEBRON-CMA", "Para entender, precisamos voltar para a véspera. E para um número em que Abraão parou.", [.55, .55, .95], [.45, .50, .68], {"rays": 0.15}, "dissolve"),
 ]
 GRADE = {"sat": 0.62, "warm": 1.0, "contrast": 1.14}
@@ -34,7 +34,7 @@ for i, ((src, txt, a, b, fx, ent), s) in enumerate(zip(PLANOS, seg)):
     own_ov = int(OVS * FPS) if (i > 0 and ent == "dissolve") else 0
     dur = ((f1 - f0) + own_ov) / FPS; t0 = f0 / FPS - own_ov / FPS
     kara = [[round(w["ini"] - t0, 3), round(w["fim"] - t0, 3)] for w in s]
-    f = {"parallax": 16, "bloom": 0.45, "haze": 0.05, "grade": GRADE, "tone": TONE}; f.update(fx)
+    f = {"parallax": 70, "bloom": 0.45, "haze": 0.05, "grade": GRADE, "tone": TONE}; f.update(fx)
     shots.append({"dur": dur + 0.001, "cap": txt, "kara": kara, "cap_pos": "bottom", "in": ent, "src": src, "a": a, "b": b, "fx": f})
 BOX = {"LEAR-MASADA": [0.0, 0.0, 1.0, 1.0], "HUNT-MARMORTO": [0.0, 0.0, 1.0, 0.50], "VELLERT-VITRAL": [0.20, 0.20, 0.80, 0.62],
        "MARTIN-SODOMA": [0.0, 0.0, 1.0, 1.0], "PATINIR-SODOMA": [0.0, 0.0, 0.70, 0.62], "ROBERTS-HEBRON-CMA": "auto"}
