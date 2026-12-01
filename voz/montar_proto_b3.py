@@ -14,7 +14,7 @@ PLANOS = [
  ("LEYDEN-ANJOS", "E o que Abraão vê são três homens, de pé, diante dele. Abraão, já idoso, corre ao encontro deles. Curva-se até o chão.", [.32, .19, .85], [.72, .55, .66], {"bloom": 0.35}, "flare"),
  ("BOL-REFEICAO", "Pede que fiquem. Manda assar pão, escolhe um novilho, serve coalhada e leite, e fica de pé ao lado deles, enquanto comem. Para estranhos.", [.30, .80, .62], [.70, .74, .56], {"bloom": 0.45, "haze": 0.06}, "dissolve"),
  ("GALLE-MULTIDAO", "Compare isso com o que vem depois.", [.50, .48, .95], [.66, .52, .62], {"haze": 0.10}, "cut"),
- ("TIEPOLO-PROMESSA", "Um deles diz a Abraão que, em um ano, Sara terá um filho.", [.50, .22, .95], [.62, .70, .78], {"rays": 0.14, "bloom": 0.4}, "dissolve"),
+ ("TIEPOLO-PROMESSA", "Um deles diz a Abraão que, em um ano, Sara terá um filho.", [.46, .18, .88], [.54, .32, .72], {"rays": 0.14, "bloom": 0.4}, "dissolve"),
  ("GRUNER-TENDA", "Sara, que ouvia da entrada da tenda, ri consigo mesma.", [.62, .50, .95], [.28, .50, .55], {"haze": 0.06}, "dissolve"),
  ("ROBERTS-ENGEDI", "Então os homens se levantam, olham na direção de Sodoma, e o Senhor decide não esconder de Abraão o que vai fazer.", [.50, .30, .92], [.56, .56, .58], {"haze": 0.12, "bloom": 0.35}, "mist"),
 ]
