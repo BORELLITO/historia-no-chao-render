@@ -11,11 +11,11 @@ al = json.load(open(R / "voz/alinhamento.json")); gw = [w for w in global_words(
 OVK = ("dissolve", "flare", "mist")
 PLANOS = [
  ("COROT-SODOMA", "Muita gente conhece o final: fogo, enxofre,", [.22, .40, .80], [.78, .34, .62], {"haze": 0.10, "embers": 0.25}, "dissolve"),
- ("HADEN-SAL", "uma mulher virando sal.", [.50, .35, .92], [.64, .70, .58], {"haze": 0.12}, "flare"),
+ ("HADEN-SAL", "uma mulher virando sal.", [.62, .72, .80], [.70, .80, .58], {"haze": 0.12}, "flare"),
  ("GUARDI-ANJOS", "Mas o começo costuma ficar de fora.", [.40, .40, .95], [.70, .74, .58], {"rays": 0.15}, "dissolve"),
  ("MICH-EZEQUIEL", "E o que a própria Bíblia diz, em outro livro, sobre a culpa de Sodoma, também fica de fora.", [.50, .12, .92], [.50, .78, .60], {"bloom": 0.5}, "mist"),
  ("BOS-INTERCESSAO", "No caminho, você vai ver um homem interceder diante de Deus,", [.33, .45, .80], [.80, .64, .56], {"haze": 0.08}, "dissolve"),
- ("ALDEGREVER-PORTA", "e uma porta que não abria.", [.50, .80, .95], [.45, .30, .60], {}, "cut"),
+ ("ALDEGREVER-PORTA", "e uma porta que não abria.", [.50, .28, .85], [.42, .62, .60], {}, "cut"),
  ("ROBERTS-MOABE", "E, no fim, uma resposta que raramente cabe numa frase só.", [.55, .30, .95], [.50, .64, .60], {"rays": 0.12, "haze": 0.08}, "mist"),
  ("GUARDI-REFEICAO", "Tudo começa com uma refeição.", [.50, .50, .98], [.36, .62, .58], {"bloom": 0.4}, "dissolve"),
 ]
@@ -40,7 +40,7 @@ for i, ((src, txt, a, b, fx, ent), s) in enumerate(zip(PLANOS, seg)):
     kara = [[round(w["ini"] - t0, 3), round(w["fim"] - t0, 3)] for w in s]
     f = {"parallax": 90, "bloom": 0.45, "haze": 0.05, "grade": GRADE, "tone": TONE}; f.update(fx)
     shots.append({"dur": dur + 0.001, "cap": txt, "kara": kara, "cap_pos": "bottom", "in": ent, "src": src, "a": a, "b": b, "fx": f})
-BOX = {"COROT-SODOMA": [0.0, 0.0, 1.0, 0.40], "HADEN-SAL": [0.03, 0.03, 0.97, 0.97], "GUARDI-ANJOS": [0.0, 0.0, 1.0, 1.0], "MICH-EZEQUIEL": [0.15, 0.0, 0.85, 0.82],
+BOX = {"COROT-SODOMA": [0.0, 0.0, 1.0, 0.40], "HADEN-SAL": [0.03, 0.03, 0.97, 0.97], "GUARDI-ANJOS": [0.0, 0.0, 1.0, 1.0], "MICH-EZEQUIEL": [0.22, 0.0, 0.85, 0.82],
        "BOS-INTERCESSAO": [0.03, 0.04, 0.97, 0.80], "ALDEGREVER-PORTA": [0.02, 0.02, 0.98, 0.98], "ROBERTS-MOABE": [0.0, 0.0, 1.0, 1.0], "GUARDI-REFEICAO": [0.0, 0.0, 1.0, 1.0]}
 usadas = sorted({s["src"] for s in shots}); P = {u: {"box": BOX[u], "sepia": False} for u in usadas}
 cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v2", "karaoke": True, "cap_px": 60, "cap_chars": 42, "cap_bottom": 150, "plates": P, "shots": shots}
