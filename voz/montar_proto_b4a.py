@@ -10,10 +10,10 @@ al = json.load(open(R / "voz/alinhamento.json")); gw = [w for w in global_words(
 # (chapa, texto, mov a, mov b, fx extra, entrada)
 OVK = ("dissolve", "flare", "mist")
 PLANOS = [
- ("REMBRANDT-LUZ", "O Senhor diz que o clamor contra Sodoma e Gomorra cresceu, e que o pecado delas é muito grave. Vai descer para ver.", [.50, .45, .95], [.60, .40, .60], {"bloom": 0.45, "haze": 0.08}, "dissolve"),
- ("LO-PORTAO", "O texto fala de um clamor, e esse clamor chegou até Deus. Dois dos homens seguem para a cidade.", [.30, .55, .80], [.72, .45, .58], {"haze": 0.10}, "mist"),
+ ("REMBRANDT-LUZ", "O Senhor diz que o clamor contra Sodoma e Gomorra cresceu, e que o pecado delas é muito grave. Vai descer para ver.", [.38, .50, .95], [.62, .40, .58], {"bloom": 0.45, "haze": 0.08}, "dissolve"),
+ ("LO-PORTAO", "O texto fala de um clamor, e esse clamor chegou até Deus. Dois dos homens seguem para a cidade.", [.25, .55, .85], [.75, .45, .56], {"haze": 0.10}, "mist"),
  ("BOS-INTERCESSAO", "Abraão fica. E faz algo inesperado diante de uma sentença: se aproxima. Ele pergunta: o Juiz de toda a terra não faria justiça? Destruiria o justo junto com o ímpio? E se houver cinquenta justos? Deus responde: por causa de cinquenta, pouparia a cidade inteira.", [.30, .40, .95], [.80, .66, .60], {"haze": 0.08}, "dissolve"),
- ("BOS-INTERCESSAO", "Abraão insiste. Quarenta e cinco. Quarenta. Trinta. Vinte. Cada vez mais baixo, pedindo licença para continuar. Dez.", [.88, .70, .60], [.90, .74, .55], {"bloom": 0.3}, "cut"),
+ ("BOS-INTERCESSAO", "Abraão insiste. Quarenta e cinco. Quarenta. Trinta. Vinte. Cada vez mais baixo, pedindo licença para continuar. Dez.", [.66, .60, .85], [.92, .72, .56], {"bloom": 0.3}, "cut"),
 ]
 GRADE = {"sat": 0.62, "warm": 1.0, "contrast": 1.14}
 TONE = {"sh": [0.07, 0.10, 0.17], "hi": [1.0, 0.86, 0.62], "m": 0.42}  # sombras azul-petroleo profundo, luzes ambar: UMA assinatura para todas as chapas
@@ -34,7 +34,7 @@ for i, ((src, txt, a, b, fx, ent), s) in enumerate(zip(PLANOS, seg)):
     own_ov = int(OVS * FPS) if (i > 0 and ent in OVK) else 0
     dur = ((f1 - f0) + own_ov) / FPS; t0 = f0 / FPS - own_ov / FPS
     kara = [[round(w["ini"] - t0, 3), round(w["fim"] - t0, 3)] for w in s]
-    f = {"parallax": 90, "bloom": 0.45, "haze": 0.05, "grade": GRADE, "tone": TONE}; f.update(fx)
+    f = {"parallax": 120, "bloom": 0.45, "haze": 0.05, "grade": GRADE, "tone": TONE}; f.update(fx)
     shots.append({"dur": dur + 0.001, "cap": txt, "kara": kara, "cap_pos": "bottom", "in": ent, "src": src, "a": a, "b": b, "fx": f})
 BOX = {"REMBRANDT-LUZ": [0.03, 0.03, 0.97, 0.97], "LO-PORTAO": [0.04, 0.04, 0.96, 0.96], "BOS-INTERCESSAO": [0.03, 0.04, 0.97, 0.86]}
 usadas = sorted({s["src"] for s in shots}); P = {u: {"box": BOX[u], "sepia": False} for u in usadas}
