@@ -167,6 +167,16 @@ def render(s, i, F, pr):
                    s["_dust"].layer(i, (cx - s["a"][0]) * 8 if i else 0) * np.float32(0.6) if fx.get("dust", True) else np.zeros((H, W), np.float32),
                    s["_emb"].layer(i) * np.float32(fx["embers"]) if fx.get("embers") else np.zeros((H, W), np.float32)])
     a = a + cv2.transform(L, MCOL)
+    sm_ = fx.get("smoke")  # fumaca que sobe: {"t0": s no plano, "k": forca, "x": coluna 0-1}
+    if sm_:
+        rp = sstep((i / FPS - sm_["t0"]) / 3.5) * sm_.get("k", 0.5)
+        if rp > 0:
+            sx = int((i * 0.9 + 40) % (W * 0.8)); sy = (i * 1.1) % H
+            fld = np.roll(HAZE, int(sy), axis=0)[:, sx:sx + W]
+            col = np.exp(-((np.arange(W, dtype=np.float32) / W - sm_.get("x", 0.5)) ** 2) / 0.035)[None, :]
+            fld = np.clip((fld - 0.35) * 2.2, 0, 1) * col * (WY ** 0.6)
+            fld = (cv2.GaussianBlur(fld.astype(np.float32), (0, 0), 6 * SC) * rp)[..., None]
+            a = a * (1 - 0.55 * fld) + fld * 0.06 * WARMC
     if fx.get("fire"): a = a * np.float32(1 + 0.03 * np.sin(i * 0.8) + 0.02 * rng.normal())
     a = np.ascontiguousarray(a, dtype=np.float32); lum = cv2.cvtColor(a, GRAY); gn = rng.standard_normal((H, W), dtype=np.float32)
     a = a * VIG + (gn * np.float32(0.016) * (np.float32(1.15) - lum))[..., None]; al = cap_al(i, F)
