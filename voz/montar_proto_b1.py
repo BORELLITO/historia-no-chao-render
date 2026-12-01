@@ -5,16 +5,16 @@ from pathlib import Path
 R = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(R / "voz"))
 from mapa_planos import global_words
-OVS = 1.0; FPS = 24
+OVS = 1.0; FPS = 60
 al = json.load(open(R / "voz/alinhamento.json")); gw = [w for w in global_words(al) if w["tid"] == "T1"]
 # (chapa, texto, mov a, mov b, fx extra, entrada)
 PLANOS = [
- ("LEAR-MASADA", "Ele acordou cedo. Foi até o lugar onde, na véspera, tinha estado diante do Senhor.", [.58, .64, 1.0], [.42, .48, .62], {"rays": 0.25, "haze": 0.08}, "dissolve"),
- ("HUNT-MARMORTO", "Olhou para o vale. E viu a fumaça subindo da terra, como a fumaça de uma fornalha.", [.22, .55, .80], [.70, .50, .56], {"smoke": {"t0": 2.16, "k": 0.85, "x": 0.55}, "haze": 0.10}, "dissolve"),
- ("VELLERT-VITRAL", "O nome dele era Abraão.", [.40, .50, .80], [.40, .45, .62], {"bloom": 0.6, "parallax": 30}, "dissolve"),
- ("MARTIN-SODOMA", "A cidade que ardia lá embaixo era Sodoma.", [.38, .46, .66], [.50, .40, 1.0], {"embers": 0.8, "fire": True, "bloom": 0.7}, "dissolve"),
- ("PATINIR-SODOMA", "O texto não registra o que ele sentiu. Só registra o que ele viu.", [.30, .46, .58], [.42, .40, .90], {"embers": 0.3, "fire": True}, "dissolve"),
- ("ROBERTS-HEBRON-CMA", "Para entender, precisamos voltar para a véspera. E para um número em que Abraão parou.", [.55, .55, .95], [.45, .50, .68], {"rays": 0.15}, "dissolve"),
+ ("LEAR-MASADA", "Ele acordou cedo. Foi até o lugar onde, na véspera, tinha estado diante do Senhor.", [.50, .18, .72], [.46, .66, .98], {"rays": 0.25, "haze": 0.08}, "dissolve"),
+ ("HUNT-MARMORTO", "Olhou para o vale. E viu a fumaça subindo da terra, como a fumaça de uma fornalha.", [.18, .50, .78], [.72, .46, .56], {"smoke": {"t0": 2.16, "k": 0.85, "x": 0.55}, "haze": 0.10}, "dissolve"),
+ ("VELLERT-VITRAL", "O nome dele era Abraão.", [.45, .62, .85], [.45, .22, .60], {"bloom": 0.6, "parallax": 30}, "dissolve"),
+ ("MARTIN-SODOMA", "A cidade que ardia lá embaixo era Sodoma.", [.34, .42, .62], [.52, .50, 1.0], {"embers": 0.8, "fire": True, "bloom": 0.7}, "dissolve"),
+ ("PATINIR-SODOMA", "O texto não registra o que ele sentiu. Só registra o que ele viu.", [.34, .12, .60], [.40, .50, .92], {"embers": 0.3, "fire": True}, "dissolve"),
+ ("ROBERTS-HEBRON-CMA", "Para entender, precisamos voltar para a véspera. E para um número em que Abraão parou.", [.55, .20, .90], [.42, .62, .66], {"rays": 0.15}, "dissolve"),
 ]
 GRADE = {"sat": 0.62, "warm": 1.0, "contrast": 1.14}
 TONE = {"sh": [0.07, 0.10, 0.17], "hi": [1.0, 0.86, 0.62], "m": 0.42}  # sombras azul-petroleo profundo, luzes ambar: UMA assinatura para todas as chapas
@@ -36,10 +36,10 @@ for i, ((src, txt, a, b, fx, ent), s) in enumerate(zip(PLANOS, seg)):
     kara = [[round(w["ini"] - t0, 3), round(w["fim"] - t0, 3)] for w in s]
     f = {"parallax": 70, "bloom": 0.45, "haze": 0.05, "grade": GRADE, "tone": TONE}; f.update(fx)
     shots.append({"dur": dur + 0.001, "cap": txt, "kara": kara, "cap_pos": "bottom", "in": ent, "src": src, "a": a, "b": b, "fx": f})
-BOX = {"LEAR-MASADA": [0.0, 0.0, 1.0, 1.0], "HUNT-MARMORTO": [0.0, 0.0, 1.0, 0.50], "VELLERT-VITRAL": [0.20, 0.20, 0.80, 0.62],
+BOX = {"LEAR-MASADA": [0.0, 0.0, 1.0, 1.0], "HUNT-MARMORTO": [0.0, 0.0, 1.0, 0.44], "VELLERT-VITRAL": [0.15, 0.0, 0.85, 0.70],
        "MARTIN-SODOMA": [0.0, 0.0, 1.0, 1.0], "PATINIR-SODOMA": [0.0, 0.0, 0.70, 0.62], "ROBERTS-HEBRON-CMA": "auto"}
 usadas = sorted({s["src"] for s in shots}); P = {u: {"box": BOX[u], "sepia": False} for u in usadas}
-cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "caption_style": "v2", "karaoke": True, "cap_px": 60, "cap_chars": 42, "cap_bottom": 150, "plates": P, "shots": shots}
+cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v2", "karaoke": True, "cap_px": 60, "cap_chars": 42, "cap_bottom": 150, "plates": P, "shots": shots}
 json.dump(cfg, open(R / "hnc/shots_proto_b1.json", "w"), ensure_ascii=False, indent=1)
 tot = sum(s["dur"] for s in shots) - OVS * sum(1 for s in shots if s["in"] == "dissolve")
 print("shots", len(shots), "dur_total_s", round(tot, 2), "fim_t1", round(fim_t1, 2), [round(s["dur"], 2) for s in shots])

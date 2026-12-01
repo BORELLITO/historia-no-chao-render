@@ -7,7 +7,7 @@ import imageio_ffmpeg
 Image.MAX_IMAGE_PIXELS = None
 cfg = json.load(open(sys.argv[1])); OUT = sys.argv[2]; PREVIEW = len(sys.argv) > 3 and sys.argv[3] == "preview"
 FF = imageio_ffmpeg.get_ffmpeg_exe(); W, H, FPS = cfg["w"], cfg["h"], cfg.get("fps", 30)
-if PREVIEW: W, H, FPS = 960, 540, 24
+if PREVIEW: W, H, FPS = 960, 540, cfg.get("preview_fps", 24)
 SC = H / 1080; OV = int(cfg["overlap_s"] * FPS); CAPW = 1800 if PREVIEW else 3600; TAG = "P" if PREVIEW else ""
 GRAY = cv2.COLOR_RGB2GRAY; WARMC = np.array([1.0, .85, .6], np.float32); T0 = time.time()
 def sepia(im):
@@ -152,7 +152,7 @@ MCOL = np.array([[1.0, .95, 1.0], [.88, .78, .55], [.66, .5, .2]], np.float32)
 def render(s, i, F, pr):
     if s["_black"]:
         al = cap_al(i, F); return np.clip((kcol(s, i) if s["_T"] is not None else COL * s["_tx"]) * al, 0, 1)
-    t = i / (F - 1); e = 0.5 * t + 0.5 * sstep(t); fx = s.get("fx", {}); im = pr.imgs[0]
+    t = i / (F - 1); e = 0.85 * t + 0.15 * sstep(t); fx = s.get("fx", {}); im = pr.imgs[0]
     cx, cy, wf = [s["a"][k] + (s["b"][k] - s["a"][k]) * e for k in range(3)]
     hh = fx.get("handheld", 0.0012); ph = s["_dust"].ph[1]
     cx += hh * (np.sin(i * 0.037 + ph) + 0.5 * np.sin(i * 0.091 + 2 * ph)); cy += hh * (np.sin(i * 0.029 + 3 * ph) + 0.5 * np.sin(i * 0.083 + ph))
