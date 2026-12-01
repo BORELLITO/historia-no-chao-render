@@ -43,7 +43,7 @@ jobs:
                       im = im.convert("RGB"); r = 4200 / max(im.size); im.resize((int(im.width * r), int(im.height * r)), Image.LANCZOS).save(f, quality=92)
           PY
       - name: Render
-        run: python hnc/engine_d.py hnc/shots_proto_b1.json /tmp/video_mudo.mp4 preview 2>&1 | grep -v "^[A-Za-z0-9+/=]\{200,\}" | tail -40
+        run: set -o pipefail; python hnc/engine_d.py hnc/shots_proto_b1.json /tmp/video_mudo.mp4 preview 2>&1 | grep -v "^[A-Za-z0-9+/=]\{200,\}" | tail -40
       - name: Audio e mux
         run: |
           D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 /tmp/video_mudo.mp4)

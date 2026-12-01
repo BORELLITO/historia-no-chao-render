@@ -9,10 +9,10 @@ OVS = 1.0; FPS = 60
 al = json.load(open(R / "voz/alinhamento.json")); gw = [w for w in global_words(al) if w["tid"] == "T1"]
 # (chapa, texto, mov a, mov b, fx extra, entrada)
 PLANOS = [
- ("LEAR-MASADA", "Ele acordou cedo. Foi até o lugar onde, na véspera, tinha estado diante do Senhor.", [.52, .50, .96], [.40, .36, .52], {"rays": 0.25, "haze": 0.08}, "dissolve"),
+ ("LEAR-MASADA", "Ele acordou cedo. Foi até o lugar onde, na véspera, tinha estado diante do Senhor.", [.52, .50, .96], [.40, .36, .56], {"rays": 0.25, "haze": 0.08}, "dissolve"),
  ("HUNT-MARMORTO", "Olhou para o vale. E viu a fumaça subindo da terra, como a fumaça de uma fornalha.", [.18, .50, .78], [.72, .46, .56], {"smoke": {"t0": 2.16, "k": 0.85, "x": 0.55}, "haze": 0.10}, "dissolve"),
  ("VELLERT-VITRAL", "O nome dele era Abraão.", [.45, .66, .85], [.45, .24, .55], {"bloom": 0.6, "parallax": 30}, "dissolve"),
- ("MARTIN-SODOMA", "A cidade que ardia lá embaixo era Sodoma.", [.50, .52, .50], [.50, .50, 1.0], {"embers": 0.8, "fire": True, "bloom": 0.7}, "dissolve"),
+ ("MARTIN-SODOMA", "A cidade que ardia lá embaixo era Sodoma.", [.50, .52, .56], [.50, .50, 1.0], {"embers": 0.8, "fire": True, "bloom": 0.7}, "dissolve"),
  ("PATINIR-SODOMA", "O texto não registra o que ele sentiu. Só registra o que ele viu.", [.45, .18, .95], [.38, .62, .55], {"embers": 0.3, "fire": True}, "dissolve"),
  ("ROBERTS-HEBRON-CMA", "Para entender, precisamos voltar para a véspera. E para um número em que Abraão parou.", [.55, .22, .95], [.42, .70, .58], {"rays": 0.15}, "dissolve"),
 ]
