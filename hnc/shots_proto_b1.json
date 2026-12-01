@@ -238,7 +238,7 @@
     ]
    ],
    "cap_pos": "bottom",
-   "in": "dissolve",
+   "in": "mist",
    "src": "HUNT-MARMORTO",
    "a": [
     0.18,
@@ -305,7 +305,7 @@
     ]
    ],
    "cap_pos": "bottom",
-   "in": "dissolve",
+   "in": "flare",
    "src": "VELLERT-VITRAL",
    "a": [
     0.45,
@@ -379,7 +379,7 @@
     ]
    ],
    "cap_pos": "bottom",
-   "in": "dissolve",
+   "in": "flare",
    "src": "MARTIN-SODOMA",
    "a": [
     0.5,
@@ -479,7 +479,7 @@
     ]
    ],
    "cap_pos": "bottom",
-   "in": "dissolve",
+   "in": "mist",
    "src": "PATINIR-SODOMA",
    "a": [
     0.45,

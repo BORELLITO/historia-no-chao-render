@@ -187,7 +187,19 @@ def render(s, i, F, pr):
     if al >= 1: a = a * s["_K1"] + kcol(s, i)
     else: a = a * (1 - s["_band"] * al) * (1 - s["_ol"] * al * (0.75 if not CAPV2 else 0.85)); a = a * (1 - s["_tx"] * al) + kcol(s, i) * al
     return np.clip(a, 0, 1)
-for si, s in enumerate(shots): s["_ov"] = OV if (si > 0 and s.get("in", "dissolve") == "dissolve") else 0
+def zoomf(a, k):
+    M = np.float32([[k, 0, (1 - k) * W / 2], [0, k, (1 - k) * H / 2]]); return cv2.warpAffine(a, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+_N = cv2.GaussianBlur(HAZE[:, :W].astype(np.float32), (0, 0), 8 * SC); _N = (_N - _N.min()) / max(1e-6, _N.max() - _N.min())
+FLC = np.float32([1.0, 0.92, 0.78])
+def trans(out, fr, m, kind):
+    if kind == "flare":
+        o2 = zoomf(out, 1 + 0.12 * m); f2 = zoomf(fr, 1 + 0.10 * (1 - m)); fl = np.float32(np.sin(np.pi * m) ** 2)
+        return o2 * (1 - m) + f2 * m + fl * np.float32(0.55) * FLC
+    if kind == "mist":
+        mk = np.clip((m * 1.5 - 0.25 - _N) * 4, 0, 1)[..., None].astype(np.float32); mk = mk * mk * (3 - 2 * mk)
+        return out * (1 - mk) + fr * mk + np.float32(0.04 * np.sin(np.pi * m)) * FLC
+    return out * (1 - m) + fr * m + np.float32(0.05 * np.sin(np.pi * m)) * WARMC
+for si, s in enumerate(shots): s["_ov"] = OV if (si > 0 and s.get("in", "dissolve") in ("dissolve", "flare", "mist")) else 0
 starts = []; pos = 0
 for si, s in enumerate(shots): pos -= s["_ov"]; starts.append(pos); pos += int(s["dur"] * FPS)
 total = pos
@@ -204,7 +216,7 @@ for g in range(total):
         if s.get("in") == "dip": fd = min(fd, sstep(i / (0.4 * FPS)))
         if si + 1 < len(shots) and shots[si + 1].get("in") == "dip": fd = min(fd, sstep((F - 1 - i) / (0.4 * FPS)))
         fr = fr * np.float32(fd)
-        out = fr if out is None else out * (1 - m) + fr * m + (np.float32(0.05 * np.sin(np.pi * m)) * WARMC if 0 < m < 1 else 0)
+        out = fr if out is None else (trans(out, fr, m, s.get("in", "dissolve")) if 0 < m < 1 else (fr if m >= 1 else out))
         if i in (F // 3, 2 * F // 3) and not s["_black"]: stills[(si, i)] = Image.fromarray((np.clip(fr, 0, 1) * 255).astype(np.uint8)).resize((480, 270))
     for si in list(PR):
         if g >= starts[si] + int(shots[si]["dur"] * FPS): del PR[si]
