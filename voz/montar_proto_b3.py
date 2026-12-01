@@ -16,7 +16,7 @@ PLANOS = [
  ("GALLE-MULTIDAO", "Compare isso com o que vem depois.", [.50, .48, .95], [.66, .52, .62], {"haze": 0.10}, "cut"),
  ("TIEPOLO-PROMESSA", "Um deles diz a Abraão que, em um ano, Sara terá um filho.", [.46, .18, .88], [.54, .32, .72], {"rays": 0.14, "bloom": 0.4}, "dissolve"),
  ("GRUNER-TENDA", "Sara, que ouvia da entrada da tenda, ri consigo mesma.", [.62, .50, .95], [.28, .50, .55], {"haze": 0.06}, "dissolve"),
- ("ROBERTS-ENGEDI", "Então os homens se levantam, olham na direção de Sodoma, e o Senhor decide não esconder de Abraão o que vai fazer.", [.50, .30, .92], [.56, .56, .58], {"haze": 0.12, "bloom": 0.35}, "mist"),
+ ("ROBERTS-LUA", "Então os homens se levantam, olham na direção de Sodoma, e o Senhor decide não esconder de Abraão o que vai fazer.", [.50, .42, .95], [.52, .56, .60], {"haze": 0.12, "bloom": 0.35}, "mist"),
 ]
 GRADE = {"sat": 0.62, "warm": 1.0, "contrast": 1.14}
 TONE = {"sh": [0.07, 0.10, 0.17], "hi": [1.0, 0.86, 0.62], "m": 0.42}  # sombras azul-petroleo profundo, luzes ambar: UMA assinatura para todas as chapas
@@ -40,7 +40,7 @@ for i, ((src, txt, a, b, fx, ent), s) in enumerate(zip(PLANOS, seg)):
     f = {"parallax": 90, "bloom": 0.45, "haze": 0.05, "grade": GRADE, "tone": TONE}; f.update(fx)
     shots.append({"dur": dur + 0.001, "cap": txt, "kara": kara, "cap_pos": "bottom", "in": ent, "src": src, "a": a, "b": b, "fx": f})
 BOX = {"ROBERTS-VALE": [0.0, 0.0, 1.0, 1.0], "LEYDEN-ANJOS": [0.02, 0.02, 0.98, 0.98], "BOL-REFEICAO": [0.0, 0.0, 1.0, 1.0], "GALLE-MULTIDAO": [0.03, 0.03, 0.97, 0.88],
-       "TIEPOLO-PROMESSA": [0.04, 0.03, 0.96, 0.97], "GRUNER-TENDA": [0.0, 0.12, 1.0, 0.93], "ROBERTS-ENGEDI": [0.0, 0.0, 1.0, 1.0]}
+       "TIEPOLO-PROMESSA": [0.04, 0.03, 0.96, 0.97], "GRUNER-TENDA": [0.0, 0.12, 1.0, 0.93], "ROBERTS-LUA": [0.0, 0.0, 1.0, 1.0]}
 usadas = sorted({s["src"] for s in shots}); P = {u: {"box": BOX[u], "sepia": False} for u in usadas}
 cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v2", "karaoke": True, "cap_px": 60, "cap_chars": 42, "cap_bottom": 150, "plates": P, "shots": shots}
 json.dump(cfg, open(R / "hnc/shots_proto_b3.json", "w"), ensure_ascii=False, indent=1)
