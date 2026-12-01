@@ -12,7 +12,9 @@ OVK = ("dissolve", "flare", "mist")
 PLANOS = [
  ("REMBRANDT-LUZ", "O Senhor diz que o clamor contra Sodoma e Gomorra cresceu, e que o pecado delas é muito grave. Vai descer para ver.", [.38, .50, .95], [.62, .40, .58], {"bloom": 0.45, "haze": 0.08}, "dissolve"),
  ("LO-PORTAO", "O texto fala de um clamor, e esse clamor chegou até Deus. Dois dos homens seguem para a cidade.", [.25, .55, .85], [.75, .45, .56], {"haze": 0.10}, "mist"),
- ("BOS-INTERCESSAO", "Abraão fica. E faz algo inesperado diante de uma sentença: se aproxima. Ele pergunta: o Juiz de toda a terra não faria justiça? Destruiria o justo junto com o ímpio? E se houver cinquenta justos? Deus responde: por causa de cinquenta, pouparia a cidade inteira.", [.30, .40, .95], [.80, .66, .60], {"haze": 0.08}, "dissolve"),
+ ("BOS-INTERCESSAO", "Abraão fica. E faz algo inesperado diante de uma sentença: se aproxima.", [.30, .40, .95], [.449, .477, .846], {"haze": 0.08}, "dissolve"),
+ ("BOS-INTERCESSAO", "Ele pergunta: o Juiz de toda a terra não faria justiça? Destruiria o justo junto com o ímpio?", [.449, .477, .846], [.6075, .56, .735], {"haze": 0.08}, "cut"),
+ ("BOS-INTERCESSAO", "E se houver cinquenta justos? Deus responde: por causa de cinquenta, pouparia a cidade inteira.", [.6075, .56, .735], [.80, .66, .60], {"haze": 0.08}, "cut"),
  ("BOS-INTERCESSAO", "Abraão insiste. Quarenta e cinco. Quarenta. Trinta. Vinte. Cada vez mais baixo, pedindo licença para continuar. Dez.", [.66, .60, .85], [.92, .72, .56], {"bloom": 0.3}, "cut"),
 ]
 GRADE = {"sat": 0.62, "warm": 1.0, "contrast": 1.14}
