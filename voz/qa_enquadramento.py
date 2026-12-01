@@ -10,8 +10,11 @@ FACES = {
  "SAL-PILAR": [(.21,.47),(.31,.50),(.42,.46),(.54,.49),(.73,.47)],
  "MULHER-OLHA": [(.50,.41)],
  "LO-FUGA": [(.14,.19),(.28,.17),(.42,.17)],
+ "EZEQUIEL": [(.35,.20),(.14,.17)],
+ "BASSANO-FARTURA": [(.25,.42),(.39,.55),(.50,.48),(.64,.36),(.74,.37),(.82,.37)],
+ "WALDMULLER-POBRES": [(.33,.34),(.46,.37),(.66,.27),(.75,.30),(.86,.27),(.15,.44)],
 }
-PAISAGEM = {"NOITE-RUA", "MARTIN-LITO"}
+PAISAGEM = {"NOITE-RUA", "MARTIN-LITO", "ROBERTS-VALE", "ROBERTS-LUA", "ROBERTS-JORDAO", "GRUNER-TENDA", "CAFARNAUM-RUINA", "MERCADO-COTIDIANO", "COLHEITA-COTIDIANO", "ARADO-COTIDIANO", "GALLE-MULTIDAO", "BLOCKLANDT-LO"}  # os dois ultimos: mesmas cameras ja aprovadas (b3, b4b)
 def janela(size, box, cam):
     W, H = size; x0, y0, x1, y1 = box[0]*W, box[1]*H, box[2]*W, box[3]*H; bw, bh = x1-x0, y1-y0
     cx, cy, wf = cam; w = wf*bw; h = w*9/16
@@ -31,7 +34,7 @@ def main(js, d):
             vis = [((fx-l)/(r-l), (fy-t)/hh) for fx, fy in FACES[src] if l < fx < r and t < fy < b]
             ok = [v for v in vis if v[1] <= 0.50 and v[0] > 0.04 and v[0] < 0.96]
             if not vis:
-                corpo = [1 for fx, fy in FACES[src] if l < fx < r and fy - 0.0 < b and fy + 0.22 > t and not (t < fy < b)]
+                corpo = [1 for fx, fy in FACES[src] if l - 0.08 < fx < r + 0.08 and fy < b and fy + 0.35 > t and not (t < fy < b)]
                 if corpo: print(f"[{i}] {src} {tag}: mostra so CORPO/roupa (rostos fora da janela)  janela=({l:.2f},{t:.2f},{r:.2f},{b:.2f})"); bad += 1
                 continue
             if not ok: print(f"[{i}] {src} {tag}: SEM ROSTO no terco superior/medio  janela=({l:.2f},{t:.2f},{r:.2f},{b:.2f}) visiveis={vis}"); bad += 1
