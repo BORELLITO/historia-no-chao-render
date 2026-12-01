@@ -1,0 +1,39 @@
+"""QA de enquadramento (regra do dono, 01/12): todo plano de chapa com figuras mostra ROSTO no terco superior-medio da janela,
+nos dois extremos e no meio da camera. Falha = nao renderiza. Uso: python voz/qa_enquadramento.py hnc/shots_proto_bN.json DIR_CHAPAS
+FACES: pontos (x,y) em fracao da imagem inteira. PAISAGEM: chapas sem figuras legiveis (exigem so nao mostrar corpo: marcadas manualmente)."""
+import json, sys
+from pathlib import Path
+from PIL import Image
+Image.MAX_IMAGE_PIXELS = None
+FACES = {
+ "DURER-FUGA": [(.33,.54),(.47,.54),(.80,.49)],
+ "SAL-PILAR": [(.21,.47),(.31,.50),(.42,.46),(.54,.49),(.73,.47)],
+ "MULHER-OLHA": [(.50,.41)],
+ "LO-FUGA": [(.14,.19),(.28,.17),(.42,.17)],
+}
+PAISAGEM = {"NOITE-RUA", "MARTIN-LITO"}
+def janela(size, box, cam):
+    W, H = size; x0, y0, x1, y1 = box[0]*W, box[1]*H, box[2]*W, box[3]*H; bw, bh = x1-x0, y1-y0
+    cx, cy, wf = cam; w = wf*bw; h = w*9/16
+    if h > bh: h = bh; w = h*16/9
+    L = min(max(cx*bw-w/2, 0), bw-w) + x0; T = min(max(cy*bh-h/2, 0), bh-h) + y0
+    return L/W, T/H, (L+w)/W, (T+h)/H
+def main(js, d):
+    cfg = json.load(open(js)); bad = 0
+    for i, s in enumerate(cfg["shots"]):
+        src = s["src"]
+        if src in PAISAGEM: continue
+        if src not in FACES: print(f"[{i}] {src}: SEM FACES MARCADAS"); bad += 1; continue
+        sz = Image.open(Path(d) / f"{src}.jpg").size; box = cfg["plates"][src]["box"]
+        for tag, k in (("ini", 0), ("meio", .5), ("fim", 1)):
+            cam = [s["a"][j] + (s["b"][j]-s["a"][j])*k for j in range(3)]
+            l, t, r, b = janela(sz, box, cam); hh = b-t
+            vis = [((fx-l)/(r-l), (fy-t)/hh) for fx, fy in FACES[src] if l < fx < r and t < fy < b]
+            ok = [v for v in vis if v[1] <= 0.50 and v[0] > 0.04 and v[0] < 0.96]
+            if not vis:
+                corpo = [1 for fx, fy in FACES[src] if l < fx < r and fy - 0.0 < b and fy + 0.22 > t and not (t < fy < b)]
+                if corpo: print(f"[{i}] {src} {tag}: mostra so CORPO/roupa (rostos fora da janela)  janela=({l:.2f},{t:.2f},{r:.2f},{b:.2f})"); bad += 1
+                continue
+            if not ok: print(f"[{i}] {src} {tag}: SEM ROSTO no terco superior/medio  janela=({l:.2f},{t:.2f},{r:.2f},{b:.2f}) visiveis={vis}"); bad += 1
+    print("QA enquadramento:", "FALHOU" if bad else "OK", bad); sys.exit(1 if bad else 0)
+main(sys.argv[1], sys.argv[2])
