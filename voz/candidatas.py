@@ -23,6 +23,15 @@ def resolve(c):
         ii = pg["imageinfo"][0]; md = ii.get("extmetadata", {})
         lic = (md.get("LicenseShortName", {}).get("value", "?") + " | " + md.get("License", {}).get("value", "?"))
         return ii.get("thumburl") or ii["url"], lic, f"{ii['width']}x{ii['height']}", pg.get("title")
+    if f == "busca":
+        q = urllib.parse.urlencode({"action": "query", "generator": "search", "gsrsearch": c["ref"] + " filetype:bitmap", "gsrnamespace": 6, "gsrlimit": 12,
+                                    "prop": "imageinfo", "iiprop": "url|size|extmetadata", "iiurlwidth": 3000, "format": "json"})
+        pgs = sorted(get("https://commons.wikimedia.org/w/api.php?" + q).get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+        pgs = [p for p in pgs if p.get("imageinfo") and p["imageinfo"][0]["width"] * p["imageinfo"][0]["height"] >= c.get("min_px", 2400 * 1500)]
+        if not pgs: raise RuntimeError("busca sem resultado grande")
+        pg = pgs[c.get("pos", 0)] if len(pgs) > c.get("pos", 0) else pgs[0]; ii = pg["imageinfo"][0]; md = ii.get("extmetadata", {})
+        lic = md.get("LicenseShortName", {}).get("value", "?") + " | " + md.get("License", {}).get("value", "?")
+        return ii.get("thumburl") or ii["url"], lic, f"{ii['width']}x{ii['height']}", pg.get("title")
     if f == "wellcome":
         return f"https://iiif.wellcomecollection.org/image/{c['ref']}/full/2400,/0/default.jpg", "PDM (API Wellcome)", "?", c["ref"]
     if f == "url":
