@@ -230,9 +230,11 @@ if mus:
     fc.append("[va][md]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,alimiter=limit=0.84:level=0[aout]")
 else:
     fc.append(f"[1:a]apad=whole_dur={T},loudnorm=I=-16:TP=-1.5:LRA=11[aout]")
+from PIL import Image as _I
+for _png, _a, _b, _sz in allc: print("CAP", os.path.basename(_png), round(_a,2), round(_b,2), _I.open(_png).size, flush=True)
 fcfile = f"{OUT}/fc.txt"; open(fcfile, "w").write(";\n".join(fc))
 fin = f"{OUT}/PREVIA_oracao_{W}x{H}.mp4"
-run([FF, "-y"] + ins + ["-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]", "-t", str(T), "-c:v", "libx264", "-crf", "23", "-preset", "veryfast", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", fin], timeout=900)
+run([FF, "-y"] + ins + ["-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]", "-t", str(T), "-c:v", "libx264", "-crf", "23", "-preset", "veryfast", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", fin], timeout=150)
 run([FF, "-y", "-i", fin, "-vf", f"fps=12/{T},scale=270:-1,tile=6x2", "-frames:v", "1", f"{OUT}/folha.jpg"])
 cred = ["CREDITOS / LICENCAS (a conferir pagina por pagina antes de publicar):"] + [f"- {c['name']}: {c['url']} | {c['lic']}" for c in clips] + [f"- Musica Mixkit: {cfg['musica']} (Mixkit License) {'OK' if mus else 'NAO BAIXADA'}", "- Fonte: Playfair Display (OFL)", "- Voz: ElevenLabs eleven_v4, Johnes Bittar (sintetica)"]
 open(f"{OUT}/creditos.txt", "w").write("\n".join(cred)+"\n"); print("\n".join(cred)); print("PREVIA", fin, T, "s; musica:", bool(mus))
