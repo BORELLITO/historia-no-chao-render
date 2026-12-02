@@ -1,0 +1,75 @@
+{
+ "W": 540,
+ "H": 960,
+ "voz": "/tmp/voz.mp3",
+ "musica": "possible-dreams",
+ "cauda": 1.5,
+ "shot_lines": [
+  0,
+  2,
+  4,
+  6,
+  8,
+  10,
+  11,
+  13,
+  14
+ ],
+ "clips": [
+  {
+   "name": "Mixkit 4119 por do sol no mar",
+   "url": "https://assets.mixkit.co/videos/4119/4119-1080.mp4",
+   "lic": "Mixkit Free Video License",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 40657 sol entre arvores",
+   "url": "https://assets.mixkit.co/videos/40657/40657-1080.mp4",
+   "lic": "Mixkit Free Video License",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 2168 por do sol, praia e palmeiras",
+   "url": "https://assets.mixkit.co/videos/2168/2168-1080.mp4",
+   "lic": "Mixkit Free Video License",
+   "cx": 0.7
+  },
+  {
+   "name": "Mixkit 1191 palmeira ao por do sol",
+   "url": "https://assets.mixkit.co/videos/1191/1191-1080.mp4",
+   "lic": "Mixkit Free Video License",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 5002 lago ao entardecer",
+   "url": "https://assets.mixkit.co/videos/5002/5002-1080.mp4",
+   "lic": "Mixkit Free Video License",
+   "cx": 0.5
+  },
+  {
+   "name": "Commons Sunset Near Hidden Valley timelapse (40734114682)",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Sunset_Near_Hidden_Valley_timelapse_%2840734114682%29.webm",
+   "lic": "Public domain (Commons)",
+   "cx": 0.6
+  },
+  {
+   "name": "Mixkit 48025 lua entre nuvens",
+   "url": "https://assets.mixkit.co/videos/48025/48025-720.mp4",
+   "lic": "Mixkit Free Video License",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 45587 lua azulada entre nuvens",
+   "url": "https://assets.mixkit.co/videos/45587/45587-720.mp4",
+   "lic": "Mixkit Free Video License",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 4433 lua nascendo",
+   "url": "https://assets.mixkit.co/videos/4433/4433-1080.mp4",
+   "lic": "Mixkit Free Video License",
+   "cx": 0.5
+  }
+ ],
+ "nonce": "p1"
+}
