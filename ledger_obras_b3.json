@@ -1,0 +1,44 @@
+[
+ {
+  "id": "ROBERTS-VALE",
+  "licenca": "CC0",
+  "px": "3400x2287",
+  "url": "https://openaccess-cdn.clevelandart.org/1927.120/1927.120_print.jpg"
+ },
+ {
+  "id": "LEYDEN-ANJOS",
+  "licenca": "CC0",
+  "px": "2627x3400",
+  "url": "https://openaccess-cdn.clevelandart.org/2025.186/2025.186_print.jpg"
+ },
+ {
+  "id": "BOL-REFEICAO",
+  "licenca": "Public domain | pd",
+  "px": "2866x4200",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Abraham_ontvangt_de_drie_engelen_Rijksmuseum_SK-A-1577.jpeg/3840px-Abraham_ontvangt_de_drie_engelen_Rijksmuseum_SK-A-1577.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "id": "GALLE-MULTIDAO",
+  "licenca": "PDM (API Wellcome)",
+  "px": "3237x2323",
+  "url": "https://iiif.wellcomecollection.org/image/V0034237/full/full/0/default.jpg"
+ },
+ {
+  "id": "TIEPOLO-PROMESSA",
+  "licenca": "PD",
+  "px": "2640x3898",
+  "url": "https://images.metmuseum.org/CRDImages/dp/original/DP801593.jpg"
+ },
+ {
+  "id": "GRUNER-TENDA",
+  "licenca": "PDM (API Wellcome)",
+  "px": "2984x2364",
+  "url": "https://iiif.wellcomecollection.org/image/V0035286/full/full/0/default.jpg"
+ },
+ {
+  "id": "ROBERTS-LUA",
+  "licenca": "CC0",
+  "px": "3400x2322",
+  "url": "https://openaccess-cdn.clevelandart.org/1927.106/1927.106_print.jpg"
+ }
+]

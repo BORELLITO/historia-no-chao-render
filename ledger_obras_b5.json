@@ -1,0 +1,32 @@
+[
+ {
+  "id": "LO-PORTAO",
+  "licenca": "CC0 | cc0",
+  "px": "3840x2547",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Lot_en_de_twee_engelen_Geschiedenis_van_Lot_%28serietitel%29%2C_RP-P-OB-23.647.jpg/3840px-Lot_en_de_twee_engelen_Geschiedenis_van_Lot_%28serietitel%29%2C_RP-P-OB-23.647.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "id": "GALLE-MULTIDAO",
+  "licenca": "PDM (API Wellcome)",
+  "px": "3237x2323",
+  "url": "https://iiif.wellcomecollection.org/image/V0034237/full/full/0/default.jpg"
+ },
+ {
+  "id": "BOL-REFEICAO",
+  "licenca": "Public domain | pd",
+  "px": "2866x4200",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Abraham_ontvangt_de_drie_engelen_Rijksmuseum_SK-A-1577.jpeg/3840px-Abraham_ontvangt_de_drie_engelen_Rijksmuseum_SK-A-1577.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+ },
+ {
+  "id": "CEGOS-PORTA",
+  "licenca": "PDM (API Wellcome)",
+  "px": "2159x3342",
+  "url": "https://iiif.wellcomecollection.org/image/V0034236/full/full/0/default.jpg"
+ },
+ {
+  "id": "LAIRESSE-ABRAAO",
+  "licenca": "Public domain | pd (Louvre RF 1964-8, Wikimedia Commons)",
+  "px": "3840x2800",
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Paris_-_Mus%C3%A9e_du_Louvre_-_G%C3%A9rard_de_Lairesse_-_Abraham_et_les_trois_anges_-_RF_1964-8.jpg/3840px-Paris_-_Mus%C3%A9e_du_Louvre_-_G%C3%A9rard_de_Lairesse_-_Abraham_et_les_trois_anges_-_RF_1964-8.jpg"
+ }
+]

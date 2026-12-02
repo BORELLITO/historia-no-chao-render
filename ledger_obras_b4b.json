@@ -1,0 +1,20 @@
+[
+ {
+  "id": "ROBERTS-JORDAO",
+  "licenca": "CC0",
+  "px": "3400x2382",
+  "url": "https://openaccess-cdn.clevelandart.org/1927.78/1927.78_print.jpg"
+ },
+ {
+  "id": "ROBERTS-ACAMPAMENTO",
+  "licenca": "CC0",
+  "px": "3400x2570",
+  "url": "https://openaccess-cdn.clevelandart.org/1927.74/1927.74_print.jpg"
+ },
+ {
+  "id": "BLOCKLANDT-LO",
+  "licenca": "PDM (API Wellcome)",
+  "px": "3000x2347",
+  "url": "https://iiif.wellcomecollection.org/image/V0034235/full/full/0/default.jpg"
+ }
+]

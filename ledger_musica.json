@@ -1,0 +1,32 @@
+[
+ {
+  "slug": "drawing-the-sky",
+  "licenca_ok": true,
+  "mp3": [
+   "https://assets.mixkit.co/music/606/606.mp3"
+  ],
+  "arquivo": "hnc/quarentena/MUS-MK-drawing-the-sky.mp3",
+  "bytes": 6611577,
+  "sha256": "2057e6513605a3da566dfb72fb3335e7e704e346e882ecfafce42b4a53e6ad8e"
+ },
+ {
+  "slug": "red-lights-adhafera",
+  "licenca_ok": true,
+  "mp3": [
+   "https://assets.mixkit.co/music/563/563.mp3"
+  ],
+  "arquivo": "hnc/quarentena/MUS-MK-red-lights-adhafera.mp3",
+  "bytes": 9558189,
+  "sha256": "b260abd113e314409f8c4e0171de2ecd9beae1591712ffa0eae8515b5fed3f6b"
+ },
+ {
+  "slug": "rest-now",
+  "licenca_ok": true,
+  "mp3": [
+   "https://assets.mixkit.co/music/584/584.mp3"
+  ],
+  "arquivo": "hnc/quarentena/MUS-MK-rest-now.mp3",
+  "bytes": 9594970,
+  "sha256": "8ce6e66238546dc29a273a6b50f4e3db6cdb4aab409f7cc366ec31646fcfa675"
+ }
+]

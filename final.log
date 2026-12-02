@@ -1,0 +1,6 @@
+endcard ok /tmp/tmpz2wj8m30/ec_raw.mp4 1920 1080 30 14.0
+duracao video 491.23 narracao+efeitos 491.23 diferenca 0.0
+mix I:         -16 | TP Peak:        0.0
+ENVELOPE_TRILHA_RMS {"0-1 s": 0.0085, "1-2 s": 0.0301, "2-3 s": 0.0513, "3-6 s": 0.0579, "meio 100-103": 0.0589, "cruz1 188-196": 0.0315, "cruz2": 0.0406, "fim -6..-5": 0.0688, "fim -3..-2": 0.023, "fim -1..0": 0.0081}
+saida HNC_EP01_FINAL_1080p.mp4 908.9 MB 491.23 s
+saida HNC_EP01_FINAL_720p_leve.mp4 75.1 MB 491.23 s
