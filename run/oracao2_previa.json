@@ -1,0 +1,114 @@
+{
+ "W": 1080,
+ "H": 1920,
+ "voz": "/tmp/voz.mp3",
+ "musica": "possible-dreams",
+ "cauda": 4.2,
+ "lines": [
+  "Pai,",
+  "a minha cabeça não desliga.",
+  "Os pensamentos não me deixam descansar.",
+  "Eu lanço sobre ti a minha ansiedade, porque tu tens cuidado de mim.",
+  "O que eu não resolvi hoje, eu deixo aqui.",
+  "O que eu não entendi, eu entrego.",
+  "O que eu não controlo, eu solto.",
+  "Tu, que não dormes, vigia por mim.",
+  "Que a tua paz, essa que eu não sei explicar, guarde o meu coração e a minha mente.",
+  "Guarda a minha casa.",
+  "O amanhã também é teu.",
+  "Fica comigo esta noite.",
+  "Em nome de Jesus, amém."
+ ],
+ "emph": [
+  "pai",
+  "descansar",
+  "ansiedade",
+  "aqui",
+  "entrego",
+  "solto",
+  "dormes",
+  "paz",
+  "casa",
+  "amanha",
+  "comigo",
+  "noite",
+  "amem"
+ ],
+ "shot_lines": [
+  0,
+  2,
+  3,
+  4,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "clips": [
+  {
+   "name": "Commons Milky way -route 292 shiga kusatsu road- 1920x1080.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Milky_way_-route_292_shiga_kusatsu_road-_1920x1080.webm",
+   "lic": "CC BY 3.0",
+   "cx": 0.5
+  },
+  {
+   "name": "Commons Stars and Clouds Over Headstone Rock (30230087163).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/12/Stars_and_Clouds_Over_Headstone_Rock_%2830230087163%29.webm",
+   "lic": "Public domain",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 1610-1080.mp4",
+   "url": "https://assets.mixkit.co/videos/1610/1610-1080.mp4",
+   "lic": "Mixkit Free Video License (conferir pagina)",
+   "cx": 0.5
+  },
+  {
+   "name": "Commons After Sunset on the Sandbar at the Mouth of Mission Creek.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/After_Sunset_on_the_Sandbar_at_the_Mouth_of_Mission_Creek.webm",
+   "lic": "CC0",
+   "cx": 0.5
+  },
+  {
+   "name": "Commons Dying Light on Okanagan Mountain.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Dying_Light_on_Okanagan_Mountain.webm",
+   "lic": "CC0",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 46119-720.mp4",
+   "url": "https://assets.mixkit.co/videos/46119/46119-720.mp4",
+   "lic": "Mixkit Free Video License (conferir pagina)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 41375-1080.mp4",
+   "url": "https://assets.mixkit.co/videos/41375/41375-1080.mp4",
+   "lic": "Mixkit Free Video License (conferir pagina)",
+   "cx": 0.5
+  },
+  {
+   "name": "Commons Glacier Bay Entrance Night Sky with Aurora and Moon.webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Glacier_Bay_Entrance_Night_Sky_with_Aurora_and_Moon.webm",
+   "lic": "Public domain",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 5009-1080.mp4",
+   "url": "https://assets.mixkit.co/videos/5009/5009-1080.mp4",
+   "lic": "Mixkit Free Video License (conferir pagina)",
+   "cx": 0.5
+  },
+  {
+   "name": "Commons Skull Rock Trail at night (30230498613).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/Skull_Rock_Trail_at_night_%2830230498613%29.webm",
+   "lic": "Public domain",
+   "cx": 0.5
+  }
+ ],
+ "cta1": "Você não precisa resolver tudo hoje.",
+ "cta2": "Manda para alguém que não consegue dormir.",
+ "nonce": "p2a"
+}
