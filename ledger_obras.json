@@ -1,0 +1,62 @@
+[
+ {
+  "id": "COROT-SODOMA",
+  "licenca": "PD",
+  "px": "3811x1956",
+  "url": "https://images.metmuseum.org/CRDImages/ep/original/DT2014.jpg"
+ },
+ {
+  "id": "HADEN-SAL",
+  "licenca": "CC0",
+  "px": "3400x2629",
+  "url": "https://openaccess-cdn.clevelandart.org/1947.423/1947.423_print.jpg"
+ },
+ {
+  "id": "GUARDI-ANJOS",
+  "licenca": "CC0",
+  "px": "3400x2500",
+  "url": "https://openaccess-cdn.clevelandart.org/1952.235.3/1952.235.3_print.jpg"
+ },
+ {
+  "id": "MICH-EZEQUIEL",
+  "licenca": "Public domain | pd",
+  "px": "2558x3000",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Ezekiel_by_Michelangelo%2C_restored_-_large.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": "BOS-INTERCESSAO",
+  "licenca": "PDM 1.0 (Europeana RP-P-1879-A-2935)",
+  "px": "2500x2077",
+  "url": "https://lh6.ggpht.com/3dz6NT8sD17TCKzEGLcEoWXArjoaRL5QdIcm9Qbvh4pTr62ekiEHd5kP4EmcxX8sErxLSOF55xJIHL2FHBUnizRgDI8=s0"
+ },
+ {
+  "id": "ALDEGREVER-PORTA",
+  "licenca": "CC0",
+  "px": "2447x3400",
+  "url": "https://openaccess-cdn.clevelandart.org/1926.268.1/1926.268.1_print.jpg"
+ },
+ {
+  "id": "ROBERTS-MOABE",
+  "licenca": "CC0",
+  "px": "3400x2364",
+  "url": "https://openaccess-cdn.clevelandart.org/1927.111/1927.111_print.jpg"
+ },
+ {
+  "id": "GUARDI-REFEICAO",
+  "licenca": "CC0",
+  "px": "3400x2517",
+  "url": "https://openaccess-cdn.clevelandart.org/1952.235.4/1952.235.4_print.jpg"
+ },
+ {
+  "id": "FOGO-WELLCOME",
+  "licenca": "PDM (API Wellcome)",
+  "px": "3072x2220",
+  "url": "https://iiif.wellcomecollection.org/image/V0034238/full/full/0/default.jpg"
+ },
+ {
+  "id": "AMIGONI-ANJOS",
+  "licenca": "CC0 (NGA 65598, Wikimedia Commons)",
+  "px": "2641x4000",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Joseph_Wagner_%28publisher%29_after_Jacopo_Amigoni%2C_Abraham_Kneeling_before_the_Three_Angels%2C_c._1745%2C_NGA_65598.jpg"
+ }
+]
