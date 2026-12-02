@@ -195,13 +195,15 @@ for i, c in enumerate(clips):
     if not os.path.exists(f):
         open(f, "wb").write(get(c["url"], True, 300)); time.sleep(3)
     dur = ends[i]-starts[i]; p = f"{OUT}/cl/{i:02d}.mp4"
-    vf = (f"scale={int(W*1.18)}:{int(H*1.18)}:force_original_aspect_ratio=increase,"
+    vf = (f"setpts=PTS-STARTPTS,scale={int(W*1.18)}:{int(H*1.18)}:force_original_aspect_ratio=increase,"
           f"crop={W}:{H}:x='(iw-{W})*({c.get('cx', 0.5)}-0.12+0.24*t/{dur:.2f})':y='(ih-{H})*{c.get('cy', 0.5)}',"
           f"eq=brightness=-0.03:saturation=1.04,vignette=PI/5,fps={FPS},fade=t=in:st=0:d=0.35,fade=t=out:st={dur-0.35:.2f}:d=0.35,format=yuv420p")
-    run([FF, "-y", "-stream_loop", "-1", "-ss", str(c.get("ss", 0)), "-i", f, "-t", f"{dur:.3f}", "-vf", vf, "-an", "-c:v", "libx264", "-crf", "22", "-preset", "veryfast", p])
+    run([FF, "-y", "-stream_loop", "-1", "-ss", str(c.get("ss", 0)), "-i", f, "-t", f"{dur:.3f}", "-vf", vf, "-an", "-r", str(FPS), "-c:v", "libx264", "-crf", "22", "-preset", "veryfast", p])
+    print("  dur parte", i, round(dur_of(p),3), "esperado", round(dur,3), flush=True)
     parts.append(p)
 open(f"{OUT}/cl/list.txt", "w").write("".join(f"file '{os.path.abspath(p)}'\n" for p in parts))
-run([FF, "-y", "-f", "concat", "-safe", "0", "-i", f"{OUT}/cl/list.txt", "-c", "copy", f"{OUT}/bg.mp4"])
+run([FF, "-y", "-f", "concat", "-safe", "0", "-i", f"{OUT}/cl/list.txt", "-r", str(FPS), "-c:v", "libx264", "-crf", "20", "-preset", "veryfast", "-pix_fmt", "yuv420p", f"{OUT}/bg.mp4"])
+print("bg dur", round(dur_of(f"{OUT}/bg.mp4"),3), "T", T, flush=True)
 # ---------- musica
 mus = None
 try:
