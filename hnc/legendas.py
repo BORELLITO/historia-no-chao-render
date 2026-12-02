@@ -80,3 +80,14 @@ def janelas(ev, lead=0.15, tail=0.40, gap=0.05, min_dur=0.9, lim0=None, lim1=Non
         if k + 1 < len(ev): b = min(b, ev[k + 1]["t0"] - lead - gap) if (ev[k + 1]["t0"] - lead - gap) - a >= 0.5 else b
         e["a"], e["b"] = a, b
     return ev
+
+
+def limpa_fim(t):
+    """Fim da legenda: sem ponto final nem , : ; (mantem ? e !)."""
+    t = t.rstrip()
+    while t and t[-1] in ".,;:\u2026": t = t[:-1].rstrip()
+    return t
+
+def limpa_texto(t):
+    """Sem reticencias nem travessao decorativo."""
+    return t.replace("\u2026", "").replace("...", "").replace(" \u2014 ", ", ").replace("\u2014", ", ").replace(" - ", ", ")

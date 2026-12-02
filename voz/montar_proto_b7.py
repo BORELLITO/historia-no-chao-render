@@ -61,7 +61,7 @@ BOX = {"EZEQUIEL": [0.03,0.03,0.97,0.95], "BASSANO-FARTURA": [0,0,1,1], "WALDMUL
        "MARTIN-MEZZOTINTA": [0.06,0.06,0.94,0.80], "LOC-CARVALHO": [0.05,0.04,0.95,0.94], "ALDEGREVER-LAZARO": [0.0,0.0,0.98,0.60], "FUGA-V42": [0.05,0.03,0.95,0.93],
        "LOC-HEBRON": [0.05,0.05,0.95,0.88], "WEST-FUGA": [0,0,1,1]}
 usadas = sorted({s["src"] for s in shots}); P = {u: {"box": BOX[u], "sepia": False} for u in usadas}
-cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v3", "karaoke": True, "cap_px": 60, "cap_chars": 42, "cap_bottom": 120, "plates": P, "shots": shots}
+cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v4", "karaoke": False, "cap_px": 120, "cap_chars": 42, "cap_bottom": 230, "plates": P, "shots": shots}
 json.dump(cfg, open(R / "hnc/shots_proto_b7.json", "w"), ensure_ascii=False, indent=1)
 tot = sum(s["dur"] for s in shots) - OVS * sum(1 for s in shots[1:] if s["in"] in OVK)
 print("shots", len(shots), "dur_total_s", round(tot, 2), "fim_t1", round(fim_t1, 2), [round(s["dur"], 2) for s in shots])
