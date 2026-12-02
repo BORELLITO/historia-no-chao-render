@@ -81,7 +81,7 @@ def flush():
     global cur
     if cur: chunks.append(cur); cur = []
 for k, t in enumerate(toks):
-    if cur and (t[2] != cur[-1][2] or len(cur) >= 3): flush()
+    if cur and (t[2] != cur[-1][3] or len(cur) >= 3): flush()
     cur.append((k, t[0], t[1], t[2]))
     if t[0][-1] in ",:.": flush()
 flush()
@@ -153,7 +153,7 @@ n0 = 3 if mus else 2
 fc = []; last = "[0:v]"
 allc = caps + [(f"{OUT}/marca.png", 0.4, T, (int(W*0.6), 60))]
 for k, (png, t0, t1, sz) in enumerate(allc):
-    ins += ["-loop", "1", "-t", f"{t1-t0:.2f}", "-i", png]
+    ins += ["-loop", "1", "-t", f"{max(0.3, t1-t0):.2f}", "-i", png]
     idx = n0+k; isfecho = png.endswith("fecho.png"); ismarca = png.endswith("marca.png")
     y = f"{int(H*0.86)}" if ismarca else (f"{int(H*0.60)}" if isfecho else f"{int(H*0.52)}-h/2")
     fc.append(f"[{idx}:v]format=rgba,fade=t=in:st=0:d=0.18:alpha=1,fade=t=out:st={max(0, t1-t0-0.18):.2f}:d=0.18:alpha=1,setpts=PTS+{t0:.2f}/TB[c{k}]")
