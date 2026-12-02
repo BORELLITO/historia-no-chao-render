@@ -173,7 +173,7 @@ if mus:
     fc.append(f"[1:a]apad=whole_dur={T},asplit=2[va][vs]")
     fc.append(f"[2:a]atrim=0:{T},volume=0.30,afade=t=in:st=0:d=2.5,afade=t=out:st={T-3.5:.2f}:d=3.5[m]")
     fc.append("[m][vs]sidechaincompress=threshold=0.03:ratio=3:attack=80:release=1200[md]")
-    fc.append("[va][md]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,alimiter=limit=0.84[aout]")
+    fc.append("[va][md]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,alimiter=limit=0.84:level=0[aout]")
 else:
     fc.append(f"[1:a]apad=whole_dur={T},loudnorm=I=-16:TP=-1.5:LRA=11[aout]")
 fcfile = f"{OUT}/fc.txt"; open(fcfile, "w").write(";\n".join(fc))

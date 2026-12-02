@@ -56,13 +56,13 @@
    "name": "Mixkit 48025 lua entre nuvens",
    "url": "https://assets.mixkit.co/videos/48025/48025-720.mp4",
    "lic": "Mixkit Free Video License",
-   "cx": 0.5
+   "cx": 0.62
   },
   {
    "name": "Mixkit 45587 lua azulada entre nuvens",
    "url": "https://assets.mixkit.co/videos/45587/45587-720.mp4",
    "lic": "Mixkit Free Video License",
-   "cx": 0.5
+   "cx": 0.36
   },
   {
    "name": "Mixkit 4433 lua nascendo",
@@ -71,5 +71,5 @@
    "cx": 0.5
   }
  ],
- "nonce": "p4"
+ "nonce": "p5"
 }
