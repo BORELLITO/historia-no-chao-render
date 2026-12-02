@@ -1,0 +1,20 @@
+[
+ {
+  "id": "MARSABA",
+  "licenca": "PDM (API Wellcome)",
+  "px": "3187x2207",
+  "url": "https://iiif.wellcomecollection.org/image/V0049462/full/full/0/default.jpg"
+ },
+ {
+  "id": "USDUM-PILAR",
+  "licenca": "LoC: No known restrictions",
+  "px": "4200x3129",
+  "url": "https://tile.loc.gov/storage-services/master/pnp/matpc/01700/01779u.tif"
+ },
+ {
+  "id": "AMANHECER-SODOMA",
+  "licenca": "LoC: No known restrictions",
+  "px": "4200x3081",
+  "url": "https://tile.loc.gov/storage-services/master/pnp/matpc/01700/01781u.tif"
+ }
+]
