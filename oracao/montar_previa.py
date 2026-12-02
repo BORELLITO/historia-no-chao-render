@@ -17,7 +17,9 @@ LINES = cfg.get("lines", LINES)
 EMPH = set(cfg["emph"]) if "emph" in cfg else {"vencido", "tudo", "calei", "choro", "sorriso", "nome", "maos", "casa", "amanha", "repousar", "comigo", "amem", "dia"}
 def norm(s): return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", s.lower()).encode("ascii", "ignore").decode())
 def run(a, **k):
-    r = subprocess.run(a, capture_output=True, text=True, **k)
+    k.setdefault("timeout", 300)
+    try: r = subprocess.run(a, capture_output=True, text=True, stdin=subprocess.DEVNULL, **k)
+    except subprocess.TimeoutExpired: print("TIMEOUT", " ".join(a)[:300], flush=True); raise SystemExit(1)
     if r.returncode: print("ERRO", " ".join(a)[:200], r.stderr[-800:]); raise SystemExit(1)
     return r
 def get(u, binary=True, t=120):
@@ -188,7 +190,7 @@ starts = [0.0] + [max(0.5, line_t0[l]-0.15) for l in SHOT_LINES[1:]]
 ends = starts[1:] + [T]
 os.makedirs(f"{OUT}/cl", exist_ok=True); parts = []
 for i, c in enumerate(clips):
-    f = f"{OUT}/cl/{i:02d}.src"
+    f = f"{OUT}/cl/{i:02d}.src"; print("clipe", i, c["name"], flush=True)
     if not os.path.exists(f):
         open(f, "wb").write(get(c["url"], True, 300)); time.sleep(3)
     dur = ends[i]-starts[i]; p = f"{OUT}/cl/{i:02d}.mp4"
