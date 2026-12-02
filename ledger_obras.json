@@ -1,0 +1,44 @@
+[
+ {
+  "id": "NOITE-RUA",
+  "licenca": "PDM (API Wellcome)",
+  "px": "2159x3342",
+  "url": "https://iiif.wellcomecollection.org/image/V0034236/full/full/0/default.jpg"
+ },
+ {
+  "id": "DURER-FUGA",
+  "licenca": "Public domain | pd",
+  "px": "3220x4000",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Albrecht_D%C3%BCrer_-_Lot%27s_Flight_-_National_Gallery_of_Art.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled"
+ },
+ {
+  "id": "LO-FUGA",
+  "licenca": "PDM (API Wellcome)",
+  "px": "3000x2347",
+  "url": "https://iiif.wellcomecollection.org/image/V0034239/full/full/0/default.jpg"
+ },
+ {
+  "id": "MULHER-OLHA",
+  "licenca": "PDM (API Wellcome)",
+  "px": "2472x2940",
+  "url": "https://iiif.wellcomecollection.org/image/V0034240/full/full/0/default.jpg"
+ },
+ {
+  "id": "MARTIN-LITO",
+  "licenca": "PDM (API Wellcome)",
+  "px": "3072x2220",
+  "url": "https://iiif.wellcomecollection.org/image/V0034238/full/full/0/default.jpg"
+ },
+ {
+  "id": "SAL-PILAR",
+  "licenca": "PDM (API Wellcome)",
+  "px": "2320x3354",
+  "url": "https://iiif.wellcomecollection.org/image/V0034241/full/full/0/default.jpg"
+ },
+ {
+  "id": "HADEN-SAL",
+  "licenca": "CC0",
+  "px": "3400x2629",
+  "url": "https://openaccess-cdn.clevelandart.org/1947.423/1947.423_print.jpg"
+ }
+]
