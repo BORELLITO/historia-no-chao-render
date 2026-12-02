@@ -19,7 +19,8 @@ def norm(s): return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", s.lowe
 def run(a, **k):
     k.setdefault("timeout", 300)
     try: r = subprocess.run(a, capture_output=True, text=True, stdin=subprocess.DEVNULL, **k)
-    except subprocess.TimeoutExpired: print("TIMEOUT", " ".join(a)[:300], flush=True); raise SystemExit(1)
+    except subprocess.TimeoutExpired as e:
+        print("TIMEOUT", " ".join(a)[:120], "STDERR:", (e.stderr or b"")[-900:] if isinstance(e.stderr, (bytes, str)) else "", flush=True); raise SystemExit(1)
     if r.returncode: print("ERRO", " ".join(a)[:200], r.stderr[-800:]); raise SystemExit(1)
     return r
 def get(u, binary=True, t=120):
@@ -231,7 +232,7 @@ else:
     fc.append(f"[1:a]apad=whole_dur={T},loudnorm=I=-16:TP=-1.5:LRA=11[aout]")
 fcfile = f"{OUT}/fc.txt"; open(fcfile, "w").write(";\n".join(fc))
 fin = f"{OUT}/PREVIA_oracao_{W}x{H}.mp4"
-run([FF, "-y"] + ins + ["-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]", "-t", str(T), "-c:v", "libx264", "-crf", "23", "-preset", "veryfast", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", fin])
+run([FF, "-y"] + ins + ["-filter_complex", ";".join(fc), "-map", "[vout]", "-map", "[aout]", "-t", str(T), "-c:v", "libx264", "-crf", "23", "-preset", "veryfast", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", fin], timeout=900)
 run([FF, "-y", "-i", fin, "-vf", f"fps=12/{T},scale=270:-1,tile=6x2", "-frames:v", "1", f"{OUT}/folha.jpg"])
 cred = ["CREDITOS / LICENCAS (a conferir pagina por pagina antes de publicar):"] + [f"- {c['name']}: {c['url']} | {c['lic']}" for c in clips] + [f"- Musica Mixkit: {cfg['musica']} (Mixkit License) {'OK' if mus else 'NAO BAIXADA'}", "- Fonte: Playfair Display (OFL)", "- Voz: ElevenLabs eleven_v4, Johnes Bittar (sintetica)"]
 open(f"{OUT}/creditos.txt", "w").write("\n".join(cred)+"\n"); print("\n".join(cred)); print("PREVIA", fin, T, "s; musica:", bool(mus))
