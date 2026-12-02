@@ -11,7 +11,7 @@ al = json.load(open(R / "voz/alinhamento.json")); gw = [w for w in global_words(
 OVK = ("dissolve", "flare", "mist")
 PLANOS = [
  ("REMBRANDT-LUZ", "O Senhor diz que o clamor contra Sodoma e Gomorra cresceu, e que o pecado delas é muito grave. Vai descer para ver.", [0.394, 0.521, 0.85], [0.447, 0.543, 0.6], {"bloom": 0.45, "haze": 0.08}, "dissolve"),
- ("LO-PORTAO", "O texto fala de um clamor, e esse clamor chegou até Deus. Dois dos homens seguem para a cidade.", [0.413, 0.413, 0.8], [0.478, 0.424, 0.58], {"haze": 0.10}, "mist"),
+ ("RIJKS-LO-PORTA", "O texto fala de um clamor, e esse clamor chegou até Deus. Dois dos homens seguem para a cidade.", [0.42, 0.42, 0.80], [0.47, 0.44, 0.58], {"haze": 0.10}, "mist"),
  ("BOS-INTERCESSAO", "Abraão fica. E faz algo inesperado diante de uma sentença: se aproxima.", [0.713, 0.488, 0.62], [0.755, 0.476, 0.55], {"haze": 0.08}, "dissolve"),
  ("BOS-INTERCESSAO", "Ele pergunta: o Juiz de toda a terra não faria justiça? Destruiria o justo junto com o ímpio?", [0.755, 0.476, 0.55], [0.819, 0.5, 0.55], {"haze": 0.08}, "cut"),
  ("BOS-INTERCESSAO", "E se houver cinquenta justos? Deus responde: por causa de cinquenta, pouparia a cidade inteira.", [0.819, 0.5, 0.55], [0.734, 0.463, 0.58], {"haze": 0.08}, "cut"),
@@ -38,7 +38,7 @@ for i, ((src, txt, a, b, fx, ent), s) in enumerate(zip(PLANOS, seg)):
     kara = [[round(w["ini"] - t0, 3), round(w["fim"] - t0, 3)] for w in s]
     f = {"parallax": 120, "bloom": 0.45, "haze": 0.05, "grade": GRADE, "tone": TONE}; f.update(fx)
     shots.append({"dur": dur + 0.001, "cap": txt, "kara": kara, "cap_pos": "bottom", "in": ent, "src": src, "a": a, "b": b, "fx": f})
-BOX = {"REMBRANDT-LUZ": [0.03, 0.03, 0.97, 0.97], "LO-PORTAO": [0.04, 0.04, 0.96, 0.96], "BOS-INTERCESSAO": [0.03, 0.04, 0.97, 0.86]}
+BOX = {"REMBRANDT-LUZ": [0.03, 0.03, 0.97, 0.97], "RIJKS-LO-PORTA": [0.04, 0.05, 0.96, 0.95], "BOS-INTERCESSAO": [0.03, 0.04, 0.97, 0.86]}
 usadas = sorted({s["src"] for s in shots}); P = {u: {"box": BOX[u], "sepia": False} for u in usadas}
 cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v4", "karaoke": False, "cap_px": 120, "cap_chars": 42, "cap_bottom": 230, "plates": P, "shots": shots}
 json.dump(cfg, open(R / "hnc/shots_proto_b4a.json", "w"), ensure_ascii=False, indent=1)

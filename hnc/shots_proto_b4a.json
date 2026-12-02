@@ -19,21 +19,21 @@
    ],
    "sepia": false
   },
-  "LO-PORTAO": {
-   "box": [
-    0.04,
-    0.04,
-    0.96,
-    0.96
-   ],
-   "sepia": false
-  },
   "REMBRANDT-LUZ": {
    "box": [
     0.03,
     0.03,
     0.97,
     0.97
+   ],
+   "sepia": false
+  },
+  "RIJKS-LO-PORTA": {
+   "box": [
+    0.04,
+    0.05,
+    0.96,
+    0.95
    ],
    "sepia": false
   }
@@ -256,15 +256,15 @@
    ],
    "cap_pos": "bottom",
    "in": "mist",
-   "src": "LO-PORTAO",
+   "src": "RIJKS-LO-PORTA",
    "a": [
-    0.413,
-    0.413,
+    0.42,
+    0.42,
     0.8
    ],
    "b": [
-    0.478,
-    0.424,
+    0.47,
+    0.44,
     0.58
    ],
    "fx": {
