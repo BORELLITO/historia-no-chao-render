@@ -117,7 +117,7 @@ def card(text, size, fn, small=None):
         size -= 2
     if not ls: ls = [text]
     lh = int(size*1.22); sw = max(2, int(size*0.035))
-    im = Image.new("RGBA", (w, int(lh*len(ls) + size*0.5 + (size*0.7 if small else 0))), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    im = Image.new("RGBA", (w, int(lh*len(ls) + size*0.5 + (size*1.6 if small else 0))), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); sd = ImageDraw.Draw(sh)
     for j, l in enumerate(ls):
         x = (w-d.textlength(l, font=f))/2; y = 4 + j*lh
@@ -131,8 +131,8 @@ def card(text, size, fn, small=None):
         if meas.textlength(small, font=g) > w-24:
             ws = small.split(); h = len(ws)//2; lines = [" ".join(ws[:h]), " ".join(ws[h:])]
         for j, l in enumerate(lines):
-            tw2 = d.textlength(l, font=g); d.text(((w-tw2)/2, 4+lh*len(ls)+j*int(size*0.6)), l, font=g, fill=(252, 247, 238, 240), stroke_width=1, stroke_fill=(0,0,0,120))
-        im = im.crop((0, 0, w, int(lh*len(ls)+size*0.5+size*0.6*len(lines))+8))
+            tw2 = d.textlength(l, font=g); d.text(((w-tw2)/2, 4+lh*len(ls)+int(size*0.25)+j*int(size*0.66)), l, font=g, fill=(252, 247, 238, 240), stroke_width=1, stroke_fill=(0,0,0,120))
+        im = im.crop((0, 0, w, int(lh*len(ls)+size*0.3+size*0.66*len(lines))+16))
     im.save(fn); return im.size
 
 base = int(W*0.135)
