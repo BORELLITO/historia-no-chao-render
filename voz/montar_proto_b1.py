@@ -12,7 +12,7 @@ OVK = ("dissolve", "flare", "mist")
 PLANOS = [
  ("LEAR-MASADA", "Ele acordou cedo. Foi até o lugar onde, na véspera, tinha estado diante do Senhor.", [.52, .50, .96], [.40, .36, .56], {"rays": 0.25, "haze": 0.08}, "dissolve"),
  ("HUNT-MARMORTO", "Olhou para o vale. E viu a fumaça subindo da terra, como a fumaça de uma fornalha.", [.18, .50, .78], [.72, .46, .56], {"smoke": {"t0": 2.16, "k": 0.85, "x": 0.55}, "haze": 0.10}, "mist"),
- ("VELLERT-VITRAL", "O nome dele era Abraão.", [.45, .66, .85], [.45, .24, .55], {"bloom": 0.6, "parallax": 30}, "flare"),
+ ("ABRAAO-VERMELHO", "O nome dele era Abraão.", [.50, .45, .90], [.33, .34, .60], {"bloom": 0.4, "parallax": 30}, "flare"),
  ("MARTIN-SODOMA", "A cidade que ardia lá embaixo era Sodoma.", [.50, .52, .56], [.50, .50, 1.0], {"embers": 0.8, "fire": True, "bloom": 0.7}, "flare"),
  ("PATINIR-SODOMA", "O texto não registra o que ele sentiu. Só registra o que ele viu.", [.45, .18, .95], [.38, .62, .55], {"embers": 0.3, "fire": True}, "mist"),
  ("ROBERTS-HEBRON-CMA", "Para entender, precisamos voltar para a véspera. E para um número em que Abraão parou.", [.55, .22, .95], [.42, .70, .58], {"rays": 0.15}, "dissolve"),
@@ -37,7 +37,7 @@ for i, ((src, txt, a, b, fx, ent), s) in enumerate(zip(PLANOS, seg)):
     kara = [[round(w["ini"] - t0, 3), round(w["fim"] - t0, 3)] for w in s]
     f = {"parallax": 90, "bloom": 0.45, "haze": 0.05, "grade": GRADE, "tone": TONE}; f.update(fx)
     shots.append({"dur": dur + 0.001, "cap": txt, "kara": kara, "cap_pos": "bottom", "in": ent, "src": src, "a": a, "b": b, "fx": f})
-BOX = {"LEAR-MASADA": [0.0, 0.0, 1.0, 1.0], "HUNT-MARMORTO": [0.0, 0.0, 1.0, 0.44], "VELLERT-VITRAL": [0.15, 0.0, 0.85, 0.70],
+BOX = {"LEAR-MASADA": [0.0, 0.0, 1.0, 1.0], "HUNT-MARMORTO": [0.0, 0.0, 1.0, 0.44], "ABRAAO-VERMELHO": [0.0, 0.0, 1.0, 1.0],
        "MARTIN-SODOMA": [0.0, 0.0, 1.0, 1.0], "PATINIR-SODOMA": [0.0, 0.0, 0.70, 0.62], "ROBERTS-HEBRON-CMA": "auto"}
 usadas = sorted({s["src"] for s in shots}); P = {u: {"box": BOX[u], "sepia": False} for u in usadas}
 cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v4", "karaoke": False, "cap_px": 120, "cap_chars": 42, "cap_bottom": 230, "plates": P, "shots": shots}

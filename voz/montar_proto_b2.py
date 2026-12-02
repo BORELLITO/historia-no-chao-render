@@ -10,11 +10,11 @@ al = json.load(open(R / "voz/alinhamento.json")); gw = [w for w in global_words(
 # (chapa, texto, mov a, mov b, fx extra, entrada)
 OVK = ("dissolve", "flare", "mist")
 PLANOS = [
- ("COROT-SODOMA", "Muita gente conhece o final: fogo, enxofre,", [.22, .40, .80], [.78, .34, .62], {"haze": 0.10, "embers": 0.25}, "dissolve"),
+ ("FOGO-WELLCOME", "Muita gente conhece o final: fogo, enxofre,", [.30, .45, .85], [.70, .40, .60], {"haze": 0.10, "embers": 0.25}, "dissolve"),
  ("HADEN-SAL", "uma mulher virando sal.", [0.5, 0.394, 0.85], [0.585, 0.351, 0.62], {"haze": 0.12}, "flare"),
  ("GUARDI-ANJOS", "Mas o começo costuma ficar de fora.", [0.32, 0.24, 0.62], [0.3, 0.22, 0.56], {"rays": 0.15}, "dissolve"),
  ("MICH-EZEQUIEL", "E o que a própria Bíblia diz, em outro livro, sobre a culpa de Sodoma, também fica de fora.", [0.317, 0.256, 0.85], [0.317, 0.244, 0.58], {"bloom": 0.5}, "mist"),
- ("BOS-INTERCESSAO", "No caminho, você vai ver um homem interceder diante de Deus,", [0.691, 0.513, 0.6], [0.777, 0.539, 0.55], {"haze": 0.08}, "dissolve"),
+ ("AMIGONI-ANJOS", "No caminho, você vai ver um homem interceder diante de Deus,", [0.35, 0.46, 0.70], [0.45, 0.52, 0.60], {"haze": 0.08}, "dissolve"),
  ("ALDEGREVER-PORTA", "e uma porta que não abria.", [0.448, 0.354, 0.75], [0.552, 0.375, 0.58], {}, "cut"),
  ("ROBERTS-MOABE", "E, no fim, uma resposta que raramente cabe numa frase só.", [.55, .30, .95], [.50, .64, .60], {"rays": 0.12, "haze": 0.08}, "mist"),
  ("GUARDI-REFEICAO", "Tudo começa com uma refeição.", [0.45, 0.3, 0.85], [0.5, 0.32, 0.6], {"bloom": 0.4}, "dissolve"),
@@ -40,8 +40,8 @@ for i, ((src, txt, a, b, fx, ent), s) in enumerate(zip(PLANOS, seg)):
     kara = [[round(w["ini"] - t0, 3), round(w["fim"] - t0, 3)] for w in s]
     f = {"parallax": 90, "bloom": 0.45, "haze": 0.05, "grade": GRADE, "tone": TONE}; f.update(fx)
     shots.append({"dur": dur + 0.001, "cap": txt, "kara": kara, "cap_pos": "bottom", "in": ent, "src": src, "a": a, "b": b, "fx": f})
-BOX = {"COROT-SODOMA": [0.0, 0.0, 1.0, 0.40], "HADEN-SAL": [0.03, 0.03, 0.97, 0.97], "GUARDI-ANJOS": [0.0, 0.0, 1.0, 1.0], "MICH-EZEQUIEL": [0.22, 0.0, 0.85, 0.82],
-       "BOS-INTERCESSAO": [0.03, 0.04, 0.97, 0.80], "ALDEGREVER-PORTA": [0.02, 0.02, 0.98, 0.98], "ROBERTS-MOABE": [0.0, 0.0, 1.0, 1.0], "GUARDI-REFEICAO": [0.0, 0.0, 1.0, 1.0]}
+BOX = {"FOGO-WELLCOME": [0.0, 0.0, 1.0, 0.92], "HADEN-SAL": [0.03, 0.03, 0.97, 0.97], "GUARDI-ANJOS": [0.0, 0.0, 1.0, 1.0], "MICH-EZEQUIEL": [0.22, 0.0, 0.85, 0.82],
+       "AMIGONI-ANJOS": [0.06, 0.03, 0.94, 0.88], "ALDEGREVER-PORTA": [0.02, 0.02, 0.98, 0.98], "ROBERTS-MOABE": [0.0, 0.0, 1.0, 1.0], "GUARDI-REFEICAO": [0.0, 0.0, 1.0, 1.0]}
 usadas = sorted({s["src"] for s in shots}); P = {u: {"box": BOX[u], "sepia": False} for u in usadas}
 cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v4", "karaoke": False, "cap_px": 120, "cap_chars": 42, "cap_bottom": 230, "plates": P, "shots": shots}
 json.dump(cfg, open(R / "hnc/shots_proto_b2.json", "w"), ensure_ascii=False, indent=1)

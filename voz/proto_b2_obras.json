@@ -39,5 +39,16 @@
   "id": "GUARDI-REFEICAO",
   "fonte": "cleveland",
   "ref": "1952.235.4"
+ },
+ {
+  "id": "FOGO-WELLCOME",
+  "fonte": "wellcome",
+  "ref": "V0034238"
+ },
+ {
+  "id": "AMIGONI-ANJOS",
+  "fonte": "url",
+  "ref": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Joseph_Wagner_%28publisher%29_after_Jacopo_Amigoni%2C_Abraham_Kneeling_before_the_Three_Angels%2C_c._1745%2C_NGA_65598.jpg",
+  "lic": "CC0 (NGA 65598, Wikimedia Commons)"
  }
 ]

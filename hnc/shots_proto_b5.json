@@ -10,15 +10,6 @@
  "cap_chars": 42,
  "cap_bottom": 230,
  "plates": {
-  "BOL-REFEICAO": {
-   "box": [
-    0.0,
-    0.0,
-    1.0,
-    1.0
-   ],
-   "sepia": false
-  },
   "CEGOS-PORTA": {
    "box": [
     0.04,
@@ -34,6 +25,15 @@
     0.03,
     0.97,
     0.7
+   ],
+   "sepia": false
+  },
+  "LAIRESSE-ABRAAO": {
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
    ],
    "sepia": false
   },
@@ -543,16 +543,16 @@
    ],
    "cap_pos": "bottom",
    "in": "dissolve",
-   "src": "BOL-REFEICAO",
+   "src": "LAIRESSE-ABRAAO",
    "a": [
-    0.45,
-    0.64,
-    0.62
+    0.5,
+    0.4,
+    0.85
    ],
    "b": [
     0.55,
-    0.63,
-    0.57
+    0.32,
+    0.62
    ],
    "fx": {
     "parallax": 120,

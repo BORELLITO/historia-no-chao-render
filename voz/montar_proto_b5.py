@@ -14,7 +14,7 @@ PLANOS = [
  ("LO-PORTAO", "Ló, sentado à porta da cidade, se levanta, curva-se e os convida para a sua casa.", [0.446, 0.413, 0.65], [0.522, 0.435, 0.58], {"haze": 0.10}, "cut"),
  ("LO-PORTAO", "Eles recusam. Ló insiste, e eles aceitam. Por que tanta insistência? O relato não explica.", [0.522, 0.435, 0.58], [0.391, 0.413, 0.6], {"haze": 0.10}, "cut"),
  ("GALLE-MULTIDAO", "Antes de dormirem, a casa é cercada. Jovens e velhos, a cidade inteira. Queriam os visitantes. Queriam abusar deles.", [0.287, 0.463, 0.85], [0.5, 0.478, 0.65], {"haze": 0.10}, "dissolve"),
- ("BOL-REFEICAO", "Lembra da cena em Manre? Um homem idoso correu para acolher estranhos.", [0.45, 0.64, 0.62], [0.55, 0.63, 0.57], {"bloom": 0.40, "haze": 0.06}, "dissolve"),
+ ("LAIRESSE-ABRAAO", "Lembra da cena em Manre? Um homem idoso correu para acolher estranhos.", [0.50, 0.40, 0.85], [0.55, 0.32, 0.62], {"bloom": 0.40, "haze": 0.06}, "dissolve"),
  ("GALLE-MULTIDAO", "Em Sodoma, uma cidade inteira cercou uma casa para abusar deles.", [0.606, 0.463, 0.85], [0.287, 0.463, 0.62], {"haze": 0.10}, "cut"),
  ("GALLE-MULTIDAO", "Ló sai, fecha a porta atrás de si e pede que não façam esse mal.", [0.287, 0.463, 0.62], [0.766, 0.463, 0.58], {"haze": 0.10}, "cut"),
  ("GALLE-MULTIDAO", "A resposta é desprezo: este estrangeiro quer ser juiz? E ameaçam tratá-lo pior do que aos visitantes.", [0.766, 0.463, 0.58], [0.5, 0.478, 0.56], {"haze": 0.10}, "cut"),
@@ -43,7 +43,7 @@ for i, ((src, txt, a, b, fx, ent), s) in enumerate(zip(PLANOS, seg)):
     kara = [[round(w["ini"] - t0, 3), round(w["fim"] - t0, 3)] for w in s]
     f = {"parallax": 120, "bloom": 0.45, "haze": 0.05, "grade": GRADE, "tone": TONE}; f.update(fx)
     shots.append({"dur": dur + 0.001, "cap": txt, "kara": kara, "cap_pos": "bottom", "in": ent, "src": src, "a": a, "b": b, "fx": f})
-BOX = {"LO-PORTAO": [0.04, 0.04, 0.96, 0.96], "GALLE-MULTIDAO": [0.03, 0.03, 0.97, 0.70], "BOL-REFEICAO": [0.0, 0.0, 1.0, 1.0], "CEGOS-PORTA": [0.04, 0.03, 0.96, 0.84]}
+BOX = {"LO-PORTAO": [0.04, 0.04, 0.96, 0.96], "GALLE-MULTIDAO": [0.03, 0.03, 0.97, 0.70], "LAIRESSE-ABRAAO": [0.0, 0.0, 1.0, 1.0], "CEGOS-PORTA": [0.04, 0.03, 0.96, 0.84]}
 usadas = sorted({s["src"] for s in shots}); P = {u: {"box": BOX[u], "sepia": False} for u in usadas}
 cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v4", "karaoke": False, "cap_px": 120, "cap_chars": 42, "cap_bottom": 230, "plates": P, "shots": shots}
 json.dump(cfg, open(R / "hnc/shots_proto_b5.json", "w"), ensure_ascii=False, indent=1)

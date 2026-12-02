@@ -19,21 +19,21 @@
    ],
    "sepia": false
   },
-  "BOS-INTERCESSAO": {
+  "AMIGONI-ANJOS": {
    "box": [
+    0.06,
     0.03,
-    0.04,
-    0.97,
-    0.8
+    0.94,
+    0.88
    ],
    "sepia": false
   },
-  "COROT-SODOMA": {
+  "FOGO-WELLCOME": {
    "box": [
     0.0,
     0.0,
     1.0,
-    0.4
+    0.92
    ],
    "sepia": false
   },
@@ -119,16 +119,16 @@
    ],
    "cap_pos": "bottom",
    "in": "dissolve",
-   "src": "COROT-SODOMA",
+   "src": "FOGO-WELLCOME",
    "a": [
-    0.22,
-    0.4,
-    0.8
+    0.3,
+    0.45,
+    0.85
    ],
    "b": [
-    0.78,
-    0.34,
-    0.62
+    0.7,
+    0.4,
+    0.6
    ],
    "fx": {
     "parallax": 90,
@@ -453,16 +453,16 @@
    ],
    "cap_pos": "bottom",
    "in": "dissolve",
-   "src": "BOS-INTERCESSAO",
+   "src": "AMIGONI-ANJOS",
    "a": [
-    0.691,
-    0.513,
-    0.6
+    0.35,
+    0.46,
+    0.7
    ],
    "b": [
-    0.777,
-    0.539,
-    0.55
+    0.45,
+    0.52,
+    0.6
    ],
    "fx": {
     "parallax": 90,

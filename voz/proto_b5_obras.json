@@ -18,5 +18,11 @@
   "id": "CEGOS-PORTA",
   "fonte": "wellcome",
   "ref": "V0034236"
+ },
+ {
+  "id": "LAIRESSE-ABRAAO",
+  "fonte": "url",
+  "ref": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Paris_-_Mus%C3%A9e_du_Louvre_-_G%C3%A9rard_de_Lairesse_-_Abraham_et_les_trois_anges_-_RF_1964-8.jpg/3840px-Paris_-_Mus%C3%A9e_du_Louvre_-_G%C3%A9rard_de_Lairesse_-_Abraham_et_les_trois_anges_-_RF_1964-8.jpg",
+  "lic": "Public domain | pd (Louvre RF 1964-8, Wikimedia Commons)"
  }
 ]
