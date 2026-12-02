@@ -13,7 +13,8 @@ LINES = ["Pai,", "eu cheguei do jeito que deu.", "Com o corpo cansado, a cabeça
  "Tu conheces aquele nome que eu carrego no peito.", "Eu não preciso explicar. Eu deixo nas tuas mãos.", "Cuida da minha casa.",
  "Abraça quem eu amo, o que está perto e o que está longe.", "Acalma o meu medo do amanhã.",
  "Em paz me deito e logo adormeço, porque só tu, Senhor, me fazes repousar seguro.", "Fica comigo esta noite.", "Em nome de Jesus, amém."]
-EMPH = {"vencido", "tudo", "calei", "choro", "sorriso", "nome", "maos", "casa", "amanha", "repousar", "comigo", "amem", "dia"}
+LINES = cfg.get("lines", LINES)
+EMPH = set(cfg["emph"]) if "emph" in cfg else {"vencido", "tudo", "calei", "choro", "sorriso", "nome", "maos", "casa", "amanha", "repousar", "comigo", "amem", "dia"}
 def norm(s): return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFD", s.lower()).encode("ascii", "ignore").decode())
 def run(a, **k):
     r = subprocess.run(a, capture_output=True, text=True, **k)
@@ -164,7 +165,7 @@ for ci, ch in enumerate(chunks):
     fn = f"{OUT}/cap{ci:02d}.png"; sizep = card(text, sz, fn); caps.append((fn, t0, max(t1, t0+0.5), sizep))
 # fecho
 fecho_t = en[-1]+0.55
-card("Você não está sozinho.", int(base*0.8), f"{OUT}/fecho.png", small="Manda para alguém que precisa dormir em paz.")
+card(cfg.get("cta1", "Você não está sozinho."), int(base*0.8), f"{OUT}/fecho.png", small=cfg.get("cta2", "Manda para alguém que precisa dormir em paz."))
 caps.append((f"{OUT}/fecho.png", fecho_t, T, (int(W*0.94), int(base*0.9*3))))
 caps[-2] = (caps[-2][0], caps[-2][1], min(caps[-2][2], fecho_t-0.05), caps[-2][3])
 import numpy as np

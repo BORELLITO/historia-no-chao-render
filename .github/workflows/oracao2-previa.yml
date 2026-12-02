@@ -1,0 +1,36 @@
+name: ORACAO ep2 previa (publico, isolado)
+# Piloto "Oracao da noite": alinha a voz e monta a PREVIA vertical na branch orfa "oracao2-previa". Sem gasto, nada aprovado, nada publicado. Nao toca nos motores dos Shorts nem do HNC.
+on:
+  push:
+    branches: ["main"]
+    paths: ["run/oracao2_previa.json"]
+permissions:
+  contents: write
+concurrency:
+  group: oracao2-previa
+  cancel-in-progress: false
+jobs:
+  previa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          python -m pip install --disable-pip-version-check -q imageio-ffmpeg pillow numpy
+          python -m pip install --disable-pip-version-check -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install --disable-pip-version-check -q transformers
+      - name: Voz aprovada (branch oracao-candidatas)
+        run: git show origin/oracao2-candidatas:voz.mp3 > /tmp/voz.mp3 && ls -la /tmp/voz.mp3
+      - name: Previa
+        run: python oracao/montar_previa.py run/oracao2_previa.json /tmp/prev
+      - name: Publica na branch oracao2-previa
+        run: |
+          git config user.name "oracao-bot"; git config user.email "oracao-bot@users.noreply.github.com"
+          mkdir /tmp/pub && cp /tmp/prev/PREVIA_*.mp4 /tmp/prev/folha.jpg /tmp/prev/creditos.txt /tmp/prev/alinhamento.json /tmp/pub/
+          git checkout -q --orphan oracao2-previa; git rm -rfq . ; cp -r /tmp/pub/. .
+          git add -A; git commit -q -m "Oracao da noite: previa (nao aprovada)"; git push -q -f origin oracao2-previa
