@@ -163,7 +163,7 @@ for ci, ch in enumerate(chunks):
     emph = any(x[2] in EMPH for x in ch); sz = int(base*(1.32 if emph else 1.0))
     fn = f"{OUT}/cap{ci:02d}.png"; sizep = card(text, sz, fn); caps.append((fn, t0, max(t1, t0+0.5), sizep))
 # fecho
-fecho_t = T-3.4
+fecho_t = en[-1]+0.55
 card("Você não está sozinho.", int(base*0.8), f"{OUT}/fecho.png", small="Manda para alguém que precisa dormir em paz.")
 caps.append((f"{OUT}/fecho.png", fecho_t, T, (int(W*0.94), int(base*0.9*3))))
 caps[-2] = (caps[-2][0], caps[-2][1], min(caps[-2][2], fecho_t-0.05), caps[-2][3])

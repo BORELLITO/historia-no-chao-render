@@ -3,7 +3,7 @@
  "H": 1920,
  "voz": "/tmp/voz.mp3",
  "musica": "possible-dreams",
- "cauda": 1.5,
+ "cauda": 4.2,
  "shot_lines": [
   0,
   2,
@@ -71,5 +71,5 @@
    "cx": 0.5
   }
  ],
- "nonce": "p10"
+ "nonce": "p11"
 }
