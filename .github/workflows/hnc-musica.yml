@@ -1,0 +1,29 @@
+name: HNC candidatas de trilha (publico)
+# Baixa trilhas Mixkit (licenca conferida na pagina) e publica trechos de 75 s na branch orfa "musica". Nada aprovado, nada publicado, sem gasto.
+on:
+  push:
+    branches: ["main"]
+    paths: ["run/musica.json"]
+permissions:
+  contents: write
+concurrency:
+  group: hnc-musica
+  cancel-in-progress: false
+jobs:
+  mus:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --disable-pip-version-check -q imageio-ffmpeg
+      - name: Baixa, mede e corta trechos
+        run: python voz/musica_candidatas.py run/musica.json /tmp/mus
+      - name: Publica na branch musica
+        run: |
+          git config user.name "hnc-mus"; git config user.email "hnc-mus@users.noreply.github.com"
+          mkdir /tmp/pub && cp /tmp/mus/* /tmp/pub/
+          git checkout -q --orphan musica; git rm -rfq . ; cp -r /tmp/pub/. .
+          git add -A; git commit -q -m "HNC EP01: candidatas de trilha (nao aprovadas)"; git push -q -f origin musica
