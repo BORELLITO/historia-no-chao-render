@@ -149,8 +149,14 @@ fecho_t = T-3.4
 card("Você não está sozinho.", int(base*0.8), f"{OUT}/fecho.png", small="Manda para alguém que precisa dormir em paz.")
 caps.append((f"{OUT}/fecho.png", fecho_t, T, (int(W*0.94), int(base*0.9*3))))
 caps[-2] = (caps[-2][0], caps[-2][1], min(caps[-2][2], fecho_t-0.05), caps[-2][3])
-mk = Image.new("RGBA", (int(W*0.6), 60), (0, 0, 0, 0)); g = font(int(W*0.035)); dd = ImageDraw.Draw(mk); tw = dd.textlength("VERBO NO CHÃO", font=g)
-dd.text(((mk.width-tw)/2, 8), "VERBO NO CHÃO", font=g, fill=(250, 243, 230, 170)); mk.save(f"{OUT}/marca.png")
+import numpy as np
+_lg = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "vnc_logo.png")).convert("RGBA")
+_a = np.array(_lg).astype(np.float32); _lum = _a[..., 0]*.299 + _a[..., 1]*.587 + _a[..., 2]*.114
+_a[(_lum < 70) & (_a[..., 3] > 0), :3] = (236, 232, 250)
+_lg = Image.fromarray(_a.astype(np.uint8)); _lg = _lg.crop(_lg.getbbox())
+_lw = int(round(210*W/1080)); _lh = int(_lg.height*_lw/_lg.width); mk = _lg.resize((_lw, _lh), Image.LANCZOS)
+_aa = np.array(mk).astype(np.float32); _aa[..., 3] *= 0.8; mk = Image.fromarray(_aa.astype(np.uint8))
+mk.save(f"{OUT}/marca.png")
 
 band = Image.new("RGBA", (W, int(H*0.30)), (0, 0, 0, 0)); bp = band.load()
 for yy in range(band.height):
@@ -187,11 +193,11 @@ ins = ["-i", f"{OUT}/bg.mp4", "-i", VOZ] + (["-stream_loop", "-1", "-i", mus] if
 n0 = 3 if mus else 2
 ins += ["-loop", "1", "-t", str(T), "-i", f"{OUT}/banda.png"]; n0 += 1
 fc = [f"[{n0-1}:v]format=rgba[bd]", f"[0:v][bd]overlay=x=0:y={int(H*0.52-H*0.15)}:eof_action=pass:format=auto[bg0]"]; last = "[bg0]"
-allc = caps + [(f"{OUT}/marca.png", 0.4, T, (int(W*0.6), 60))]
+allc = caps + [(f"{OUT}/marca.png", 0.4, T, (_lw, _lh))]
 for k, (png, t0, t1, sz) in enumerate(allc):
     ins += ["-loop", "1", "-t", f"{max(0.3, t1-t0):.2f}", "-i", png]
     idx = n0+k; isfecho = png.endswith("fecho.png"); ismarca = png.endswith("marca.png")
-    y = f"{int(H*0.86)}" if ismarca else (f"{int(H*0.60)}" if isfecho else f"{int(H*0.52)}-h/2")
+    y = f"{int(105*W/1080)}" if ismarca else (f"{int(H*0.60)}" if isfecho else f"{int(H*0.52)}-h/2")
     fc.append(f"[{idx}:v]format=rgba,fade=t=in:st=0:d=0.18:alpha=1,fade=t=out:st={max(0, t1-t0-0.18):.2f}:d=0.18:alpha=1,setpts=PTS+{t0:.2f}/TB[c{k}]")
     fc.append(f"{last}[c{k}]overlay=x=(W-w)/2:y={y}:eof_action=pass:format=auto[o{k}]"); last = f"[o{k}]"
 fc.append(f"{last}format=yuv420p[vout]")

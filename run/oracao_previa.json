@@ -1,6 +1,6 @@
 {
- "W": 540,
- "H": 960,
+ "W": 1080,
+ "H": 1920,
  "voz": "/tmp/voz.mp3",
  "musica": "possible-dreams",
  "cauda": 1.5,
@@ -71,5 +71,5 @@
    "cx": 0.5
   }
  ],
- "nonce": "p6"
+ "nonce": "p7"
 }
