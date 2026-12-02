@@ -211,7 +211,7 @@ ins = ["-i", f"{OUT}/bg.mp4", "-i", VOZ] + (["-stream_loop", "-1", "-i", mus] if
 n0 = 3 if mus else 2
 ins += ["-loop", "1", "-t", str(T), "-i", f"{OUT}/banda.png"]; n0 += 1
 fc = [f"[{n0-1}:v]format=rgba[bd]", f"[0:v][bd]overlay=x=0:y={int(H*0.52-H*0.15)}:eof_action=pass:format=auto[bg0]"]; last = "[bg0]"
-allc = caps + [(f"{OUT}/marca.png", 0.4, T, (_lw, _lh))]
+allc = caps + [(f"{OUT}/marca.png", 0.0, T, (_lw, _lh))]
 for k, (png, t0, t1, sz) in enumerate(allc):
     ins += ["-loop", "1", "-t", f"{max(0.3, t1-t0):.2f}", "-i", png]
     idx = n0+k; isfecho = png.endswith("fecho.png"); ismarca = png.endswith("marca.png")
