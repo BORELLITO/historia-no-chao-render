@@ -52,6 +52,7 @@ if asr_words:
         for k in range(blk.size):
             st[blk.a+k] = asr_words[blk.b+k][1]; en[blk.a+k] = asr_words[blk.b+k][2]
 matched = sum(x is not None for x in st)
+if st[0] is not None and st[0] < 1.0: st[0] = 1.0; en[0] = max(en[0], 1.4)
 # interpola o que faltou (peso = n. de letras)
 SP0, SP1 = 1.0, voz_d-0.9
 i = 0
@@ -98,7 +99,10 @@ def font(sz):
         return f
     except Exception: return ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf", sz)
 def card(text, size, fn, small=None):
-    f = font(size); w = int(W*0.9); im = Image.new("RGBA", (w, int(size*1.7 + (size*1.2 if small else 0))), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    f = font(size); w = int(W*0.9)
+    while ImageDraw.Draw(Image.new('RGBA',(10,10))).textlength(text, font=f) > w-24 and size > 20:
+        size -= 2; f = font(size)
+    im = Image.new("RGBA", (w, int(size*1.7 + (size*1.2 if small else 0))), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     tw = d.textlength(text, font=f); x = (w-tw)/2; y = 4
     sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).text((x+2, y+4), text, font=f, fill=(0, 0, 0, 200)); sh = sh.filter(ImageFilter.GaussianBlur(size*0.07)); im.alpha_composite(sh)
     d.text((x, y), text, font=f, fill=(250, 243, 230, 255))
@@ -122,6 +126,11 @@ caps[-2] = (caps[-2][0], caps[-2][1], min(caps[-2][2], fecho_t-0.05), caps[-2][3
 mk = Image.new("RGBA", (int(W*0.6), 60), (0, 0, 0, 0)); g = font(int(W*0.035)); dd = ImageDraw.Draw(mk); tw = dd.textlength("VERBO NO CHÃO", font=g)
 dd.text(((mk.width-tw)/2, 8), "VERBO NO CHÃO", font=g, fill=(250, 243, 230, 170)); mk.save(f"{OUT}/marca.png")
 
+band = Image.new("RGBA", (W, int(H*0.30)), (0, 0, 0, 0)); bp = band.load()
+for yy in range(band.height):
+    a = int(95*max(0.0, 1-abs(yy-band.height/2)/(band.height/2))**0.8)
+    for xx in range(W): bp[xx, yy] = (0, 0, 0, a)
+band.save(f"{OUT}/banda.png")
 # ---------- planos
 SHOT_LINES = cfg["shot_lines"]; clips = cfg["clips"]; assert len(SHOT_LINES) == len(clips)
 starts = [0.0] + [max(0.5, line_t0[l]-0.15) for l in SHOT_LINES[1:]]
@@ -150,7 +159,8 @@ except Exception as ex: print("musica falhou", ex)
 # ---------- composicao
 ins = ["-i", f"{OUT}/bg.mp4", "-i", VOZ] + (["-stream_loop", "-1", "-i", mus] if mus else [])
 n0 = 3 if mus else 2
-fc = []; last = "[0:v]"
+ins += ["-loop", "1", "-t", str(T), "-i", f"{OUT}/banda.png"]; n0 += 1
+fc = [f"[{n0-1}:v]format=rgba[bd]", f"[0:v][bd]overlay=x=0:y={int(H*0.52-H*0.15)}:eof_action=pass:format=auto[bg0]"]; last = "[bg0]"
 allc = caps + [(f"{OUT}/marca.png", 0.4, T, (int(W*0.6), 60))]
 for k, (png, t0, t1, sz) in enumerate(allc):
     ins += ["-loop", "1", "-t", f"{max(0.3, t1-t0):.2f}", "-i", png]
@@ -163,7 +173,7 @@ if mus:
     fc.append(f"[1:a]apad=whole_dur={T},asplit=2[va][vs]")
     fc.append(f"[2:a]atrim=0:{T},volume=0.30,afade=t=in:st=0:d=2.5,afade=t=out:st={T-3.5:.2f}:d=3.5[m]")
     fc.append("[m][vs]sidechaincompress=threshold=0.03:ratio=3:attack=80:release=1200[md]")
-    fc.append("[va][md]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,alimiter=limit=0.89[aout]")
+    fc.append("[va][md]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,alimiter=limit=0.84[aout]")
 else:
     fc.append(f"[1:a]apad=whole_dur={T},loudnorm=I=-16:TP=-1.5:LRA=11[aout]")
 fcfile = f"{OUT}/fc.txt"; open(fcfile, "w").write(";\n".join(fc))
