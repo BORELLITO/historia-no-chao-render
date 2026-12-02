@@ -48,9 +48,9 @@
  ],
  "clips": [
   {
-   "name": "Commons Milky way -route 292 shiga kusatsu road- 1920x1080.webm",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Milky_way_-route_292_shiga_kusatsu_road-_1920x1080.webm",
-   "lic": "CC BY 3.0",
+   "name": "Commons Time Lapse Clouds above Steens Mountain (36203941112).webm",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Time_Lapse_Clouds_above_Steens_Mountain_%2836203941112%29.webm",
+   "lic": "Public domain",
    "cx": 0.5
   },
   {
@@ -66,15 +66,15 @@
    "cx": 0.5
   },
   {
-   "name": "Commons After Sunset on the Sandbar at the Mouth of Mission Creek.webm",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/After_Sunset_on_the_Sandbar_at_the_Mouth_of_Mission_Creek.webm",
-   "lic": "CC0",
+   "name": "Mixkit 1164-1080.mp4",
+   "url": "https://assets.mixkit.co/videos/1164/1164-1080.mp4",
+   "lic": "Mixkit Free Video License (conferir pagina)",
    "cx": 0.5
   },
   {
-   "name": "Commons Dying Light on Okanagan Mountain.webm",
-   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Dying_Light_on_Okanagan_Mountain.webm",
-   "lic": "CC0",
+   "name": "Mixkit 568-360.mp4",
+   "url": "https://assets.mixkit.co/videos/568/568-1080.mp4",
+   "lic": "Mixkit Free Video License (conferir pagina)",
    "cx": 0.5
   },
   {
@@ -110,5 +110,5 @@
  ],
  "cta1": "Você não precisa resolver tudo hoje.",
  "cta2": "Manda para alguém que não consegue dormir.",
- "nonce": "p2a"
+ "nonce": "p2b"
 }
