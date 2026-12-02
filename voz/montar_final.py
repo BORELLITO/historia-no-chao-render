@@ -40,7 +40,7 @@ g = [tr(0, 0, L1, "m1"), tr(1, 0, L2, "m2"), tr(2, 0, 40, "m3"),
      ]
 g = [x for x in g if x]
 nar = f"[3:a]aformat=sample_rates=44100:channel_layouts=stereo,atrim=0:{T},apad=whole_dur={T},asplit[n1][n2]"
-g += [nar, "[mus][n1]sidechaincompress=threshold=0.03:ratio=3:attack=80:release=1200[md]", "[n2][md]amix=inputs=2:normalize=0,alimiter=limit=0.9[mix]"]
+g += [nar, "[mus][n1]sidechaincompress=threshold=0.03:ratio=3:attack=80:release=1200[md]", "[n2][md]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5:LRA=11,alimiter=limit=0.89:level=0[mix]"]
 inp = []
 for s, _ in TRACKS: inp += ["-i", str(Q / f"MUS-MK-{s}.mp3")]
 inp += ["-i", str(tmp / "narr.wav")]
