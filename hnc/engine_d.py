@@ -76,7 +76,9 @@ def cap_masks(text, ref=None, center=False, explicit=None):
             wl.append((xa / 2, xb / 2, y0 / 2, (y0 + lh) / 2, acc / tot, (acc + w8) / tot)); acc += w8
     if ref:
         fr_, _ = _font(int(56 * SC)); d.text((W * 2 - int(120 * SC) - d.textlength(ref, font=fr_), int(100 * SC)), ref, font=fr_, fill=255)
-    ol = big.filter(ImageFilter.MaxFilter(max(3, int(11 * SC) | 1))).filter(ImageFilter.GaussianBlur(5 * SC)); return f_(big), np.clip(f_(ol) * 1.7, 0, 1), wl
+    ol = big.filter(ImageFilter.MaxFilter(max(3, int(11 * SC) | 1))).filter(ImageFilter.GaussianBlur(5 * SC)); olv = np.clip(f_(ol) * 1.7, 0, 1)
+    if CAPV4: olv = np.clip(olv + f_(big.filter(ImageFilter.MaxFilter(max(3, int(7 * SC) | 1))).filter(ImageFilter.GaussianBlur(0.8 * SC))) * 1.0, 0, 1)  # contorno nitido fino + halo suave
+    return f_(big), olv, wl
 _by = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]; BAND = (0.50 * np.clip((_by - 0.74) / 0.26, 0, 1) ** 1.4).astype(np.float32)
 MIDBAND = (0.42 * np.exp(-(((_by - 0.635) / 0.14) ** 2))).astype(np.float32)  # faixa suave atras da legenda centralizada (um pouco abaixo do meio)
 def cap_al(i, F):
@@ -226,6 +228,7 @@ if CAPV3:
     EV = LG.janelas(LG.divide_eventos(words, times), **(dict(lead=.10, tail=.35, gap=.04, min_dur=1.0) if CAPV4 else {})); print("legendas v3:", len(EV), "eventos; max linhas", max([len(e["linhas"]) for e in EV] or [0]), flush=True)
     for e in EV: e["words"] = words[e["i0"]:e["i1"] + 1]; e["tm"] = times[e["i0"]:e["i1"] + 1]; e["_m"] = None
 FADE_EV = 0.12
+LUM = [None]
 def overlay(out, g):
     t = g / FPS
     for e in EV:
@@ -242,7 +245,11 @@ def overlay(out, g):
         txm, olm, T = e["_m"]; al = min(sstep((t - e["a"]) / FADE_EV), sstep((e["b"] - t) / FADE_EV))
         sf = np.float32(max(2, 0.08 * FPS)); m = np.clip((np.float32(g) - T[..., :1]) / sf + 0.5, 0, 1) * np.clip((T[..., 1:] - np.float32(g)) / sf + 0.5, 0, 1)
         col = (WHITE * txm) if CAPV4 else ((WHITE + (OLIVE - WHITE) * m) * txm)
-        return out * (1 - BAND * (0.76 if CAPV4 else 1.0) * al) * (1 - olm * 0.85 * al) * (1 - txm * al) + col * al
+        bk = 1.0
+        if CAPV4:
+            lm = float(out[int(H * 0.70):, int(W * 0.10):int(W * 0.90)].mean()); LUM[0] = lm if LUM[0] is None else 0.9 * LUM[0] + 0.1 * lm
+            bk = 0.76 + 0.80 * float(np.clip((LUM[0] - 0.30) / 0.30, 0, 1))  # fundo claro: faixa e halo mais fortes (ate ~1,56x)
+        return out * (1 - np.clip(BAND * bk * al, 0, 0.82)) * (1 - np.clip(olm * (0.85 + 0.15 * (bk - 0.76) / 0.8) * al, 0, 1)) * (1 - txm * al) + col * al
     return out
 p = subprocess.Popen([FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "24" if PREVIEW else "21", "-preset", "veryfast" if PREVIEW else "fast", "-pix_fmt", "yuv420p", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
 stills = {}; PR = {}; TR = time.time()
