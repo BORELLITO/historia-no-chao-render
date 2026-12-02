@@ -99,17 +99,43 @@ def font(sz):
         return f
     except Exception: return ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf", sz)
 def card(text, size, fn, small=None):
-    f = font(size); w = int(W*0.9)
-    while ImageDraw.Draw(Image.new('RGBA',(10,10))).textlength(text, font=f) > w-24 and size > 20:
-        size -= 2; f = font(size)
-    im = Image.new("RGBA", (w, int(size*1.7 + (size*1.2 if small else 0))), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
-    tw = d.textlength(text, font=f); x = (w-tw)/2; y = 4
-    sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); ImageDraw.Draw(sh).text((x+2, y+4), text, font=f, fill=(0, 0, 0, 200)); sh = sh.filter(ImageFilter.GaussianBlur(size*0.07)); im.alpha_composite(sh)
-    d.text((x, y), text, font=f, fill=(250, 243, 230, 255))
+    w = int(W*0.94); meas = ImageDraw.Draw(Image.new('RGBA',(10,10)))
+    def lines_for(sz):
+        f = font(sz)
+        if meas.textlength(text, font=f) <= w-24: return [text], f
+        ws = text.split()
+        best = None
+        for i in range(1, len(ws)):
+            l1, l2 = " ".join(ws[:i]), " ".join(ws[i:])
+            m = max(meas.textlength(l1, font=f), meas.textlength(l2, font=f))
+            if best is None or m < best[0]: best = (m, [l1, l2])
+        if best and best[0] <= w-24: return best[1], f
+        return None, f
+    while True:
+        ls, f = lines_for(size)
+        if ls or size <= 24: break
+        size -= 2
+    if not ls: ls = [text]
+    lh = int(size*1.22); sw = max(2, int(size*0.035))
+    im = Image.new("RGBA", (w, int(lh*len(ls) + size*0.5 + (size*0.7 if small else 0))), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    sh = Image.new("RGBA", im.size, (0, 0, 0, 0)); sd = ImageDraw.Draw(sh)
+    for j, l in enumerate(ls):
+        x = (w-d.textlength(l, font=f))/2; y = 4 + j*lh
+        sd.text((x+2, y+5), l, font=f, fill=(0, 0, 0, 220), stroke_width=sw, stroke_fill=(0, 0, 0, 220))
+    sh = sh.filter(ImageFilter.GaussianBlur(size*0.06)); im.alpha_composite(sh)
+    for j, l in enumerate(ls):
+        x = (w-d.textlength(l, font=f))/2; y = 4 + j*lh
+        d.text((x, y), l, font=f, fill=(252, 247, 238, 255), stroke_width=sw, stroke_fill=(0, 0, 0, 120))
     if small:
-        g = font(int(size*0.42)); tw2 = d.textlength(small, font=g); d.text(((w-tw2)/2, y+size*1.5), small, font=g, fill=(250, 243, 230, 235))
+        g = font(int(size*0.5)); lines = [small]
+        if meas.textlength(small, font=g) > w-24:
+            ws = small.split(); h = len(ws)//2; lines = [" ".join(ws[:h]), " ".join(ws[h:])]
+        for j, l in enumerate(lines):
+            tw2 = d.textlength(l, font=g); d.text(((w-tw2)/2, 4+lh*len(ls)+j*int(size*0.6)), l, font=g, fill=(252, 247, 238, 240), stroke_width=1, stroke_fill=(0,0,0,120))
+        im = im.crop((0, 0, w, int(lh*len(ls)+size*0.5+size*0.6*len(lines))+8))
     im.save(fn); return im.size
-base = int(W*0.095)
+
+base = int(W*0.135)
 caps = []  # (png, t0, t1, ypos)
 for ci, ch in enumerate(chunks):
     text = " ".join(x[1] for x in ch).rstrip(",:")
@@ -120,8 +146,8 @@ for ci, ch in enumerate(chunks):
     fn = f"{OUT}/cap{ci:02d}.png"; sizep = card(text, sz, fn); caps.append((fn, t0, max(t1, t0+0.5), sizep))
 # fecho
 fecho_t = T-3.4
-card("Você não está sozinho.", int(base*0.9), f"{OUT}/fecho.png", small="Manda para alguém que precisa dormir em paz.")
-caps.append((f"{OUT}/fecho.png", fecho_t, T, (int(W*0.9), int(base*0.9*1.7+base*0.9*1.2))))
+card("Você não está sozinho.", int(base*0.8), f"{OUT}/fecho.png", small="Manda para alguém que precisa dormir em paz.")
+caps.append((f"{OUT}/fecho.png", fecho_t, T, (int(W*0.94), int(base*0.9*3))))
 caps[-2] = (caps[-2][0], caps[-2][1], min(caps[-2][2], fecho_t-0.05), caps[-2][3])
 mk = Image.new("RGBA", (int(W*0.6), 60), (0, 0, 0, 0)); g = font(int(W*0.035)); dd = ImageDraw.Draw(mk); tw = dd.textlength("VERBO NO CHÃO", font=g)
 dd.text(((mk.width-tw)/2, 8), "VERBO NO CHÃO", font=g, fill=(250, 243, 230, 170)); mk.save(f"{OUT}/marca.png")
