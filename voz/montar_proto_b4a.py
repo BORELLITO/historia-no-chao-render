@@ -10,12 +10,12 @@ al = json.load(open(R / "voz/alinhamento.json")); gw = [w for w in global_words(
 # (chapa, texto, mov a, mov b, fx extra, entrada)
 OVK = ("dissolve", "flare", "mist")
 PLANOS = [
- ("REMBRANDT-LUZ", "O Senhor diz que o clamor contra Sodoma e Gomorra cresceu, e que o pecado delas é muito grave. Vai descer para ver.", [.38, .50, .95], [.62, .40, .58], {"bloom": 0.45, "haze": 0.08}, "dissolve"),
- ("LO-PORTAO", "O texto fala de um clamor, e esse clamor chegou até Deus. Dois dos homens seguem para a cidade.", [.25, .55, .85], [.75, .45, .56], {"haze": 0.10}, "mist"),
- ("BOS-INTERCESSAO", "Abraão fica. E faz algo inesperado diante de uma sentença: se aproxima.", [.30, .40, .95], [.449, .477, .846], {"haze": 0.08}, "dissolve"),
- ("BOS-INTERCESSAO", "Ele pergunta: o Juiz de toda a terra não faria justiça? Destruiria o justo junto com o ímpio?", [.449, .477, .846], [.6075, .56, .735], {"haze": 0.08}, "cut"),
- ("BOS-INTERCESSAO", "E se houver cinquenta justos? Deus responde: por causa de cinquenta, pouparia a cidade inteira.", [.6075, .56, .735], [.80, .66, .60], {"haze": 0.08}, "cut"),
- ("BOS-INTERCESSAO", "Abraão insiste. Quarenta e cinco. Quarenta. Trinta. Vinte. Cada vez mais baixo, pedindo licença para continuar. Dez.", [.66, .60, .85], [.92, .72, .56], {"bloom": 0.3}, "cut"),
+ ("REMBRANDT-LUZ", "O Senhor diz que o clamor contra Sodoma e Gomorra cresceu, e que o pecado delas é muito grave. Vai descer para ver.", [0.394, 0.521, 0.85], [0.447, 0.543, 0.6], {"bloom": 0.45, "haze": 0.08}, "dissolve"),
+ ("LO-PORTAO", "O texto fala de um clamor, e esse clamor chegou até Deus. Dois dos homens seguem para a cidade.", [0.413, 0.413, 0.8], [0.478, 0.424, 0.58], {"haze": 0.10}, "mist"),
+ ("BOS-INTERCESSAO", "Abraão fica. E faz algo inesperado diante de uma sentença: se aproxima.", [0.713, 0.488, 0.62], [0.755, 0.476, 0.55], {"haze": 0.08}, "dissolve"),
+ ("BOS-INTERCESSAO", "Ele pergunta: o Juiz de toda a terra não faria justiça? Destruiria o justo junto com o ímpio?", [0.755, 0.476, 0.55], [0.819, 0.5, 0.55], {"haze": 0.08}, "cut"),
+ ("BOS-INTERCESSAO", "E se houver cinquenta justos? Deus responde: por causa de cinquenta, pouparia a cidade inteira.", [0.819, 0.5, 0.55], [0.734, 0.463, 0.58], {"haze": 0.08}, "cut"),
+ ("BOS-INTERCESSAO", "Abraão insiste. Quarenta e cinco. Quarenta. Trinta. Vinte. Cada vez mais baixo, pedindo licença para continuar. Dez.", [0.734, 0.463, 0.58], [0.777, 0.488, 0.55], {"bloom": 0.3}, "cut"),
 ]
 GRADE = {"sat": 0.62, "warm": 1.0, "contrast": 1.14}
 TONE = {"sh": [0.07, 0.10, 0.17], "hi": [1.0, 0.86, 0.62], "m": 0.42}  # sombras azul-petroleo profundo, luzes ambar: UMA assinatura para todas as chapas
@@ -40,7 +40,7 @@ for i, ((src, txt, a, b, fx, ent), s) in enumerate(zip(PLANOS, seg)):
     shots.append({"dur": dur + 0.001, "cap": txt, "kara": kara, "cap_pos": "bottom", "in": ent, "src": src, "a": a, "b": b, "fx": f})
 BOX = {"REMBRANDT-LUZ": [0.03, 0.03, 0.97, 0.97], "LO-PORTAO": [0.04, 0.04, 0.96, 0.96], "BOS-INTERCESSAO": [0.03, 0.04, 0.97, 0.86]}
 usadas = sorted({s["src"] for s in shots}); P = {u: {"box": BOX[u], "sepia": False} for u in usadas}
-cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v2", "karaoke": True, "cap_px": 60, "cap_chars": 42, "cap_bottom": 150, "plates": P, "shots": shots}
+cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v3", "karaoke": True, "cap_px": 60, "cap_chars": 42, "cap_bottom": 120, "plates": P, "shots": shots}
 json.dump(cfg, open(R / "hnc/shots_proto_b4a.json", "w"), ensure_ascii=False, indent=1)
 tot = sum(s["dur"] for s in shots) - OVS * sum(1 for s in shots[1:] if s["in"] in OVK)
 print("shots", len(shots), "dur_total_s", round(tot, 2), "fim_t1", round(fim_t1, 2), [round(s["dur"], 2) for s in shots])

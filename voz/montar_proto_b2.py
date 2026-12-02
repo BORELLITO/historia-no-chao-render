@@ -11,13 +11,13 @@ al = json.load(open(R / "voz/alinhamento.json")); gw = [w for w in global_words(
 OVK = ("dissolve", "flare", "mist")
 PLANOS = [
  ("COROT-SODOMA", "Muita gente conhece o final: fogo, enxofre,", [.22, .40, .80], [.78, .34, .62], {"haze": 0.10, "embers": 0.25}, "dissolve"),
- ("HADEN-SAL", "uma mulher virando sal.", [.62, .72, .80], [.70, .80, .58], {"haze": 0.12}, "flare"),
- ("GUARDI-ANJOS", "Mas o começo costuma ficar de fora.", [.40, .40, .95], [.70, .74, .58], {"rays": 0.15}, "dissolve"),
- ("MICH-EZEQUIEL", "E o que a própria Bíblia diz, em outro livro, sobre a culpa de Sodoma, também fica de fora.", [.50, .12, .92], [.50, .78, .60], {"bloom": 0.5}, "mist"),
- ("BOS-INTERCESSAO", "No caminho, você vai ver um homem interceder diante de Deus,", [.33, .45, .80], [.80, .64, .56], {"haze": 0.08}, "dissolve"),
- ("ALDEGREVER-PORTA", "e uma porta que não abria.", [.50, .28, .85], [.42, .62, .60], {}, "cut"),
+ ("HADEN-SAL", "uma mulher virando sal.", [0.5, 0.394, 0.85], [0.585, 0.351, 0.62], {"haze": 0.12}, "flare"),
+ ("GUARDI-ANJOS", "Mas o começo costuma ficar de fora.", [0.32, 0.24, 0.62], [0.3, 0.22, 0.56], {"rays": 0.15}, "dissolve"),
+ ("MICH-EZEQUIEL", "E o que a própria Bíblia diz, em outro livro, sobre a culpa de Sodoma, também fica de fora.", [0.317, 0.256, 0.85], [0.317, 0.244, 0.58], {"bloom": 0.5}, "mist"),
+ ("BOS-INTERCESSAO", "No caminho, você vai ver um homem interceder diante de Deus,", [0.691, 0.513, 0.6], [0.777, 0.539, 0.55], {"haze": 0.08}, "dissolve"),
+ ("ALDEGREVER-PORTA", "e uma porta que não abria.", [0.448, 0.354, 0.75], [0.552, 0.375, 0.58], {}, "cut"),
  ("ROBERTS-MOABE", "E, no fim, uma resposta que raramente cabe numa frase só.", [.55, .30, .95], [.50, .64, .60], {"rays": 0.12, "haze": 0.08}, "mist"),
- ("GUARDI-REFEICAO", "Tudo começa com uma refeição.", [.50, .50, .98], [.36, .62, .58], {"bloom": 0.4}, "dissolve"),
+ ("GUARDI-REFEICAO", "Tudo começa com uma refeição.", [0.45, 0.3, 0.85], [0.5, 0.32, 0.6], {"bloom": 0.4}, "dissolve"),
 ]
 GRADE = {"sat": 0.62, "warm": 1.0, "contrast": 1.14}
 TONE = {"sh": [0.07, 0.10, 0.17], "hi": [1.0, 0.86, 0.62], "m": 0.42}  # sombras azul-petroleo profundo, luzes ambar: UMA assinatura para todas as chapas
@@ -43,7 +43,7 @@ for i, ((src, txt, a, b, fx, ent), s) in enumerate(zip(PLANOS, seg)):
 BOX = {"COROT-SODOMA": [0.0, 0.0, 1.0, 0.40], "HADEN-SAL": [0.03, 0.03, 0.97, 0.97], "GUARDI-ANJOS": [0.0, 0.0, 1.0, 1.0], "MICH-EZEQUIEL": [0.22, 0.0, 0.85, 0.82],
        "BOS-INTERCESSAO": [0.03, 0.04, 0.97, 0.80], "ALDEGREVER-PORTA": [0.02, 0.02, 0.98, 0.98], "ROBERTS-MOABE": [0.0, 0.0, 1.0, 1.0], "GUARDI-REFEICAO": [0.0, 0.0, 1.0, 1.0]}
 usadas = sorted({s["src"] for s in shots}); P = {u: {"box": BOX[u], "sepia": False} for u in usadas}
-cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v2", "karaoke": True, "cap_px": 60, "cap_chars": 42, "cap_bottom": 150, "plates": P, "shots": shots}
+cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v3", "karaoke": True, "cap_px": 60, "cap_chars": 42, "cap_bottom": 120, "plates": P, "shots": shots}
 json.dump(cfg, open(R / "hnc/shots_proto_b2.json", "w"), ensure_ascii=False, indent=1)
 tot = sum(s["dur"] for s in shots) - OVS * sum(1 for s in shots[1:] if s["in"] in OVK)
 print("shots", len(shots), "dur_total_s", round(tot, 2), "fim_t1", round(fim_t1, 2), [round(s["dur"], 2) for s in shots])

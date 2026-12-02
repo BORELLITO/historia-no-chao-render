@@ -4,11 +4,11 @@
  "h": 1080,
  "overlap_s": 1.0,
  "preview_fps": 60,
- "caption_style": "v2",
+ "caption_style": "v3",
  "karaoke": true,
  "cap_px": 60,
  "cap_chars": 42,
- "cap_bottom": 150,
+ "cap_bottom": 120,
  "plates": {
   "HUNT-MARMORTO": {
    "box": [

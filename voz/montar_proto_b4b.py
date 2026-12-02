@@ -12,7 +12,7 @@ OVK = ("dissolve", "flare", "mist")
 PLANOS = [
  ("ROBERTS-JORDAO", "E a conversa termina. O relato não diz por que Abraão parou no dez.", [.30, .55, .95], [.68, .50, .60], {"haze": 0.10, "rays": 0.08}, "dissolve"),
  ("ROBERTS-ACAMPAMENTO", "Só diz que o Senhor se retira, e Abraão volta para o seu lugar.", [.70, .55, .95], [.38, .60, .60], {"haze": 0.10}, "dissolve"),
- ("BLOCKLANDT-LO", "Em Sodoma morava Ló, sobrinho dele. O texto não diz que era em Ló que Abraão pensava. Mas é difícil não se perguntar.", [.62, .21, .62], [.28, .22, .58], {"bloom": 0.3, "haze": 0.06}, "mist"),
+ ("BLOCKLANDT-LO", "Em Sodoma morava Ló, sobrinho dele. O texto não diz que era em Ló que Abraão pensava. Mas é difícil não se perguntar.", [0.628, 0.293, 0.62], [0.34, 0.317, 0.58], {"bloom": 0.3, "haze": 0.06}, "mist"),
 ]
 GRADE = {"sat": 0.62, "warm": 1.0, "contrast": 1.14}
 TONE = {"sh": [0.07, 0.10, 0.17], "hi": [1.0, 0.86, 0.62], "m": 0.42}  # sombras azul-petroleo profundo, luzes ambar: UMA assinatura para todas as chapas
@@ -37,7 +37,7 @@ for i, ((src, txt, a, b, fx, ent), s) in enumerate(zip(PLANOS, seg)):
     shots.append({"dur": dur + 0.001, "cap": txt, "kara": kara, "cap_pos": "bottom", "in": ent, "src": src, "a": a, "b": b, "fx": f})
 BOX = {"ROBERTS-JORDAO": [0.05, 0.04, 0.95, 0.88], "ROBERTS-ACAMPAMENTO": [0.05, 0.04, 0.95, 0.86], "BLOCKLANDT-LO": [0.03, 0.04, 0.97, 0.86]}
 usadas = sorted({s["src"] for s in shots}); P = {u: {"box": BOX[u], "sepia": False} for u in usadas}
-cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v2", "karaoke": True, "cap_px": 60, "cap_chars": 42, "cap_bottom": 150, "plates": P, "shots": shots}
+cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v3", "karaoke": True, "cap_px": 60, "cap_chars": 42, "cap_bottom": 120, "plates": P, "shots": shots}
 json.dump(cfg, open(R / "hnc/shots_proto_b4b.json", "w"), ensure_ascii=False, indent=1)
 tot = sum(s["dur"] for s in shots) - OVS * sum(1 for s in shots[1:] if s["in"] in OVK)
 print("shots", len(shots), "dur_total_s", round(tot, 2), "fim_t1", round(fim_t1, 2), [round(s["dur"], 2) for s in shots])

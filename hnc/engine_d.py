@@ -42,24 +42,27 @@ HAZE = cv2.resize(rng.random((7, 12)).astype(np.float32), (int(W * 1.8), H), int
 WY = ((1 - np.linspace(0, 1, H, dtype=np.float32))[:, None] ** 0.8).astype(np.float32)
 FTBIG = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", int(68 * SC))
 COL = np.array([.957, .91, .804], np.float32)
-CAPV2 = cfg.get("caption_style") == "v2"
+CAPV3 = cfg.get("caption_style") == "v3"
+CAPV2 = cfg.get("caption_style") in ("v2", "v3")
 KARA = CAPV2 and cfg.get("karaoke", True)
 OLIVE = np.array(cfg.get("karaoke_rgb", [.72, .78, .40]), np.float32)  # verde oliva claro
 def _font(px):
     for f in ("/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"):
         if os.path.exists(f): return ImageFont.truetype(f, px), os.path.basename(f)
     return ImageFont.load_default(), "default"
-def cap_masks(text, ref=None, center=False):
+def cap_masks(text, ref=None, center=False, explicit=None):
     f_ = lambda m: np.asarray(m.resize((W, H), Image.LANCZOS)).astype(np.float32)[..., None] / 255
     if not CAPV2:
         big = Image.new("L", (W * 2, H * 2), 0); d = ImageDraw.Draw(big); w = d.textlength(text, font=FTBIG); x = (W * 2 - w) / 2; y = H * 2 - int(164 * SC); d.text((x, y), text, font=FTBIG, fill=255)
         mf = max(3, int(9 * SC) | 1); ol = big.filter(ImageFilter.MaxFilter(mf)).filter(ImageFilter.GaussianBlur(2 * SC)); return f_(big), np.clip(f_(ol) * 1.4, 0, 1), None
     big = Image.new("L", (W * 2, H * 2), 0); d = ImageDraw.Draw(big); fs = int(cfg.get("cap_px", 92) * SC); ft, fname = _font(fs); maxw = W * 2 * 0.78; lines = []; cur = ""; CH = cfg.get("cap_chars", 999)
-    for wd in text.split():
-        t = (cur + " " + wd).strip()
-        if (d.textlength(t, font=ft) <= maxw and len(t) <= CH) or not cur: cur = t
-        else: lines.append(cur); cur = wd
-    if cur: lines.append(cur)
+    if explicit is not None: lines = list(explicit); cur = ""
+    else:
+        for wd in text.split():
+            t = (cur + " " + wd).strip()
+            if (d.textlength(t, font=ft) <= maxw and len(t) <= CH) or not cur: cur = t
+            else: lines.append(cur); cur = wd
+        if cur: lines.append(cur)
     lh = int(fs * 1.3); top = (int(H * 2 * 0.635) - lh * len(lines) // 2) if center == 'mid_low' else ((H * 2 - lh * len(lines)) // 2 if center else H * 2 - int(cfg.get("cap_bottom", 190) * SC) - lh * len(lines))
     wl = []; tot = sum(len(w_) + 1 for w_ in text.split()) or 1; acc = 0
     for n, ln in enumerate(lines):
@@ -138,6 +141,8 @@ shots = cfg["shots"]
 for s in shots:
     s["_black"] = s.get("kind") == "black"
     if not s["_black"]: assert min(s["a"][2], s["b"][2]) >= 0.55, f"janela estreita demais em {s['src']}"
+    if CAPV3 and not s["_black"]:
+        s["_tx"] = s["_ol"] = s["_T"] = None; s["_band"] = 0; s["_K1"] = 1.0; s["_C1"] = 0; s["_dust"] = Dust(); s["_emb"] = Embers(); continue
     tx, ol, wl = cap_masks(s.get("cap", ""), s.get("ref"), center=("mid_low" if s.get("cap_pos") == "mid_low" else bool(s["_black"] or s.get("cap_pos") == "center"))); s["_tx"], s["_ol"] = tx, ol
     s["_T"] = kara_map(wl, int(s["dur"] * FPS), s.get("kara")) if (KARA and wl) else None
     band = MIDBAND if (CAPV2 and s.get("cap_pos") == "mid_low") else (BAND if (CAPV2 and not s["_black"] and s.get("cap_pos") != "center") else 0)
@@ -183,7 +188,9 @@ def render(s, i, F, pr):
             a = a * (1 - 0.55 * fld) + fld * 0.06 * WARMC
     if fx.get("fire"): a = a * np.float32(1 + 0.03 * np.sin(i * 0.8) + 0.02 * rng.normal())
     a = np.ascontiguousarray(a, dtype=np.float32); lum = cv2.cvtColor(a, GRAY); gn = rng.standard_normal((H, W), dtype=np.float32)
-    a = a * VIG + (gn * np.float32(0.016) * (np.float32(1.15) - lum))[..., None]; al = cap_al(i, F)
+    a = a * VIG + (gn * np.float32(0.016) * (np.float32(1.15) - lum))[..., None]
+    if CAPV3: return np.clip(a, 0, 1)
+    al = cap_al(i, F)
     if al >= 1: a = a * s["_K1"] + kcol(s, i)
     else: a = a * (1 - s["_band"] * al) * (1 - s["_ol"] * al * (0.75 if not CAPV2 else 0.85)); a = a * (1 - s["_tx"] * al) + kcol(s, i) * al
     return np.clip(a, 0, 1)
@@ -203,6 +210,34 @@ for si, s in enumerate(shots): s["_ov"] = OV if (si > 0 and s.get("in", "dissolv
 starts = []; pos = 0
 for si, s in enumerate(shots): pos -= s["_ov"]; starts.append(pos); pos += int(s["dur"] * FPS)
 total = pos
+EV = []
+if CAPV3:
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__))))
+    import legendas as LG
+    words, times = [], []
+    for si, s in enumerate(shots):
+        if s["_black"] or not s.get("cap"): continue
+        tk = s["cap"].split(); assert len(tk) == len(s["kara"]), f"kara != palavras no plano {si}"
+        words += tk; times += [[starts[si] / FPS + a, starts[si] / FPS + b] for a, b in s["kara"]]
+    EV = LG.janelas(LG.divide_eventos(words, times)); print("legendas v3:", len(EV), "eventos; max linhas", max([len(e["linhas"]) for e in EV] or [0]), flush=True)
+    for e in EV: e["words"] = words[e["i0"]:e["i1"] + 1]; e["tm"] = times[e["i0"]:e["i1"] + 1]; e["_m"] = None
+FADE_EV = 0.12
+def overlay(out, g):
+    t = g / FPS
+    for e in EV:
+        if not e["a"] <= t <= e["b"]: continue
+        if e["_m"] is None:
+            for o in EV: o["_m"] = None
+            txm, olm, wl = cap_masks(" ".join(e["words"]), explicit=[" ".join(l) for l in e["linhas"]])
+            T = np.full((H, W, 2), 1e9, np.float32)
+            for k, (xa, xb, ya, yb, f0, f1) in enumerate(wl):
+                x0, x1, y0, y1 = max(0, int(xa)), min(W, int(xb) + 1), max(0, int(ya)), min(H, int(yb) + 1); T[y0:y1, x0:x1, 0] = e["tm"][k][0] * FPS; T[y0:y1, x0:x1, 1] = e["tm"][k][1] * FPS
+            e["_m"] = (txm, olm, T)
+        txm, olm, T = e["_m"]; al = min(sstep((t - e["a"]) / FADE_EV), sstep((e["b"] - t) / FADE_EV))
+        sf = np.float32(max(2, 0.08 * FPS)); m = np.clip((np.float32(g) - T[..., :1]) / sf + 0.5, 0, 1) * np.clip((T[..., 1:] - np.float32(g)) / sf + 0.5, 0, 1)
+        col = (WHITE + (OLIVE - WHITE) * m) * txm
+        return out * (1 - BAND * al) * (1 - olm * 0.85 * al) * (1 - txm * al) + col * al
+    return out
 p = subprocess.Popen([FF, "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "24" if PREVIEW else "21", "-preset", "veryfast" if PREVIEW else "fast", "-pix_fmt", "yuv420p", "-movflags", "+faststart", OUT], stdin=subprocess.PIPE)
 stills = {}; PR = {}; TR = time.time()
 for g in range(total):
@@ -220,6 +255,7 @@ for g in range(total):
         if i in (F // 3, 2 * F // 3) and not s["_black"]: stills[(si, i)] = Image.fromarray((np.clip(fr, 0, 1) * 255).astype(np.uint8)).resize((480, 270))
     for si in list(PR):
         if g >= starts[si] + int(shots[si]["dur"] * FPS): del PR[si]
+    if CAPV3: out = overlay(out, g)
     fade = min(1, g / 15, (total - 1 - g) / 15); p.stdin.write((np.clip(out * fade, 0, 1) * 255).astype(np.uint8).tobytes())
 p.stdin.close(); p.wait(); el = time.time() - TR
 print(f"PERF modo={'previa' if PREVIEW else 'final'} {W}x{H} {FPS}fps quadros={total} dur_s={round(total / FPS, 1)} render_s={round(el, 1)} s_por_quadro={round(el / total, 3)} total_s={round(time.time() - T0, 1)} bytes={os.path.getsize(OUT)}")

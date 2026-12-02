@@ -11,11 +11,11 @@ al = json.load(open(R / "voz/alinhamento.json")); gw = [w for w in global_words(
 OVK = ("dissolve", "flare", "mist")
 PLANOS = [
  ("ROBERTS-VALE", "No calor do dia, em Manre, o Senhor aparece a Abraão.", [.30, .42, .95], [.56, .50, .60], {"haze": 0.12, "rays": 0.10}, "dissolve"),
- ("LEYDEN-ANJOS", "E o que Abraão vê são três homens, de pé, diante dele. Abraão, já idoso, corre ao encontro deles. Curva-se até o chão.", [.32, .19, .85], [.72, .55, .66], {"bloom": 0.35}, "flare"),
- ("BOL-REFEICAO", "Pede que fiquem. Manda assar pão, escolhe um novilho, serve coalhada e leite, e fica de pé ao lado deles, enquanto comem. Para estranhos.", [.30, .80, .62], [.70, .74, .56], {"bloom": 0.45, "haze": 0.06}, "dissolve"),
- ("GALLE-MULTIDAO", "Compare isso com o que vem depois.", [.50, .48, .95], [.66, .52, .62], {"haze": 0.10}, "cut"),
- ("TIEPOLO-PROMESSA", "Um deles diz a Abraão que, em um ano, Sara terá um filho.", [.40, .14, .95], [.58, .34, .70], {"rays": 0.14, "bloom": 0.4}, "dissolve"),
- ("GRUNER-TENDA", "Sara, que ouvia da entrada da tenda, ri consigo mesma.", [.62, .50, .95], [.28, .50, .55], {"haze": 0.06}, "dissolve"),
+ ("LEYDEN-ANJOS", "E o que Abraão vê são três homens, de pé, diante dele. Abraão, já idoso, corre ao encontro deles. Curva-se até o chão.", [0.396, 0.208, 0.85], [0.417, 0.146, 0.6], {"bloom": 0.35}, "flare"),
+ ("BOL-REFEICAO", "Pede que fiquem. Manda assar pão, escolhe um novilho, serve coalhada e leite, e fica de pé ao lado deles, enquanto comem. Para estranhos.", [0.5, 0.64, 0.62], [0.55, 0.63, 0.57], {"bloom": 0.45, "haze": 0.06}, "dissolve"),
+ ("GALLE-MULTIDAO", "Compare isso com o que vem depois.", [0.394, 0.365, 0.85], [0.628, 0.365, 0.62], {"haze": 0.10}, "cut"),
+ ("TIEPOLO-PROMESSA", "Um deles diz a Abraão que, em um ano, Sara terá um filho.", [0.391, 0.266, 0.85], [0.446, 0.287, 0.6], {"rays": 0.14, "bloom": 0.4}, "dissolve"),
+ ("GRUNER-TENDA", "Sara, que ouvia da entrada da tenda, ri consigo mesma.", [0.6, 0.222, 0.85], [0.72, 0.222, 0.58], {"haze": 0.06}, "dissolve"),
  ("ROBERTS-LUA", "Então os homens se levantam, olham na direção de Sodoma, e o Senhor decide não esconder de Abraão o que vai fazer.", [.25, .45, .95], [.66, .56, .58], {"haze": 0.12, "bloom": 0.35}, "mist"),
 ]
 GRADE = {"sat": 0.62, "warm": 1.0, "contrast": 1.14}
@@ -42,7 +42,7 @@ for i, ((src, txt, a, b, fx, ent), s) in enumerate(zip(PLANOS, seg)):
 BOX = {"ROBERTS-VALE": [0.0, 0.0, 1.0, 1.0], "LEYDEN-ANJOS": [0.02, 0.02, 0.98, 0.98], "BOL-REFEICAO": [0.0, 0.0, 1.0, 1.0], "GALLE-MULTIDAO": [0.03, 0.03, 0.97, 0.88],
        "TIEPOLO-PROMESSA": [0.04, 0.03, 0.96, 0.97], "GRUNER-TENDA": [0.0, 0.12, 1.0, 0.93], "ROBERTS-LUA": [0.0, 0.0, 1.0, 1.0]}
 usadas = sorted({s["src"] for s in shots}); P = {u: {"box": BOX[u], "sepia": False} for u in usadas}
-cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v2", "karaoke": True, "cap_px": 60, "cap_chars": 42, "cap_bottom": 150, "plates": P, "shots": shots}
+cfg = {"fps": 30, "w": 1920, "h": 1080, "overlap_s": OVS, "preview_fps": 60, "caption_style": "v3", "karaoke": True, "cap_px": 60, "cap_chars": 42, "cap_bottom": 120, "plates": P, "shots": shots}
 json.dump(cfg, open(R / "hnc/shots_proto_b3.json", "w"), ensure_ascii=False, indent=1)
 tot = sum(s["dur"] for s in shots) - OVS * sum(1 for s in shots[1:] if s["in"] in OVK)
 print("shots", len(shots), "dur_total_s", round(tot, 2), "fim_t1", round(fim_t1, 2), [round(s["dur"], 2) for s in shots])

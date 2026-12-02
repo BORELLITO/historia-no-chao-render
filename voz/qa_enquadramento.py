@@ -5,7 +5,7 @@ import json, sys
 from pathlib import Path
 from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
-FACES = {"STOM-FUGA":[(.21,.36),(.55,.31),(.76,.34),(.89,.30)],"DORE-FUGA":[(.42,.26),(.67,.48),(.84,.53)],"V0034233-INTERCESSAO":[(.24,.15),(.32,.12),(.53,.13)],"ALDEGREVER-FUGA":[(.16,.32),(.41,.29),(.73,.44),(.85,.40)],"BOUGUEREAU-MENINA":[(.50,.26)],
+FACES = {"BOS-INTERCESSAO":[(.68,.40),(.72,.38),(.78,.385),(.86,.485)],"MICH-EZEQUIEL":[(.40,.19),(.28,.16),(.52,.15)],"GUARDI-ANJOS":[(.27,.20),(.34,.32),(.40,.37)],"GUARDI-REFEICAO":[(.25,.22),(.45,.35),(.57,.34),(.85,.39)],"LEYDEN-ANJOS":[(.12,.12),(.27,.09),(.55,.09)],"BOL-REFEICAO":[(.34,.70),(.50,.57),(.76,.66),(.64,.71)],"GALLE-MULTIDAO":[(.12,.29),(.28,.36),(.68,.33),(.76,.35),(.92,.33)],"TIEPOLO-PROMESSA":[(.24,.26),(.43,.20),(.58,.59)],"GRUNER-TENDA":[(.59,.27),(.66,.28),(.84,.30)],"REMBRANDT-LUZ":[(.375,.44),(.73,.62),(.84,.39),(.17,.50)],"LO-PORTAO":[(.34,.36),(.41,.39),(.55,.48)],"BLOCKLANDT-LO":[(.46,.25),(.57,.14),(.73,.11),(.16,.27)],"CEGOS-PORTA":[(.29,.47),(.48,.47),(.74,.39),(.90,.48),(.15,.47)],"ALDEGREVER-PORTA":[(.30,.31),(.59,.37),(.75,.35)],"STOM-FUGA":[(.21,.36),(.55,.31),(.76,.34),(.89,.30)],"DORE-FUGA":[(.42,.26),(.67,.48),(.84,.53)],"V0034233-INTERCESSAO":[(.24,.15),(.32,.12),(.53,.13)],"ALDEGREVER-FUGA":[(.16,.32),(.41,.29),(.73,.44),(.85,.40)],"BOUGUEREAU-MENINA":[(.50,.26)],
  "DURER-FUGA": [(.33,.54),(.47,.54),(.80,.49)],
  "SAL-PILAR": [(.21,.47),(.31,.50),(.42,.46),(.54,.49),(.73,.47)],
  "MULHER-OLHA": [(.50,.41)],
@@ -16,7 +16,7 @@ FACES = {"STOM-FUGA":[(.21,.36),(.55,.31),(.76,.34),(.89,.30)],"DORE-FUGA":[(.42
  "BASSANO-FARTURA": [(.25,.42),(.39,.55),(.50,.48),(.64,.36),(.74,.37),(.82,.37)],
  "WALDMULLER-POBRES": [(.33,.34),(.46,.37),(.66,.27),(.75,.30),(.86,.27),(.15,.44)],
 }
-PAISAGEM = {"NOITE-RUA","MARTIN-LITO","CAFARNAUM-RUINA","MERCADO-COTIDIANO","COLHEITA-COTIDIANO","ARADO-COTIDIANO","LOC-MARMORTO","LOC-HOMEM-CAVALO","TURNER-RUINAS","BLES-FOGO","COROT-SODOMA","MARTIN-MEZZOTINTA","LOC-CARVALHO","LOC-HEBRON","WEST-FUGA","MARSABA","USDUM-PILAR","AMANHECER-SODOMA","VELLERT-VITRAL","HEIL-CIDADE","JERICO-KHAN"}  # os dois ultimos: mesmas cameras ja aprovadas (b3, b4b)
+PAISAGEM = {"NOITE-RUA","MARTIN-LITO","CAFARNAUM-RUINA","MERCADO-COTIDIANO","COLHEITA-COTIDIANO","ARADO-COTIDIANO","LOC-MARMORTO","LOC-HOMEM-CAVALO","TURNER-RUINAS","BLES-FOGO","COROT-SODOMA","MARTIN-MEZZOTINTA","LOC-CARVALHO","LOC-HEBRON","WEST-FUGA","MARSABA","HADEN-SAL","COROT-SODOMA","LEAR-MASADA","HUNT-MARMORTO","MARTIN-SODOMA","PATINIR-SODOMA","ROBERTS-HEBRON-CMA","ROBERTS-MOABE","ROBERTS-VALE","ROBERTS-LUA","ROBERTS-JORDAO","ROBERTS-ACAMPAMENTO","USDUM-PILAR","AMANHECER-SODOMA","VELLERT-VITRAL","HEIL-CIDADE","JERICO-KHAN"}  # os dois ultimos: mesmas cameras ja aprovadas (b3, b4b)
 def janela(size, box, cam):
     W, H = size; x0, y0, x1, y1 = box[0]*W, box[1]*H, box[2]*W, box[3]*H; bw, bh = x1-x0, y1-y0
     cx, cy, wf = cam; w = wf*bw; h = w*9/16
@@ -29,7 +29,10 @@ def main(js, d):
         src = s["src"]
         if src in PAISAGEM: continue
         if src not in FACES: print(f"[{i}] {src}: SEM FACES MARCADAS"); bad += 1; continue
-        sz = Image.open(Path(d) / f"{src}.jpg").size; box = cfg["plates"][src]["box"]
+        pj = Path(d) / f"{src}.jpg"
+        if not pj.exists():
+            print(f"NAO VERIFICADO (placa ausente): {src}"); continue
+        sz = Image.open(pj).size; box = cfg["plates"][src]["box"]
         for tag, k in (("ini", 0), ("meio", .5), ("fim", 1)):
             cam = [s["a"][j] + (s["b"][j]-s["a"][j])*k for j in range(3)]
             l, t, r, b = janela(sz, box, cam); hh = b-t
