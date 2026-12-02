@@ -5,7 +5,7 @@ import json, sys
 from pathlib import Path
 from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
-FACES = {
+FACES = {"STOM-FUGA":[(.21,.36),(.55,.31),(.76,.34),(.89,.30)],"DORE-FUGA":[(.42,.26),(.67,.48),(.84,.53)],"V0034233-INTERCESSAO":[(.24,.15),(.32,.12),(.53,.13)],"ALDEGREVER-FUGA":[(.16,.32),(.41,.29),(.73,.44),(.85,.40)],"BOUGUEREAU-MENINA":[(.50,.40)],
  "DURER-FUGA": [(.33,.54),(.47,.54),(.80,.49)],
  "SAL-PILAR": [(.21,.47),(.31,.50),(.42,.46),(.54,.49),(.73,.47)],
  "MULHER-OLHA": [(.50,.41)],
@@ -16,7 +16,7 @@ FACES = {
  "BASSANO-FARTURA": [(.25,.42),(.39,.55),(.50,.48),(.64,.36),(.74,.37),(.82,.37)],
  "WALDMULLER-POBRES": [(.33,.34),(.46,.37),(.66,.27),(.75,.30),(.86,.27),(.15,.44)],
 }
-PAISAGEM = {"NOITE-RUA","MARTIN-LITO","CAFARNAUM-RUINA","MERCADO-COTIDIANO","COLHEITA-COTIDIANO","ARADO-COTIDIANO","LOC-MARMORTO","LOC-HOMEM-CAVALO","TURNER-RUINAS","BLES-FOGO","COROT-SODOMA","MARTIN-MEZZOTINTA","LOC-CARVALHO","LOC-HEBRON","WEST-FUGA","MARSABA","USDUM-PILAR","AMANHECER-SODOMA"}  # os dois ultimos: mesmas cameras ja aprovadas (b3, b4b)
+PAISAGEM = {"NOITE-RUA","MARTIN-LITO","CAFARNAUM-RUINA","MERCADO-COTIDIANO","COLHEITA-COTIDIANO","ARADO-COTIDIANO","LOC-MARMORTO","LOC-HOMEM-CAVALO","TURNER-RUINAS","BLES-FOGO","COROT-SODOMA","MARTIN-MEZZOTINTA","LOC-CARVALHO","LOC-HEBRON","WEST-FUGA","MARSABA","USDUM-PILAR","AMANHECER-SODOMA","VELLERT-VITRAL","HEIL-CIDADE","JERICO-KHAN"}  # os dois ultimos: mesmas cameras ja aprovadas (b3, b4b)
 def janela(size, box, cam):
     W, H = size; x0, y0, x1, y1 = box[0]*W, box[1]*H, box[2]*W, box[3]*H; bw, bh = x1-x0, y1-y0
     cx, cy, wf = cam; w = wf*bw; h = w*9/16
