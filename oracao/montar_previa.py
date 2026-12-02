@@ -36,23 +36,41 @@ run([FF, "-y", "-i", VOZ, "-ac", "1", "-ar", "16000", f"{OUT}/v16.wav"])
 import numpy as np, wave
 with wave.open(f"{OUT}/v16.wav") as wf: a = np.frombuffer(wf.readframes(wf.getnframes()), dtype=np.int16).astype("float32")/32768
 asr_words = []
-try:
-    from transformers import pipeline
-    asr = pipeline("automatic-speech-recognition", model="openai/whisper-small", chunk_length_s=30)
-    r = asr({"raw": a, "sampling_rate": 16000}, return_timestamps="word", generate_kwargs={"language": "portuguese", "task": "transcribe"})
-    for c in r["chunks"]:
-        t0, t1 = c["timestamp"]; asr_words.append((norm(c["text"]), t0, t1 if t1 is not None else t0+0.3))
-    print("ASR:", " ".join(c["text"] for c in r["chunks"]))
-except Exception as ex:
-    print("ASR falhou, usando distribuicao proporcional:", repr(ex)[:200])
 st = [None]*len(toks); en = [None]*len(toks)
-if asr_words:
-    sm = difflib.SequenceMatcher(None, [t[1] for t in toks], [w[0] for w in asr_words], autojunk=False)
-    for blk in sm.get_matching_blocks():
-        for k in range(blk.size):
-            st[blk.a+k] = asr_words[blk.b+k][1]; en[blk.a+k] = asr_words[blk.b+k][2]
+FA_OK = False
+try:  # alinhamento forcado (CTC, MMS_FA): tempos por palavra com precisao de ~20 ms
+    import torch, torchaudio
+    bundle = torchaudio.pipelines.MMS_FA
+    fam = bundle.get_model(with_star=False); DICT = bundle.get_dict(star=None)
+    wav = torch.from_numpy(a).unsqueeze(0)
+    with torch.inference_mode(): emission, _ = fam(wav)
+    words_n = [re.sub(r"[^a-z]", "", t[1]) for t in toks]
+    tgt = [DICT[c] for w in words_n for c in w]
+    ali, sc = torchaudio.functional.forced_align(emission, torch.tensor([tgt], dtype=torch.int32), blank=0)
+    spans = torchaudio.functional.merge_tokens(ali[0], sc[0].exp())
+    ratio = wav.size(1)/emission.size(1)/16000; k = 0
+    for i, w in enumerate(words_n):
+        sp = spans[k:k+len(w)]; k += len(w)
+        st[i] = sp[0].start*ratio; en[i] = sp[-1].end*ratio
+    FA_OK = True; print("FA ok: primeira palavra", round(st[0], 2), "ultima", round(en[-1], 2))
+except Exception as ex:
+    print("FA falhou, usando Whisper:", repr(ex)[:300])
+if not FA_OK:
+    try:
+        from transformers import pipeline
+        asr = pipeline("automatic-speech-recognition", model="openai/whisper-small", chunk_length_s=30)
+        r = asr({"raw": a, "sampling_rate": 16000}, return_timestamps="word", generate_kwargs={"language": "portuguese", "task": "transcribe"})
+        for c in r["chunks"]:
+            t0, t1 = c["timestamp"]; asr_words.append((norm(c["text"]), t0, t1 if t1 is not None else t0+0.3))
+    except Exception as ex:
+        print("ASR falhou, usando distribuicao proporcional:", repr(ex)[:200])
+    if asr_words:
+        sm = difflib.SequenceMatcher(None, [t[1] for t in toks], [w[0] for w in asr_words], autojunk=False)
+        for blk in sm.get_matching_blocks():
+            for k in range(blk.size):
+                st[blk.a+k] = asr_words[blk.b+k][1]; en[blk.a+k] = asr_words[blk.b+k][2]
 matched = sum(x is not None for x in st)
-if st[0] is not None and st[0] < 1.0: st[0] = 1.0; en[0] = max(en[0], 1.4)
+if (not FA_OK) and st[0] is not None and st[0] < 1.0: st[0] = 1.0; en[0] = max(en[0], 1.4)
 # interpola o que faltou (peso = n. de letras)
 SP0, SP1 = 1.0, voz_d-0.9
 i = 0
@@ -139,7 +157,7 @@ base = int(W*0.135)
 caps = []  # (png, t0, t1, ypos)
 for ci, ch in enumerate(chunks):
     text = " ".join(x[1] for x in ch).rstrip(",:")
-    t0 = st[ch[0][0]]; last = ch[-1][0]
+    t0 = max(0.0, st[ch[0][0]]-0.10); last = ch[-1][0]
     nxt = st[chunks[ci+1][0][0]] if ci+1 < len(chunks) else None
     t1 = min(nxt-0.04, en[last]+0.5) if nxt is not None and nxt-en[last] < 0.9 else en[last]+0.45
     emph = any(x[2] in EMPH for x in ch); sz = int(base*(1.32 if emph else 1.0))
