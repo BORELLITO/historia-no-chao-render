@@ -1,0 +1,80 @@
+[
+ {
+  "slug": "drawing-the-sky",
+  "licenca_ok": true,
+  "mp3": [
+   "https://assets.mixkit.co/music/606/606.mp3"
+  ],
+  "arquivo": "hnc/quarentena/MUS-MK-drawing-the-sky.mp3",
+  "bytes": 6611577,
+  "sha256": "2057e6513605a3da566dfb72fb3335e7e704e346e882ecfafce42b4a53e6ad8e",
+  "duracao_s": 206.5,
+  "lufs": "I:         -",
+  "trecho": "drawing-the-sky_75s.mp3 (a partir de 30 s)"
+ },
+ {
+  "slug": "rest-now",
+  "licenca_ok": true,
+  "mp3": [
+   "https://assets.mixkit.co/music/584/584.mp3"
+  ],
+  "arquivo": "hnc/quarentena/MUS-MK-rest-now.mp3",
+  "bytes": 9594970,
+  "sha256": "8ce6e66238546dc29a273a6b50f4e3db6cdb4aab409f7cc366ec31646fcfa675",
+  "duracao_s": 299.8,
+  "lufs": "I:         -",
+  "trecho": "rest-now_75s.mp3 (a partir de 30 s)"
+ },
+ {
+  "slug": "possible-dreams",
+  "licenca_ok": true,
+  "mp3": [
+   "https://assets.mixkit.co/music/599/599.mp3"
+  ],
+  "arquivo": "hnc/quarentena/MUS-MK-possible-dreams.mp3",
+  "bytes": 5100237,
+  "sha256": "ee6d055c20cccda716b6b63a154ef0dc825195b7061dc439abb8a623973f4798",
+  "duracao_s": 159.3,
+  "lufs": "I:         -",
+  "trecho": "possible-dreams_75s.mp3 (a partir de 30 s)"
+ },
+ {
+  "slug": "river-flow",
+  "licenca_ok": true,
+  "mp3": [
+   "https://assets.mixkit.co/music/594/594.mp3"
+  ],
+  "arquivo": "hnc/quarentena/MUS-MK-river-flow.mp3",
+  "bytes": 8642023,
+  "sha256": "8ce1b0ee6f54bab461787fd061913e6548f73aa0c24a4457ef8e9e33e4f36dea",
+  "duracao_s": 270.0,
+  "lufs": "I:         -",
+  "trecho": "river-flow_75s.mp3 (a partir de 30 s)"
+ },
+ {
+  "slug": "red-lights-adhafera",
+  "licenca_ok": true,
+  "mp3": [
+   "https://assets.mixkit.co/music/563/563.mp3"
+  ],
+  "arquivo": "hnc/quarentena/MUS-MK-red-lights-adhafera.mp3",
+  "bytes": 9558189,
+  "sha256": "b260abd113e314409f8c4e0171de2ecd9beae1591712ffa0eae8515b5fed3f6b",
+  "duracao_s": 298.6,
+  "lufs": "I:         -",
+  "trecho": "red-lights-adhafera_75s.mp3 (a partir de 30 s)"
+ },
+ {
+  "slug": "cancion-de-crystal",
+  "licenca_ok": true,
+  "mp3": [
+   "https://assets.mixkit.co/music/583/583.mp3"
+  ],
+  "arquivo": "hnc/quarentena/MUS-MK-cancion-de-crystal.mp3",
+  "bytes": 9521409,
+  "sha256": "940581dc155f7eef066098f5f7004928e31d2cdb84892b1c0578ac3998138c84",
+  "duracao_s": 297.5,
+  "lufs": "I:         -",
+  "trecho": "cancion-de-crystal_75s.mp3 (a partir de 30 s)"
+ }
+]
