@@ -5,7 +5,7 @@ import json, sys
 from pathlib import Path
 from PIL import Image
 Image.MAX_IMAGE_PIXELS = None
-FACES = {"STOM-FUGA":[(.21,.36),(.55,.31),(.76,.34),(.89,.30)],"DORE-FUGA":[(.42,.26),(.67,.48),(.84,.53)],"V0034233-INTERCESSAO":[(.24,.15),(.32,.12),(.53,.13)],"ALDEGREVER-FUGA":[(.16,.32),(.41,.29),(.73,.44),(.85,.40)],"BOUGUEREAU-MENINA":[(.50,.40)],
+FACES = {"STOM-FUGA":[(.21,.36),(.55,.31),(.76,.34),(.89,.30)],"DORE-FUGA":[(.42,.26),(.67,.48),(.84,.53)],"V0034233-INTERCESSAO":[(.24,.15),(.32,.12),(.53,.13)],"ALDEGREVER-FUGA":[(.16,.32),(.41,.29),(.73,.44),(.85,.40)],"BOUGUEREAU-MENINA":[(.50,.26)],
  "DURER-FUGA": [(.33,.54),(.47,.54),(.80,.49)],
  "SAL-PILAR": [(.21,.47),(.31,.50),(.42,.46),(.54,.49),(.73,.47)],
  "MULHER-OLHA": [(.50,.41)],

@@ -10,19 +10,20 @@ al = json.load(open(R / "voz/alinhamento.json")); gw = [w for w in global_words(
 # (chapa, texto, mov a, mov b, fx extra, entrada)
 OVK = ("dissolve", "flare", "mist")
 PLANOS = [
- ("VELLERT-VITRAL", "Volte à primeira cena. Abraão, de madrugada, olhando a fumaça subir.", [.45,.66,.85], [.45,.40,.65], {"bloom": 0.6, "parallax": 30}, "dissolve"),
- ("VELLERT-VITRAL", "Ele tinha pedido por cinquenta. Por dez.", [.45,.40,.65], [.45,.24,.55], {"bloom": 0.6, "parallax": 30}, "cut"),
+ ("VELLERT-VITRAL", "Volte à primeira cena. Abraão, de madrugada, olhando a fumaça subir.", [.45,.34,.80], [.45,.34,.65], {"bloom": 0.6, "parallax": 30}, "dissolve"),
+ ("VELLERT-VITRAL", "Ele tinha pedido por cinquenta. Por dez.", [.45,.34,.65], [.45,.24,.55], {"bloom": 0.6, "parallax": 30}, "cut"),
  ("HEIL-CIDADE", "A cidade não foi poupada.", [.65,.45,.90], [.78,.42,.62], {"bloom": 0.5, "embers": 0.3}, "dissolve"),
  ("HEIL-CIDADE", "O texto diz que, quando Deus destruiu aquelas cidades,", [.78,.42,.62], [.70,.40,.70], {"bloom": 0.5, "embers": 0.3}, "cut"),
  ("STOM-FUGA", "lembrou-se de Abraão e tirou Ló do meio da destruição.", [.50,.40,.90], [.60,.42,.62], {"haze": 0.06}, "dissolve"),
- ("DORE-FUGA", "Sodoma lembra que existe justiça.", [.30,.42,.90], [.60,.36,.60], {"haze": 0.08, "bloom": 0.4}, "dissolve"),
+ ("DORE-FUGA", "Sodoma lembra que existe justiça.", [.50,.38,.90], [.56,.36,.60], {"haze": 0.08, "bloom": 0.4}, "dissolve"),
  ("V0034233-INTERCESSAO", "E lembra também que existe alguém que se aproxima, número por número,", [.40,.20,.85], [.42,.18,.60], {"haze": 0.06}, "dissolve"),
  ("ALDEGREVER-FUGA", "pela vida de quem nem era da sua cidade.", [.45,.33,.90], [.55,.36,.60], {"haze": 0.06}, "dissolve"),
- ("BOUGUEREAU-MENINA", "Agora uma pergunta, e ela é para você:", [.50,.46,.85], [.50,.46,.75], {"haze": 0.04}, "dissolve"),
- ("BOUGUEREAU-MENINA", "quando foi a última vez que você se aproximou para interceder por alguém?", [.50,.46,.75], [.50,.45,.60], {"haze": 0.04}, "cut"),
+ ("BOUGUEREAU-MENINA", "Agora uma pergunta, e ela é para você:", [.50,.30,.85], [.50,.30,.72], {"haze": 0.04}, "dissolve"),
+ ("BOUGUEREAU-MENINA", "quando foi a última vez que você se aproximou para interceder por alguém?", [.50,.30,.72], [.50,.29,.58], {"haze": 0.04}, "cut"),
  ("JERICO-KHAN", "Se quiser, conte nos comentários.", [.40,.40,.90], [.55,.45,.70], {"haze": 0.06}, "dissolve"),
  ("JERICO-KHAN", "Inscreva-se no canal para o próximo episódio.", [.55,.45,.70], [.50,.40,.85], {"haze": 0.06}, "cut"),
 ]
+PLANOS = [(a_,b_,[min(max(c_[0],c_[2]/2),1-c_[2]/2),c_[1],c_[2]],[min(max(d_[0],d_[2]/2),1-d_[2]/2),d_[1],d_[2]],e_,f_) for a_,b_,c_,d_,e_,f_ in PLANOS]  # janela sempre dentro da chapa (sem borda espelhada)
 GRADE = {"sat": 0.62, "warm": 1.0, "contrast": 1.14}
 TONE = {"sh": [0.07, 0.10, 0.17], "hi": [1.0, 0.86, 0.62], "m": 0.42}  # sombras azul-petroleo profundo, luzes ambar: UMA assinatura para todas as chapas
 k = 0; seg = []
