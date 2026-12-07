@@ -70,6 +70,38 @@ for vid in cfg.get("mixkit_ids", []):
         except Exception:
             continue
 
+# 3c) AUTO: escolhe ids Mixkit livres do banco medido (repo privado), sem reuso, e CONFERE a licenca por pagina (descarta Restricted)
+auto = cfg.get("mixkit_auto")
+if auto:
+    try:
+        bank = json.loads(get("https://raw.githubusercontent.com/BORELLITO/verbo-no-chao-privado/main/data/vnc_banco_medido.json", False))
+        usados = set(map(str, bank.get("usados_mixkit", []))) | set(map(str, json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "usados_orando.json")))))
+        excl = set(map(str, auto.get("excluir", [])))
+        pick = []
+        for tag in auto["tags"]:
+            for vid in bank["mixkit"].get(tag, {}).get("ids", []):
+                if vid not in usados and vid not in excl and vid not in pick: pick.append(vid)
+        pick = pick[: auto.get("n", 40)]
+        slugs = {}
+        for tag in auto["tags"]:
+            for pg in (1, 2, 3):
+                h = get(f"https://mixkit.co/free-stock-video/{tag}/" + (f"?page={pg}" if pg > 1 else ""), False)
+                for m in re.finditer(r'/free-stock-video/([a-z0-9][a-z0-9\-]*?)-(\d{1,7})/', h): slugs.setdefault(m.group(2), m.group(1))
+        for vid in pick:
+            s = slugs.get(vid)
+            if not s: continue
+            l = get(f"https://mixkit.co/free-stock-video/{s}-{vid}/", False).lower()
+            if not ("mixkit stock video free license" in l or "/license/#videofree" in l) or "restricted license" in l: continue
+            for res in ("1080", "720"):
+                u = f"https://assets.mixkit.co/videos/{vid}/{vid}-{res}.mp4"
+                try:
+                    urllib.request.urlopen(urllib.request.Request(u, headers={**UA, "Range": "bytes=0-1"}), timeout=30).read(2)
+                    cands.append({"fonte": "mixkit", "q": f"auto {vid}", "id": vid, "res": res, "url": u, "slug": s, "licenca": f"Mixkit Stock Video Free License (pagina conferida: mixkit.co/free-stock-video/{s}-{vid}/)", "pagina": f"https://mixkit.co/free-stock-video/{s}-{vid}/"}); break
+                except Exception: continue
+        print("AUTO escolhidos", len(pick), "com licenca ok", sum(1 for c in cands if str(c.get("q","")).startswith("auto")))
+    except Exception as ex:
+        print("AUTO falhou", ex)
+
 # 4) amostras: baixa e tira 4 quadros
 for i, c in enumerate(cands):
     f = f"{out}/c{i:02d}.mp4"
