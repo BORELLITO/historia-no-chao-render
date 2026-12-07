@@ -1,0 +1,23 @@
+{
+ "voz_url": "https://elevenlabsusercontent.com/database/workspace/5a541ff7094f40e3b222d0cbb57e081d/content_generation/xm9od9wabT0YFudEMTlO/GI1lTG7WQ1YG6JEKwqfc/content.mp3?Expires=1796677200&KeyName=assets-cdn-key-1&Signature=tPEwmw3QbLnswbdbgoc21UbW3fQ=",
+ "queries": [
+  "night sky stars timelapse",
+  "moon clouds night",
+  "sunset horizon",
+  "distant mountains mist",
+  "lake dusk calm",
+  "sea horizon dusk",
+  "clouds sunrise",
+  "birds flying sunset",
+  "milky way night",
+  "starry sky mountains"
+ ],
+ "mixkit": [
+  "night",
+  "stars",
+  "sky",
+  "sea"
+ ],
+ "max": 24,
+ "nonce": "e3a"
+}

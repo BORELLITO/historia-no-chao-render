@@ -1,0 +1,29 @@
+name: ORACAO ep3 clipes (publico, isolado)
+# Piloto "Oracao da noite": ingere a voz e lista/amostra clipes reais de paisagem na branch orfa "oracao3-candidatas". Sem gasto, nada aprovado, nada publicado. Nao toca nos motores dos Shorts nem do HNC.
+on:
+  push:
+    branches: ["main"]
+    paths: ["run/oracao3.json"]
+permissions:
+  contents: write
+concurrency:
+  group: oracao3-clipes
+  cancel-in-progress: false
+jobs:
+  clipes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --disable-pip-version-check -q imageio-ffmpeg
+      - name: Voz e candidatos
+        run: python oracao/buscar_clipes.py run/oracao3.json /tmp/ora3
+      - name: Publica na branch oracao3-candidatas
+        run: |
+          git config user.name "oracao-bot"; git config user.email "oracao-bot@users.noreply.github.com"
+          mkdir /tmp/pub && cp /tmp/ora3/* /tmp/pub/
+          git checkout -q --orphan oracao3-candidatas; git rm -rfq . ; cp -r /tmp/pub/. .
+          git add -A; git commit -q -m "Oracao da noite: voz e candidatos (nao aprovados)"; git push -q -f origin oracao3-candidatas
