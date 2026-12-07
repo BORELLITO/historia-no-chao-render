@@ -1,4 +1,4 @@
-name: ORACAO ep3 clipes (publico, isolado)
+name: ORACAO ep3 licenca (publico, isolado)
 # Piloto "Oracao da noite": ingere a voz e lista/amostra clipes reais de paisagem na branch orfa "oracao3-candidatas". Sem gasto, nada aprovado, nada publicado. Nao toca nos motores dos Shorts nem do HNC.
 on:
   push:
