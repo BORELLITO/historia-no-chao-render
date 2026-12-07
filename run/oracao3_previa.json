@@ -1,0 +1,110 @@
+{
+ "W": 1080,
+ "H": 1920,
+ "voz": "/tmp/voz.mp3",
+ "musica": "drawing-the-sky",
+ "cauda": 4.2,
+ "lines": [
+  "Pai,",
+  "hoje eu me lembrei de quem eu amo e não está perto.",
+  "Eu não alcanço a mão deles, mas tu alcanças.",
+  "Abençoa e guarda cada um, onde estiver.",
+  "Faz resplandecer o teu rosto sobre eles.",
+  "Guarda a saída e a entrada deles, desde agora e para sempre.",
+  "Quando eu não puder dar um abraço, dá tu o teu cuidado.",
+  "Cuida do medo que eu não consigo ver.",
+  "Dá paz ao coração deles, e ao meu também.",
+  "Obrigado por cada um que tu me deste.",
+  "Fica comigo esta noite, e com eles também.",
+  "Em nome de Jesus, amém."
+ ],
+ "emph": [
+  "pai",
+  "perto",
+  "alcancas",
+  "resplandecer",
+  "abraco",
+  "medo",
+  "paz",
+  "obrigado",
+  "noite",
+  "amem"
+ ],
+ "shot_lines": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "clips": [
+  {
+   "name": "Mixkit 40047 skyline-of-a-desert-with-the-moon-at-night",
+   "url": "https://assets.mixkit.co/videos/40047/40047-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 07/12: mixkit.co/free-stock-video/skyline-of-a-desert-with-the-moon-at-night-40047/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 1609 moonlit-clouds-in-motion-time-lapse",
+   "url": "https://assets.mixkit.co/videos/1609/1609-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 07/12: mixkit.co/free-stock-video/moonlit-clouds-in-motion-time-lapse-1609/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 4033 aurora-borealis-timelapse",
+   "url": "https://assets.mixkit.co/videos/4033/4033-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 07/12: mixkit.co/free-stock-video/aurora-borealis-timelapse-4033/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 118 cloudy-sky",
+   "url": "https://assets.mixkit.co/videos/118/118-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 07/12: mixkit.co/free-stock-video/cloudy-sky-118/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 5031 sunset-on-the-savanna-seen-behind-the-skyline",
+   "url": "https://assets.mixkit.co/videos/5031/5031-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 07/12: mixkit.co/free-stock-video/sunset-on-the-savanna-seen-behind-the-skyline-5031/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 3133 the-sun-hiding-on-the-horizon",
+   "url": "https://assets.mixkit.co/videos/3133/3133-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 07/12: mixkit.co/free-stock-video/the-sun-hiding-on-the-horizon-3133/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 1183 sun-over-hills",
+   "url": "https://assets.mixkit.co/videos/1183/1183-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 07/12: mixkit.co/free-stock-video/sun-over-hills-1183/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 1944 beautiful-sunrise-landscape",
+   "url": "https://assets.mixkit.co/videos/1944/1944-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 07/12: mixkit.co/free-stock-video/beautiful-sunrise-landscape-1944/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 2795 aerial-view-of-a-wooded-landscape-in-the-morning",
+   "url": "https://assets.mixkit.co/videos/2795/2795-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 07/12: mixkit.co/free-stock-video/aerial-view-of-a-wooded-landscape-in-the-morning-2795/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 5359 aerial-view-of-a-beautiful-green-landscape-full-of-relief",
+   "url": "https://assets.mixkit.co/videos/5359/5359-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 07/12: mixkit.co/free-stock-video/aerial-view-of-a-beautiful-green-landscape-full-of-relief-5359/)",
+   "cx": 0.5
+  }
+ ],
+ "cta1": "Tem alguém longe de você hoje?",
+ "cta2": "Manda para quem você quer abraçar.",
+ "nonce": "p3a"
+}
