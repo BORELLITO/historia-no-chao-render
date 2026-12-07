@@ -75,7 +75,12 @@ auto = cfg.get("mixkit_auto")
 if auto:
     try:
         bank = json.loads(get("https://raw.githubusercontent.com/BORELLITO/verbo-no-chao-privado/main/data/vnc_banco_medido.json", False))
-        usados = set(map(str, bank.get("usados_mixkit", []))) | set(map(str, json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "usados_orando.json")))))
+        reg = json.loads(get("https://raw.githubusercontent.com/BORELLITO/verbo-no-chao-privado/main/contracts/vnc_clip_registry_v1.json", False))
+        usados = set()
+        for _d in reg.get("episodes", {}).values():
+            for _c in list(_d.get("used", [])) + [x for _l in _d.get("discarded_versions", {}).values() for x in _l]:
+                if str(_c.get("source")).lower() == "mixkit": usados.add(str(_c.get("id")))
+        usados |= set(map(str, json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "usados_orando.json")))))
         excl = set(map(str, auto.get("excluir", [])))
         pick = []
         for tag in auto["tags"]:
