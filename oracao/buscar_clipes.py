@@ -60,6 +60,16 @@ for tag in cfg.get("mixkit", []):
     except Exception as ex:
         print("MIXKIT falhou", tag, ex)
 
+# 3b) Mixkit por id (escolhidos no repo privado: livres, sem reuso): acha a melhor resolucao que existe (1080 > 720 > 360) e amostra
+for vid in cfg.get("mixkit_ids", []):
+    for res in ("1080", "720", "360"):
+        u = f"https://assets.mixkit.co/videos/{vid}/{vid}-{res}.mp4"
+        try:
+            urllib.request.urlopen(urllib.request.Request(u, headers={**UA, "Range": "bytes=0-1"}), timeout=30).read(2)
+            cands.append({"fonte": "mixkit", "q": f"id {vid}", "id": vid, "res": res, "url": u, "licenca": "Mixkit Free Video License (conferir pagina)", "pagina": f"https://mixkit.co/free-stock-video/{vid}/"}); break
+        except Exception:
+            continue
+
 # 4) amostras: baixa e tira 4 quadros
 for i, c in enumerate(cands):
     f = f"{out}/c{i:02d}.mp4"
