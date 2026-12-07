@@ -2,7 +2,7 @@
 """ORACAO DA NOITE (piloto isolado): ingere a voz e busca clipes REAIS de paisagem.
 Sem gasto, nada aprovado, nada publicado. Saida: pasta OUT com voz.mp3, voz_info.txt,
 candidatos.json e amostras (jpg de 4 quadros) por candidato."""
-import json, os, re, subprocess, sys, urllib.parse, urllib.request, html
+import time, json, os, re, subprocess, sys, urllib.parse, urllib.request, html
 import imageio_ffmpeg
 FF = imageio_ffmpeg.get_ffmpeg_exe()
 UA = {"User-Agent": "VNC-oracao-piloto/1.0 (https://github.com/BORELLITO/historia-no-chao-render)"}
@@ -87,15 +87,24 @@ if auto:
             for vid in bank["mixkit"].get(tag, {}).get("ids", []):
                 if vid not in usados and vid not in excl and vid not in pick: pick.append(vid)
         pick = pick[: auto.get("n", 40)]
+        def _g(u):
+            for k in range(5):
+                try: return get(u, False)
+                except Exception as e:
+                    if "429" in str(e) or "503" in str(e): time.sleep(4 + 6 * k); continue
+                    return ""
+            return ""
         slugs = {}
-        for tag in auto["tags"]:
+        origem = {v: tg for tg in auto["tags"] for v in bank["mixkit"].get(tg, {}).get("ids", [])}
+        for tag in dict.fromkeys(origem[v] for v in pick):
             for pg in (1, 2, 3):
-                h = get(f"https://mixkit.co/free-stock-video/{tag}/" + (f"?page={pg}" if pg > 1 else ""), False)
+                h = _g(f"https://mixkit.co/free-stock-video/{tag}/" + (f"?page={pg}" if pg > 1 else ""))
                 for m in re.finditer(r'/free-stock-video/([a-z0-9][a-z0-9\-]*?)-(\d{1,7})/', h): slugs.setdefault(m.group(2), m.group(1))
+                time.sleep(1.5)
         for vid in pick:
             s = slugs.get(vid)
             if not s: continue
-            l = get(f"https://mixkit.co/free-stock-video/{s}-{vid}/", False).lower()
+            l = _g(f"https://mixkit.co/free-stock-video/{s}-{vid}/").lower(); time.sleep(1.2)
             if not ("mixkit stock video free license" in l or "/license/#videofree" in l) or "restricted license" in l: continue
             for res in ("1080", "720"):
                 u = f"https://assets.mixkit.co/videos/{vid}/{vid}-{res}.mp4"
