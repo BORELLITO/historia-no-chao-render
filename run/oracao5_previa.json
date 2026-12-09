@@ -1,0 +1,110 @@
+{
+ "W": 1080,
+ "H": 1920,
+ "voz": "/tmp/voz.mp3",
+ "musica": "river-flow",
+ "cauda": 4.2,
+ "lines": [
+  "Pai,",
+  "o amanhã está pesando em mim antes de chegar.",
+  "Eu tento prever tudo e não consigo.",
+  "Hoje eu te entrego o que ainda não aconteceu.",
+  "Quando o medo vier, que eu lembre de ti.",
+  "Me dá o que eu preciso para este dia, só para este dia.",
+  "Cuida de quem eu amo enquanto eu durmo.",
+  "Me dá coragem para levantar de manhã.",
+  "Eu quero confiar em ti, mesmo sem conseguir explicar.",
+  "Fica comigo esta noite.",
+  "Em nome de Jesus, amém."
+ ],
+ "emph": [
+  "pai",
+  "amanha",
+  "prever",
+  "entrego",
+  "medo",
+  "dia",
+  "amo",
+  "coragem",
+  "confiar",
+  "comigo",
+  "amem"
+ ],
+ "shot_lines": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "cta1": "O que você tem medo de amanhã?",
+ "cta2": "Manda para quem precisa de coragem.",
+ "clips": [
+  {
+   "name": "Mixkit 2164 red-ocean-sunset",
+   "url": "https://assets.mixkit.co/videos/2164/2164-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/red-ocean-sunset-2164/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 3308 mist-at-the-base-of-a-snowy-mountain",
+   "url": "https://assets.mixkit.co/videos/3308/3308-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/mist-at-the-base-of-a-snowy-mountain-3308/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 3370 top-of-a-snow-covered-mountain-range-and-pine-forests",
+   "url": "https://assets.mixkit.co/videos/3370/3370-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/top-of-a-snow-covered-mountain-range-and-pine-forests-3370/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 4283 swiss-alps-snow-background-time-lapse",
+   "url": "https://assets.mixkit.co/videos/4283/4283-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/swiss-alps-snow-background-time-lapse-4283/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 4009 the-sky-above-the-houses-of-an-english-village",
+   "url": "https://assets.mixkit.co/videos/4009/4009-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/the-sky-above-the-houses-of-an-english-village-4009/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 4070 time-lapse-of-a-green-meadow",
+   "url": "https://assets.mixkit.co/videos/4070/4070-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/time-lapse-of-a-green-meadow-4070/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 4205 sun-setting-over-a-garden",
+   "url": "https://assets.mixkit.co/videos/4205/4205-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/sun-setting-over-a-garden-4205/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 4357 mountain-during-the-night-until-dawn",
+   "url": "https://assets.mixkit.co/videos/4357/4357-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/mountain-during-the-night-until-dawn-4357/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 1178 weeds-waving-in-the-breeze",
+   "url": "https://assets.mixkit.co/videos/1178/1178-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/weeds-waving-in-the-breeze-1178/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 4305 full-moon",
+   "url": "https://assets.mixkit.co/videos/4305/4305-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/full-moon-4305/)",
+   "cx": 0.5
+  }
+ ],
+ "nonce": "p5a"
+}
