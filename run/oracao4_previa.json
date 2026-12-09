@@ -1,0 +1,108 @@
+{
+ "W": 1080,
+ "H": 1920,
+ "voz": "/tmp/voz.mp3",
+ "musica": "classical-4",
+ "cauda": 4.2,
+ "lines": [
+  "Pai,",
+  "tem uma mágoa que eu carrego e que não quer ir embora.",
+  "Eu não consigo apagar o que doeu.",
+  "Mas eu te entrego o peso que ela tem em mim.",
+  "Cria em mim um coração puro.",
+  "Me ajuda a não devolver na mesma moeda.",
+  "Cura o que ficou aberto, no teu tempo.",
+  "E se eu ainda não consigo perdoar, me ensina a querer.",
+  "Agradeço por não desistires de mim.",
+  "Fica comigo esta noite.",
+  "Em nome de Jesus, amém."
+ ],
+ "emph": [
+  "pai",
+  "magoa",
+  "entrego",
+  "puro",
+  "cura",
+  "querer",
+  "agradeco",
+  "comigo",
+  "amem"
+ ],
+ "shot_lines": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "cta1": "Tem uma mágoa que você ainda carrega?",
+ "cta2": "Manda para quem precisa soltar o peso.",
+ "clips": [
+  {
+   "name": "Mixkit 4038 northern-lights-of-blue-and-green-colors-in-the-night",
+   "url": "https://assets.mixkit.co/videos/4038/4038-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/northern-lights-of-blue-and-green-colors-in-the-night-4038/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 4060 thunderstorm-timelapse",
+   "url": "https://assets.mixkit.co/videos/4060/4060-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/thunderstorm-timelapse-4060/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 4059 electric-storm-over-the-ocean",
+   "url": "https://assets.mixkit.co/videos/4059/4059-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/electric-storm-over-the-ocean-4059/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 1706 eagle-gliding-in-a-clear-sky-bottom-view",
+   "url": "https://assets.mixkit.co/videos/1706/1706-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/eagle-gliding-in-a-clear-sky-bottom-view-1706/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 2793 aerial-view-of-a-wooded-landscape-with-a-road",
+   "url": "https://assets.mixkit.co/videos/2793/2793-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/aerial-view-of-a-wooded-landscape-with-a-road-2793/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 2789 aerial-view-of-rocks-in-the-countryside",
+   "url": "https://assets.mixkit.co/videos/2789/2789-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/aerial-view-of-rocks-in-the-countryside-2789/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 4027 huge-argan-tree-in-the-savanna",
+   "url": "https://assets.mixkit.co/videos/4027/4027-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/huge-argan-tree-in-the-savanna-4027/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 4048 desert-time-lapse",
+   "url": "https://assets.mixkit.co/videos/4048/4048-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/desert-time-lapse-4048/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 2120 misty-sunrise-over-green-fields",
+   "url": "https://assets.mixkit.co/videos/2120/2120-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/misty-sunrise-over-green-fields-2120/)",
+   "cx": 0.5
+  },
+  {
+   "name": "Mixkit 1774 lake-michigan-at-sunset-aerial-shot",
+   "url": "https://assets.mixkit.co/videos/1774/1774-1080.mp4",
+   "lic": "Mixkit Stock Video Free License (pagina conferida 09/12: mixkit.co/free-stock-video/lake-michigan-at-sunset-aerial-shot-1774/)",
+   "cx": 0.5
+  }
+ ],
+ "nonce": "p4a"
+}
