@@ -1,0 +1,12 @@
+{"_nota":"Glossario do longo. status NAO_VERIFICADO ate o dono ouvir a saida real do TTS (Chatterbox). Existir aqui nao prova pronuncia correta.",
+ "nomes":[
+  {"escrita":"Golias","pronuncia":"go-LI-as","idioma":"pt-BR","fonte":"tradicao biblica pt-BR","status":"NAO_VERIFICADO"},
+  {"escrita":"Davi","pronuncia":"da-VI","idioma":"pt-BR","fonte":"tradicao biblica pt-BR","status":"NAO_VERIFICADO"},
+  {"escrita":"Saul","pronuncia":"sa-UL","idioma":"pt-BR","fonte":"tradicao biblica pt-BR","status":"NAO_VERIFICADO"},
+  {"escrita":"Jessé","pronuncia":"je-SÉ","idioma":"pt-BR","fonte":"tradicao biblica pt-BR","status":"NAO_VERIFICADO"},
+  {"escrita":"Belém","pronuncia":"be-LÉM","idioma":"pt-BR","fonte":"pt-BR","status":"NAO_VERIFICADO"},
+  {"escrita":"Elá","pronuncia":"e-LÁ","idioma":"pt-BR","fonte":"1 Samuel 17:2 (vale de Elá)","status":"NAO_VERIFICADO"},
+  {"escrita":"Samuel","pronuncia":"sa-mu-ÉL","idioma":"pt-BR","fonte":"tradicao biblica pt-BR","status":"NAO_VERIFICADO"},
+  {"escrita":"Filisteus","pronuncia":"fi-lis-TEUS","idioma":"pt-BR","fonte":"pt-BR","status":"NAO_VERIFICADO"},
+  {"escrita":"Gate","pronuncia":"GA-te","idioma":"pt-BR","fonte":"1 Samuel 17:4","status":"NAO_VERIFICADO"}
+ ]}
