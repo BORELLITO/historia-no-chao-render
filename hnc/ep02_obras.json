@@ -698,5 +698,75 @@
   "versiculo": "-",
   "status": "RESERVA_FOTO_EXCEDENTE",
   "obs": "fotos alem do teto de ~8"
+ },
+ {
+  "id": "MEDINET-CAPTIVOS",
+  "grupo": "MEDINET-CAPTIVOS",
+  "tipo": "relevo",
+  "licenca": "PD",
+  "cena": 3,
+  "versiculo": "1Sm 17:1 (filisteus)",
+  "status": "UTILIZAVEL",
+  "obs": "relevo egipcio de Medinet Habu (gravura Faucher-Gudin)"
+ },
+ {
+  "id": "MEDINET-PULASTI",
+  "grupo": "G-PULASTI",
+  "tipo": "desenho",
+  "licenca": "PD",
+  "cena": 3,
+  "versiculo": "1Sm 17:4-7",
+  "status": "UTILIZAVEL",
+  "obs": "mesmo desenho em 2 arquivos (Evans); fundo branco"
+ },
+ {
+  "id": "MEDINET-NAVIO",
+  "grupo": "MEDINET-NAVIO",
+  "tipo": "relevo",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "-",
+  "status": "RESERVA",
+  "obs": "navio, fora do texto"
+ },
+ {
+  "id": "LACHISH-FUNDEIROS",
+  "grupo": "LACHISH-FUNDEIROS",
+  "tipo": "relevo",
+  "licenca": "CC0",
+  "cena": 5,
+  "versiculo": "1Sm 17:40",
+  "status": "UTILIZAVEL",
+  "obs": "arqueiros e fundeiros assirios; baixo contraste; outros Lachish sao CC BY-SA (evitar)"
+ },
+ {
+  "id": "QEIYAFA-FOTO",
+  "grupo": "QEIYAFA-FOTO",
+  "tipo": "foto",
+  "licenca": "CC0",
+  "cena": 8,
+  "versiculo": "1Sm 17:1-2",
+  "status": "UTILIZAVEL",
+  "obs": "colorida; sitio sobre o vale de Ela"
+ },
+ {
+  "id": "CAPACETE-NAMA-15153",
+  "grupo": "CAPACETE-NAMA",
+  "tipo": "foto",
+  "licenca": "CC0",
+  "cena": 3,
+  "versiculo": "1Sm 17:5",
+  "status": "UTILIZAVEL",
+  "obs": "capacete de bronze grego (ilustrativo, nao filisteu); 1 so"
+ },
+ {
+  "id": "BIBLE-PRIMER-1919",
+  "grupo": "BIBLE-PRIMER",
+  "tipo": "ilustracao",
+  "licenca": "PD?",
+  "cena": null,
+  "versiculo": "1Sm 17:49",
+  "status": "RESERVA",
+  "obs": "estilo kitsch colorido; licenca 'No restrictions' a confirmar"
  }
 ]
