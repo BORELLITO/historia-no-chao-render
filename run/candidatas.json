@@ -1,0 +1,412 @@
+[
+{
+"fonte": "commons",
+"ref": "The Elah valley.jpg",
+"cena": 1,
+"titulo": "Vale de Ela (CC0)"
+},
+{
+"fonte": "commons",
+"ref": "Valley of Elah from Tel Azeka.jpg",
+"cena": 3,
+"titulo": "Ela de Tel Azeka (CC0)"
+},
+{
+"fonte": "commons",
+"ref": "Plain of Sharon from Beit Jamal. Valley of Elah LOC matpc.03787.jpg",
+"cena": 8,
+"titulo": "Matson vale de Ela"
+},
+{
+"fonte": "commons",
+"ref": "Shepherd with sheep near Bethlehem LOC matpc.13819.jpg",
+"cena": 4,
+"titulo": "Matson pastor Belem"
+},
+{
+"fonte": "commons",
+"ref": "Shepherd leading sheep from sheep fold. Shepherd near Shepherds' Fields. LOC matpc.03291.jpg",
+"cena": 4,
+"titulo": "Matson pastor aprisco"
+},
+{
+"fonte": "commons",
+"ref": "Sheep fold cave. Flash at Beit Sahurr. Shepherds' Fields. LOC matpc.03289.jpg",
+"cena": 4,
+"titulo": "Matson aprisco"
+},
+{
+"fonte": "commons",
+"ref": "Agriculture, etc. Shepherd scenes. Sheep at night. Pastoral night scene in open fields near Bethlehem LOC matpc.02988.jpg",
+"cena": 4,
+"titulo": "Matson noite ovelhas"
+},
+{
+"fonte": "commons",
+"ref": "Agriculture, etc. 'While shepherds watched their flocks'. Night scene showing Bethlehem in the distance LOC matpc.14998.jpg",
+"cena": 4,
+"titulo": "Matson Belem noite"
+},
+{
+"fonte": "commons",
+"ref": "071A.David Slays Goliath.jpg",
+"cena": 6,
+"titulo": "Dore David e Golias"
+},
+{
+"fonte": "commons",
+"ref": "Tissot Drawing 266 Goliath addresses David 1 Samuel 17 43 for Brunoff 254 Goliath s'adresse à David.jpg",
+"cena": 6,
+"titulo": "Tissot Golias fala a Davi"
+},
+{
+"fonte": "commons",
+"ref": "Tissot Drawing 264 The defiance of Goliath 1 Samuel 17 10 for Brunoff 252 Le défi de Goliath.jpg",
+"cena": 3,
+"titulo": "Tissot desafio de Golias"
+},
+{
+"fonte": "commons",
+"ref": "Schnorr von Carolsfeld Bibel in Bildern 1860 089.png",
+"cena": 5,
+"titulo": "Schnorr 089"
+},
+{
+"fonte": "commons",
+"ref": "Schnorr von Carolsfeld Bibel in Bildern 1860 091.png",
+"cena": 5,
+"titulo": "Schnorr 091"
+},
+{
+"fonte": "commons",
+"ref": "Schnorr von Carolsfeld Bibel in Bildern 1860 094.png",
+"cena": 5,
+"titulo": "Schnorr 094"
+},
+{
+"fonte": "commons",
+"ref": "Schnorr von Carolsfeld Bibel in Bildern 1860 095.png",
+"cena": 5,
+"titulo": "Schnorr 095"
+},
+{
+"fonte": "commons",
+"ref": "Schnorr von Carolsfeld Bibel in Bildern 1860 096.png",
+"cena": 5,
+"titulo": "Schnorr 096"
+},
+{
+"fonte": "commons",
+"ref": "Schnorr von Carolsfeld Bibel in Bildern 1860 099.png",
+"cena": 5,
+"titulo": "Schnorr 099"
+},
+{
+"fonte": "commons",
+"ref": "Schnorr von Carolsfeld Bibel in Bildern 1860 100.png",
+"cena": 5,
+"titulo": "Schnorr 100"
+},
+{
+"fonte": "commons",
+"ref": "Schnorr von Carolsfeld Bibel in Bildern 1860 102.png",
+"cena": 5,
+"titulo": "Schnorr 102"
+},
+{
+"fonte": "commons",
+"ref": "Schnorr von Carolsfeld Bibel in Bildern 1860 106.png",
+"cena": 5,
+"titulo": "Schnorr 106"
+},
+{
+"fonte": "commons",
+"ref": "Schnorr von Carolsfeld Bibel in Bildern 1860 134.png",
+"cena": 5,
+"titulo": "Schnorr 134"
+},
+{
+"fonte": "commons",
+"ref": "Schnorr von Carolsfeld Bibel in Bildern 1860 135.png",
+"cena": 5,
+"titulo": "Schnorr 135"
+},
+{
+"fonte": "commons",
+"ref": "Schnorr von Carolsfeld Bibel in Bildern 1860 136.png",
+"cena": 5,
+"titulo": "Schnorr 136"
+},
+{
+"fonte": "busca",
+"ref": "Tissot Drawing David 1 Samuel",
+"pos": 0,
+"cena": 4,
+"titulo": "Tissot David #0",
+"min_px": 3000000
+},
+{
+"fonte": "busca",
+"ref": "Tissot Drawing David 1 Samuel",
+"pos": 1,
+"cena": 4,
+"titulo": "Tissot David #1",
+"min_px": 3000000
+},
+{
+"fonte": "busca",
+"ref": "Tissot Drawing David 1 Samuel",
+"pos": 2,
+"cena": 4,
+"titulo": "Tissot David #2",
+"min_px": 3000000
+},
+{
+"fonte": "busca",
+"ref": "Tissot Drawing David 1 Samuel",
+"pos": 3,
+"cena": 4,
+"titulo": "Tissot David #3",
+"min_px": 3000000
+},
+{
+"fonte": "busca",
+"ref": "Tissot Drawing Saul 1 Samuel",
+"pos": 0,
+"cena": 5,
+"titulo": "Tissot Saul #0",
+"min_px": 3000000
+},
+{
+"fonte": "busca",
+"ref": "Tissot Drawing Saul 1 Samuel",
+"pos": 1,
+"cena": 5,
+"titulo": "Tissot Saul #1",
+"min_px": 3000000
+},
+{
+"fonte": "busca",
+"ref": "Tissot Drawing Saul 1 Samuel",
+"pos": 2,
+"cena": 5,
+"titulo": "Tissot Saul #2",
+"min_px": 3000000
+},
+{
+"fonte": "busca",
+"ref": "Rijksmuseum David Saul Figuer-Bibel",
+"pos": 0,
+"cena": 5,
+"titulo": "Rijks Figuer-Bibel #0",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "Rijksmuseum David Saul Figuer-Bibel",
+"pos": 1,
+"cena": 5,
+"titulo": "Rijks Figuer-Bibel #1",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "Rijksmuseum David Saul Figuer-Bibel",
+"pos": 2,
+"cena": 5,
+"titulo": "Rijks Figuer-Bibel #2",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "Rijksmuseum David Saul Figuer-Bibel",
+"pos": 3,
+"cena": 5,
+"titulo": "Rijks Figuer-Bibel #3",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "Rijksmuseum David Saul Figuer-Bibel",
+"pos": 4,
+"cena": 5,
+"titulo": "Rijks Figuer-Bibel #4",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "Rijksmuseum David Saul Figuer-Bibel",
+"pos": 5,
+"cena": 5,
+"titulo": "Rijks Figuer-Bibel #5",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "Rijksmuseum David Saul Figuer-Bibel",
+"pos": 6,
+"cena": 5,
+"titulo": "Rijks Figuer-Bibel #6",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "Rijksmuseum David Saul Figuer-Bibel",
+"pos": 7,
+"cena": 5,
+"titulo": "Rijks Figuer-Bibel #7",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "Rijksmuseum David Goliath",
+"pos": 0,
+"cena": 6,
+"titulo": "Rijks David Golias #0",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "Rijksmuseum David Goliath",
+"pos": 1,
+"cena": 6,
+"titulo": "Rijks David Golias #1",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "Rijksmuseum David Goliath",
+"pos": 2,
+"cena": 6,
+"titulo": "Rijks David Golias #2",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "Rijksmuseum David Goliath",
+"pos": 3,
+"cena": 6,
+"titulo": "Rijks David Golias #3",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "Rijksmuseum David Goliath",
+"pos": 4,
+"cena": 6,
+"titulo": "Rijks David Golias #4",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "Rijksmuseum David Goliath",
+"pos": 5,
+"cena": 6,
+"titulo": "Rijks David Golias #5",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "David and Goliath MET DP",
+"pos": 0,
+"cena": 6,
+"titulo": "Met David Golias #0",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "David and Goliath MET DP",
+"pos": 1,
+"cena": 6,
+"titulo": "Met David Golias #1",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "David and Goliath MET DP",
+"pos": 2,
+"cena": 6,
+"titulo": "Met David Golias #2",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "David and Goliath MET DP",
+"pos": 3,
+"cena": 6,
+"titulo": "Met David Golias #3",
+"min_px": 2250000
+},
+{
+"fonte": "busca",
+"ref": "Tissot Drawing Samuel anoints David",
+"pos": 0,
+"cena": 4,
+"titulo": "Tissot Samuel #0",
+"min_px": 3000000
+},
+{
+"fonte": "busca",
+"ref": "Tissot Drawing Samuel anoints David",
+"pos": 1,
+"cena": 4,
+"titulo": "Tissot Samuel #1",
+"min_px": 3000000
+},
+{
+"fonte": "busca",
+"ref": "Tissot Drawing Samuel anoints David",
+"pos": 2,
+"cena": 4,
+"titulo": "Tissot Samuel #2",
+"min_px": 3000000
+},
+{
+"fonte": "busca",
+"ref": "Tissot Drawing Philistines 1 Samuel",
+"pos": 0,
+"cena": 3,
+"titulo": "Tissot filisteus #0",
+"min_px": 3000000
+},
+{
+"fonte": "busca",
+"ref": "Tissot Drawing Philistines 1 Samuel",
+"pos": 1,
+"cena": 3,
+"titulo": "Tissot filisteus #1",
+"min_px": 3000000
+},
+{
+"fonte": "busca",
+"ref": "Tissot Drawing Philistines 1 Samuel",
+"pos": 2,
+"cena": 3,
+"titulo": "Tissot filisteus #2",
+"min_px": 3000000
+},
+{
+"fonte": "busca",
+"ref": "Bible illustration Saul David harp",
+"pos": 0,
+"cena": 7,
+"titulo": "Saul harpa #0",
+"min_px": 1200000
+},
+{
+"fonte": "busca",
+"ref": "Bible illustration Saul David harp",
+"pos": 1,
+"cena": 7,
+"titulo": "Saul harpa #1",
+"min_px": 1200000
+},
+{
+"fonte": "busca",
+"ref": "Bible illustration Saul David harp",
+"pos": 2,
+"cena": 7,
+"titulo": "Saul harpa #2",
+"min_px": 1200000
+}
+]
