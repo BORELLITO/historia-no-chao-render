@@ -386,8 +386,8 @@
   "licenca": "PD",
   "cena": 6,
   "versiculo": "1Sm 17:49-51",
-  "status": "FLAG_NUDEZ",
-  "obs": "torso nu; grupo com 6 arquivos"
+  "status": "DESCARTADA",
+  "obs": "torso nu; grupo com 6 arquivos | dono 09/12: nudez fora do video"
  },
  {
   "id": "REMBRANDT-ETCHING",
@@ -496,8 +496,8 @@
   "licenca": "CC0",
   "cena": 6,
   "versiculo": "1Sm 17:51",
-  "status": "FLAG_NUDEZ",
-  "obs": ""
+  "status": "DESCARTADA",
+  "obs": "dono 09/12: nudez fora do video"
  },
  {
   "id": "MET-DP822765",
