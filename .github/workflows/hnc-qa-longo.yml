@@ -4,7 +4,7 @@ name: HNC QA video longo (gate, sem custo)
 on:
   push:
     branches: ["main"]
-    paths: ["hnc/ep02_obras.json", "hnc/shots_ep02*.json", "hnc/grupos_chapa.json", "voz/qa_longo.py", "voz/qa_mapa_obras.py", "hnc/tests/**", ".github/workflows/hnc-qa-longo.yml"]
+    paths: ["hnc/ep02_obras.json", "hnc/shots_ep02*.json", "hnc/grupos_chapa.json", "voz/qa_longo.py", "voz/qa_mapa_obras.py", "voz/audio_global.py", "hnc/tests/**", ".github/workflows/hnc-qa-longo.yml"]
   workflow_dispatch:
 permissions:
   contents: read
