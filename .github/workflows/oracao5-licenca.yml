@@ -1,0 +1,29 @@
+name: ORACAO ep5 licenca (publico, isolado)
+# Piloto "Oracao da noite": ingere a voz e lista/amostra clipes reais de paisagem na branch orfa "oracao5-candidatas". Sem gasto, nada aprovado, nada publicado. Nao toca nos motores dos Shorts nem do HNC.
+on:
+  push:
+    branches: ["main"]
+    paths: ["run/oracao5_lic.json"]
+permissions:
+  contents: write
+concurrency:
+  group: oracao5-licenca
+  cancel-in-progress: false
+jobs:
+  clipes:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --disable-pip-version-check -q imageio-ffmpeg
+      - name: Licencas Mixkit
+        run: mkdir -p /tmp/lic && python oracao/licenca_mixkit.py run/oracao5_lic.json /tmp/lic/licencas.json
+      - name: Publica
+        run: |
+          git config user.name "oracao-bot"; git config user.email "oracao-bot@users.noreply.github.com"
+          mkdir /tmp/pub && cp /tmp/lic/* /tmp/pub/
+          git checkout -q --orphan oracao5-licenca; git rm -rfq . ; cp -r /tmp/pub/. .
+          git add -A; git commit -q -m "licencas Mixkit oracao 4"; git push -q -f origin oracao5-licenca
