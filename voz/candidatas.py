@@ -32,6 +32,18 @@ def resolve(c):
         pg = pgs[c.get("pos", 0)] if len(pgs) > c.get("pos", 0) else pgs[0]; ii = pg["imageinfo"][0]; md = ii.get("extmetadata", {})
         lic = md.get("LicenseShortName", {}).get("value", "?") + " | " + md.get("License", {}).get("value", "?")
         return ii.get("thumburl") or ii["url"], lic, f"{ii['width']}x{ii['height']}", pg.get("title")
+    if f == "nga":
+        # NGA Open Data (CC0): published_images.csv liga o id do objeto (ref) ao IIIF da imagem publicada
+        global _NGA
+        if "_NGA" not in globals():
+            import csv
+            raw = get("https://raw.githubusercontent.com/NationalGalleryOfArt/opendata/main/data/published_images.csv", True).decode("utf-8", "replace")
+            _NGA = {}
+            for r in csv.DictReader(io.StringIO(raw)):
+                if r.get("viewtype") == "primary": _NGA[r["depictstmsobjectid"]] = r
+        r = _NGA.get(str(c["ref"]))
+        if not r: return None, "NGA sem imagem publicada (nao open access)", "?", str(c["ref"])
+        return r["iiifurl"] + "/full/!3000,3000/0/default.jpg", "CC0 (NGA Open Access)", f"{r.get('width')}x{r.get('height')}", r.get("assistivetext") or str(c["ref"])
     if f == "wellcome":
         return f"https://iiif.wellcomecollection.org/image/{c['ref']}/full/full/0/default.jpg", "PDM (API Wellcome)", "?", c["ref"]
     if f == "url":
