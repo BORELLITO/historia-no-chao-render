@@ -1,0 +1,2 @@
+duracao_s=29.76
+LUFS_integrado=-22.1
