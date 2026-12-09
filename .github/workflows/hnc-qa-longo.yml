@@ -1,0 +1,32 @@
+name: HNC QA video longo (gate, sem custo)
+# Gate V2.0 dos videos longos (docs/10 e docs/11 do repo privado): testes + mapa de obras + imagem unica nos shots do EP2.
+# Nao renderiza, nao publica, nao gasta. Falha = nao renderizar.
+on:
+  push:
+    branches: ["main"]
+    paths: ["hnc/ep02_obras.json", "hnc/shots_ep02*.json", "hnc/grupos_chapa.json", "voz/qa_longo.py", "voz/qa_mapa_obras.py", "hnc/tests/**", ".github/workflows/hnc-qa-longo.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: hnc-qa-longo
+  cancel-in-progress: true
+jobs:
+  qa:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --disable-pip-version-check -q pytest
+      - name: Testes unitarios
+        run: python -m pytest -q hnc/tests
+      - name: Mapa de obras do EP2
+        run: python voz/qa_mapa_obras.py hnc/ep02_obras.json --duracoes 1=53.9,2=42.3,3=148.2,4=151.9,5=164.8,6=134.0,7=135.7,8=22.9,9=46.4
+      - name: Imagem unica nos shots do EP2 (se existirem)
+        run: |
+          if ls hnc/shots_ep02*.json >/dev/null 2>&1; then
+            python voz/qa_longo.py $( [ -f hnc/grupos_chapa.json ] && echo --grupos hnc/grupos_chapa.json ) hnc/shots_ep02*.json
+          else echo "sem shots do EP2 ainda: nada a checar"; fi

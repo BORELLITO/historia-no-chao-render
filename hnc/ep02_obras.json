@@ -317,7 +317,7 @@
   "cena": 3,
   "versiculo": "1Sm 17:4-11",
   "status": "UTILIZAVEL",
-  "obs": ""
+  "obs": "credito: Wellcome Collection, CC BY 4.0 (obrigatorio na descricao do video)"
  },
  {
   "id": "W-V0034442",
@@ -327,7 +327,7 @@
   "cena": 5,
   "versiculo": "1Sm 17:34-36",
   "status": "UTILIZAVEL",
-  "obs": ""
+  "obs": "credito: Wellcome Collection, CC BY 4.0 (obrigatorio na descricao do video)"
  },
  {
   "id": "W-V0007104",
@@ -337,7 +337,7 @@
   "cena": 6,
   "versiculo": "1Sm 17:49-51",
   "status": "UTILIZAVEL",
-  "obs": ""
+  "obs": "credito: Wellcome Collection, CC BY 4.0 (obrigatorio na descricao do video)"
  },
  {
   "id": "W-V0007103",
@@ -347,7 +347,7 @@
   "cena": 6,
   "versiculo": "1Sm 17:48-50",
   "status": "UTILIZAVEL",
-  "obs": ""
+  "obs": "credito: Wellcome Collection, CC BY 4.0 (obrigatorio na descricao do video)"
  },
  {
   "id": "W-V0007111",
@@ -357,7 +357,7 @@
   "cena": 6,
   "versiculo": "1Sm 17:52-53",
   "status": "UTILIZAVEL",
-  "obs": ""
+  "obs": "credito: Wellcome Collection, CC BY 4.0 (obrigatorio na descricao do video)"
  },
  {
   "id": "W-V0007110",
@@ -826,8 +826,8 @@
   "licenca": "PD?",
   "cena": 7,
   "versiculo": "Sl 144:1",
-  "status": "UTILIZAVEL",
-  "obs": "recortar texto da pagina; licenca 'No restrictions' conferir"
+  "status": "RESERVA_LICENCA_A_CONFIRMAR",
+  "obs": "recortar texto da pagina; licenca 'No restrictions' conferir licenca PD? nao confirmada; fora do mapa ate ler a pagina do acervo"
  },
  {
   "id": "CALIGRAFIA-DAVI-GOLIAS",
