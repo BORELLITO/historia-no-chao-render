@@ -124,10 +124,10 @@
   "grupo": "SCHNORR-092",
   "tipo": "gravura",
   "licenca": "PD",
-  "cena": 6,
+  "cena": 2,
   "versiculo": "1Sm 17:49-51",
   "status": "UTILIZAVEL",
-  "obs": ""
+  "obs": "realocada para cena 2 (equilibrio)"
  },
  {
   "id": "SCHNORR-093",
@@ -184,10 +184,10 @@
   "grupo": "TISSOT-266",
   "tipo": "gravura",
   "licenca": "PD",
-  "cena": 6,
+  "cena": 9,
   "versiculo": "1Sm 17:43-44",
   "status": "UTILIZAVEL",
-  "obs": ""
+  "obs": "realocada para cena 9 (equilibrio)"
  },
  {
   "id": "TISSOT-268",
@@ -524,10 +524,10 @@
   "grupo": "FOTO-ELAH-VALLEY",
   "tipo": "foto",
   "licenca": "PD",
-  "cena": 1,
+  "cena": 9,
   "versiculo": "1Sm 17:2",
   "status": "UTILIZAVEL",
-  "obs": "Matson/LOC P&B; anacronismo assumido como 'o lugar'"
+  "obs": "Matson/LOC P&B; anacronismo assumido como 'o lugar'; realocada para cena 9 (equilibrio)"
  },
  {
   "id": "FOTO-ELAH-TEL-AZEKA",
@@ -768,5 +768,165 @@
   "versiculo": "1Sm 17:49",
   "status": "RESERVA",
   "obs": "estilo kitsch colorido; licenca 'No restrictions' a confirmar"
+ },
+ {
+  "id": "XILO-DAVI-GOLIAS-TENDAS",
+  "grupo": "G-XILO-106274",
+  "tipo": "xilogravura",
+  "licenca": "CC0",
+  "cena": 3,
+  "versiculo": "1Sm 17:4-7",
+  "status": "UTILIZAVEL",
+  "obs": "RP-P-OB-106.274 = RP-P-BI-4324 (mesma xilogravura, 2 arquivos): contar 1"
+ },
+ {
+  "id": "RIJKS-OB-16176-LEAO-URSO",
+  "grupo": "G-LEAO-URSO",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 5,
+  "versiculo": "1Sm 17:34-37",
+  "status": "UTILIZAVEL",
+  "obs": "RP-P-1896-A-19137 = RP-P-OB-16.176; Davi, urso, leao, exercito ao fundo; cabeca de Golias a esquerda: plano medio"
+ },
+ {
+  "id": "MATSON-22878-ELA-COLORIDA",
+  "grupo": "MATSON-22878",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": 1,
+  "versiculo": "1Sm 17:1-2",
+  "status": "UTILIZAVEL",
+  "obs": "slide colorido do Vale de Ela; borda preta de slide: recortar"
+ },
+ {
+  "id": "ROYAALBIJBEL-23084X",
+  "grupo": "ROYAALBIJBEL",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 6,
+  "versiculo": "1Sm 17:49-51",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "RIJKS-OB-22308",
+  "grupo": "RIJKS-OB-22308",
+  "tipo": "xilogravura",
+  "licenca": "CC0",
+  "cena": 6,
+  "versiculo": "1Sm 17:49-51",
+  "status": "UTILIZAVEL",
+  "obs": "densa"
+ },
+ {
+  "id": "ARTBIBLE-HARPA-1896",
+  "grupo": "ARTBIBLE-HARPA",
+  "tipo": "gravura",
+  "licenca": "PD?",
+  "cena": 7,
+  "versiculo": "Sl 144:1",
+  "status": "UTILIZAVEL",
+  "obs": "recortar texto da pagina; licenca 'No restrictions' conferir"
+ },
+ {
+  "id": "CALIGRAFIA-DAVI-GOLIAS",
+  "grupo": "CALIGRAFIA",
+  "tipo": "desenho",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "-",
+  "status": "RESERVA",
+  "obs": "estilo caligrafico destoante"
+ },
+ {
+  "id": "RIJKS-DAVI-FUNDA-NU",
+  "grupo": "RIJKS-DAVI-FUNDA-NU",
+  "tipo": "-",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTE_OU_RESERVA",
+  "obs": "nudez, vinhetas, duplicata, formato ruim ou fora do texto"
+ },
+ {
+  "id": "RIJKS-1988-312-106",
+  "grupo": "RIJKS-1988-312-106",
+  "tipo": "-",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTE_OU_RESERVA",
+  "obs": "nudez, vinhetas, duplicata, formato ruim ou fora do texto"
+ },
+ {
+  "id": "RIJKS-OB-42613-RAFAEL",
+  "grupo": "RIJKS-OB-42613-RAFAEL",
+  "tipo": "-",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTE_OU_RESERVA",
+  "obs": "nudez, vinhetas, duplicata, formato ruim ou fora do texto"
+ },
+ {
+  "id": "RIJKS-OB-37381-NU",
+  "grupo": "RIJKS-OB-37381-NU",
+  "tipo": "-",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTE_OU_RESERVA",
+  "obs": "nudez, vinhetas, duplicata, formato ruim ou fora do texto"
+ },
+ {
+  "id": "XILO-2017-6071-DOIS-QUADROS",
+  "grupo": "XILO-2017-6071-DOIS-QUADROS",
+  "tipo": "-",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTE_OU_RESERVA",
+  "obs": "nudez, vinhetas, duplicata, formato ruim ou fora do texto"
+ },
+ {
+  "id": "RIJKS-EXPEDITIO-4-VINHETAS",
+  "grupo": "RIJKS-EXPEDITIO-4-VINHETAS",
+  "tipo": "-",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTE_OU_RESERVA",
+  "obs": "nudez, vinhetas, duplicata, formato ruim ou fora do texto"
+ },
+ {
+  "id": "RIJKS-MARIACRANSKEN",
+  "grupo": "RIJKS-MARIACRANSKEN",
+  "tipo": "-",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTE_OU_RESERVA",
+  "obs": "nudez, vinhetas, duplicata, formato ruim ou fora do texto"
+ },
+ {
+  "id": "RIJKS-TRIUNFO-HEAD",
+  "grupo": "RIJKS-TRIUNFO-HEAD",
+  "tipo": "-",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTE_OU_RESERVA",
+  "obs": "nudez, vinhetas, duplicata, formato ruim ou fora do texto"
+ },
+ {
+  "id": "MATSON-01310-CAMELOS",
+  "grupo": "MATSON-01310-CAMELOS",
+  "tipo": "-",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTE_OU_RESERVA",
+  "obs": "nudez, vinhetas, duplicata, formato ruim ou fora do texto"
  }
 ]
