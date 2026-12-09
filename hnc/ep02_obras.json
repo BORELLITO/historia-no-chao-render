@@ -1,0 +1,702 @@
+[
+ {
+  "id": "FIG-148-COMIDA",
+  "grupo": "FIG-148",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 4,
+  "versiculo": "1Sm 17:17-20",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "FIG-149-SOLDADOS",
+  "grupo": "FIG-149",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 4,
+  "versiculo": "1Sm 17:22-30",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "FIG-150-ARMADURA",
+  "grupo": "G-ARMADURA",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 5,
+  "versiculo": "1Sm 17:38-39",
+  "status": "UTILIZAVEL",
+  "obs": "mesma chapa de RP-P-?? (r5 C06/C07): contar 1"
+ },
+ {
+  "id": "FIG-147-SAUL-DAVI",
+  "grupo": "FIG-147",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 5,
+  "versiculo": "1Sm 17:31-37",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "FIG-151-CONFRONTO",
+  "grupo": "FIG-151",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 6,
+  "versiculo": "1Sm 17:41-47",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "FIG-152-DECAPITA",
+  "grupo": "FIG-152",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 6,
+  "versiculo": "1Sm 17:51",
+  "status": "UTILIZAVEL",
+  "obs": "plano distante"
+ },
+ {
+  "id": "FIG-154-TRIUNFO",
+  "grupo": "FIG-154",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 6,
+  "versiculo": "1Sm 17:52-53",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "FIG-146-UNCAO",
+  "grupo": "G-UNCAO",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 7,
+  "versiculo": "1Sm 16:13",
+  "status": "UTILIZAVEL",
+  "obs": "grupo com RP-P-1988-330 e 1904-3357: usar 1"
+ },
+ {
+  "id": "FIG-153-CABECA-SAUL",
+  "grupo": "FIG-153",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "1Sm 17:57",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": "1Sm 17:54-58 e cap. 18 ficam fora da narracao"
+ },
+ {
+  "id": "FIG-155-SAUL-LANCA",
+  "grupo": "FIG-155",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "1Sm 18:10-11",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": "1Sm 17:54-58 e cap. 18 ficam fora da narracao"
+ },
+ {
+  "id": "SCHNORR-089",
+  "grupo": "SCHNORR-089",
+  "tipo": "gravura",
+  "licenca": "PD",
+  "cena": 4,
+  "versiculo": "1Sm 16:10-11",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "SCHNORR-091",
+  "grupo": "SCHNORR-091",
+  "tipo": "gravura",
+  "licenca": "PD",
+  "cena": 7,
+  "versiculo": "1Sm 16:13",
+  "status": "UTILIZAVEL",
+  "obs": "conferir se difere de G-UNCAO"
+ },
+ {
+  "id": "SCHNORR-092",
+  "grupo": "SCHNORR-092",
+  "tipo": "gravura",
+  "licenca": "PD",
+  "cena": 6,
+  "versiculo": "1Sm 17:49-51",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "SCHNORR-093",
+  "grupo": "SCHNORR-093",
+  "tipo": "gravura",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "1Sm 18:10",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": ""
+ },
+ {
+  "id": "SCHNORR-134",
+  "grupo": "SCHNORR-134",
+  "tipo": "gravura",
+  "licenca": "PD",
+  "cena": 7,
+  "versiculo": "Sl 144:1 (Davi salmista, ilustrativa)",
+  "status": "UTILIZAVEL",
+  "obs": "ilustra o Salmo atribuido a Davi; nao e cena de 1 Sm 17"
+ },
+ {
+  "id": "SCHNORR-135",
+  "grupo": "SCHNORR-135",
+  "tipo": "gravura",
+  "licenca": "PD",
+  "cena": 7,
+  "versiculo": "Sl 144:1 (Davi salmista, ilustrativa)",
+  "status": "UTILIZAVEL",
+  "obs": "ilustra o Salmo atribuido a Davi; nao e cena de 1 Sm 17"
+ },
+ {
+  "id": "SCHNORR-136",
+  "grupo": "SCHNORR-136",
+  "tipo": "gravura",
+  "licenca": "PD",
+  "cena": 7,
+  "versiculo": "Sl 144:1 (Davi salmista, ilustrativa)",
+  "status": "UTILIZAVEL",
+  "obs": "ilustra o Salmo atribuido a Davi; nao e cena de 1 Sm 17"
+ },
+ {
+  "id": "TISSOT-264",
+  "grupo": "TISSOT-264",
+  "tipo": "gravura",
+  "licenca": "PD",
+  "cena": 3,
+  "versiculo": "1Sm 17:8-10",
+  "status": "UTILIZAVEL",
+  "obs": "foto de desenho: recortar moldura interna"
+ },
+ {
+  "id": "TISSOT-266",
+  "grupo": "TISSOT-266",
+  "tipo": "gravura",
+  "licenca": "PD",
+  "cena": 6,
+  "versiculo": "1Sm 17:43-44",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "TISSOT-268",
+  "grupo": "TISSOT-268",
+  "tipo": "gravura",
+  "licenca": "PD",
+  "cena": 6,
+  "versiculo": "1Sm 17:51",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "TISSOT-269",
+  "grupo": "TISSOT-269",
+  "tipo": "gravura",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "1Sm 17:54",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": "linha azul de catalogacao"
+ },
+ {
+  "id": "LUYKEN-47824",
+  "grupo": "LUYKEN-47824",
+  "tipo": "gravura",
+  "licenca": "PD/CC0",
+  "cena": 3,
+  "versiculo": "1Sm 17:4-10",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "LUYKEN-48146",
+  "grupo": "LUYKEN-48146",
+  "tipo": "gravura",
+  "licenca": "PD/CC0",
+  "cena": null,
+  "versiculo": "1Sm 17:49 + 18:10",
+  "status": "RESERVA_PRECISA_OK_DONO",
+  "obs": "2 quadros em 1 prancha = vinhetas"
+ },
+ {
+  "id": "LUYKEN-48000",
+  "grupo": "LUYKEN-48000",
+  "tipo": "gravura",
+  "licenca": "PD/CC0",
+  "cena": null,
+  "versiculo": "-",
+  "status": "RESERVA_BAIXA_RESOLUCAO",
+  "obs": ""
+ },
+ {
+  "id": "RIJKS-1934-235",
+  "grupo": "RIJKS-1934-235",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 6,
+  "versiculo": "1Sm 17:48-51",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "RIJKS-1934-234",
+  "grupo": "RIJKS-1934-234",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "1Sm 16:13",
+  "status": "RESERVA",
+  "obs": "pequena"
+ },
+ {
+  "id": "RIJKS-2015-10-105",
+  "grupo": "RIJKS-2015-10-105",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 5,
+  "versiculo": "1Sm 17:34-36",
+  "status": "RESERVA_PRECISA_OK_DONO",
+  "obs": "4 vinhetas na prancha"
+ },
+ {
+  "id": "RIJKS-OB-45329",
+  "grupo": "RIJKS-OB-45329",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 4,
+  "versiculo": "1Sm 16:11-13",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "RIJKS-OB-17832",
+  "grupo": "RIJKS-OB-17832",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 4,
+  "versiculo": "1Sm 17:12",
+  "status": "UTILIZAVEL",
+  "obs": "paisagem Belem, figuras minusculas"
+ },
+ {
+  "id": "SERWOUTERS-CLEVELAND",
+  "grupo": "SERWOUTERS",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 6,
+  "versiculo": "1Sm 17:52-53",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "DORE-071A",
+  "grupo": "G-DORE",
+  "tipo": "gravura",
+  "licenca": "PD",
+  "cena": 2,
+  "versiculo": "1Sm 17:49-51",
+  "status": "UTILIZAVEL",
+  "obs": "dupla em varias rodadas: contar 1; cabeca erguida: plano medio; realocada para a cena 2 (promessa 'gigante caido')"
+ },
+ {
+  "id": "W-V0034311",
+  "grupo": "W-V0034311",
+  "tipo": "gravura",
+  "licenca": "CC BY 4.0",
+  "cena": 3,
+  "versiculo": "1Sm 17:4-11",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "W-V0034442",
+  "grupo": "W-V0034442",
+  "tipo": "gravura",
+  "licenca": "CC BY 4.0",
+  "cena": 5,
+  "versiculo": "1Sm 17:34-36",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "W-V0007104",
+  "grupo": "W-V0007104",
+  "tipo": "gravura",
+  "licenca": "CC BY 4.0",
+  "cena": 6,
+  "versiculo": "1Sm 17:49-51",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "W-V0007103",
+  "grupo": "W-V0007103",
+  "tipo": "gravura",
+  "licenca": "CC BY 4.0",
+  "cena": 6,
+  "versiculo": "1Sm 17:48-50",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "W-V0007111",
+  "grupo": "W-V0007111",
+  "tipo": "gravura",
+  "licenca": "CC BY 4.0",
+  "cena": 6,
+  "versiculo": "1Sm 17:52-53",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "W-V0007110",
+  "grupo": "W-V0007110",
+  "tipo": "gravura",
+  "licenca": "CC BY 4.0",
+  "cena": null,
+  "versiculo": "1Sm 17:57",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": ""
+ },
+ {
+  "id": "W-V0007108",
+  "grupo": "W-V0007108",
+  "tipo": "gravura",
+  "licenca": "CC BY 4.0",
+  "cena": null,
+  "versiculo": "1Sm 18:6",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": ""
+ },
+ {
+  "id": "RUBENS-DAVI",
+  "grupo": "G-RUBENS",
+  "tipo": "pintura",
+  "licenca": "PD",
+  "cena": 6,
+  "versiculo": "1Sm 17:49-51",
+  "status": "FLAG_NUDEZ",
+  "obs": "torso nu; grupo com 6 arquivos"
+ },
+ {
+  "id": "REMBRANDT-ETCHING",
+  "grupo": "G-REMBRANDT-ETCH",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 6,
+  "versiculo": "1Sm 17:40-45",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "REMBRANDT-SAUL",
+  "grupo": "G-REMBRANDT-SAUL",
+  "tipo": "pintura",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "1Sm 17:57",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": ""
+ },
+ {
+  "id": "FUGEL",
+  "grupo": "FUGEL",
+  "tipo": "pintura",
+  "licenca": "PD",
+  "cena": 6,
+  "versiculo": "1Sm 17:45-49",
+  "status": "UTILIZAVEL",
+  "obs": "excelente; frente a frente"
+ },
+ {
+  "id": "HOECKE",
+  "grupo": "HOECKE",
+  "tipo": "pintura",
+  "licenca": "PD/CC0",
+  "cena": 7,
+  "versiculo": "Sl 144:1 (Davi salmista, ilustrativa)",
+  "status": "UTILIZAVEL",
+  "obs": "ilustra o Salmo atribuido a Davi; nao e cena de 1 Sm 17"
+ },
+ {
+  "id": "ISRAELS",
+  "grupo": "ISRAELS",
+  "tipo": "pintura",
+  "licenca": "PD/CC0",
+  "cena": 7,
+  "versiculo": "Sl 144:1 (Davi salmista, ilustrativa)",
+  "status": "UTILIZAVEL",
+  "obs": "ilustra o Salmo atribuido a Davi; nao e cena de 1 Sm 17"
+ },
+ {
+  "id": "DAVID-BEDREIGD",
+  "grupo": "DAVID-BEDREIGD",
+  "tipo": "pintura",
+  "licenca": "PD/CC0",
+  "cena": null,
+  "versiculo": "1Sm 18:11",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": ""
+ },
+ {
+  "id": "JONATA-XILO",
+  "grupo": "JONATA-XILO",
+  "tipo": "pintura",
+  "licenca": "PD/CC0",
+  "cena": null,
+  "versiculo": "1Sm 18:1",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": ""
+ },
+ {
+  "id": "LACMA-HARPA",
+  "grupo": "LACMA-HARPA",
+  "tipo": "pintura",
+  "licenca": "PD/CC0",
+  "cena": 7,
+  "versiculo": "Sl 144:1 (Davi salmista, ilustrativa)",
+  "status": "UTILIZAVEL",
+  "obs": "ilustra o Salmo atribuido a Davi; nao e cena de 1 Sm 17"
+ },
+ {
+  "id": "ARTBIBLE-PASTOR",
+  "grupo": "ARTBIBLE-PASTOR",
+  "tipo": "gravura",
+  "licenca": "PD",
+  "cena": 4,
+  "versiculo": "1Sm 16:11/17:15",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "MET-DP880859",
+  "grupo": "G-MET-CLARESCURO",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 6,
+  "versiculo": "1Sm 17:49-51",
+  "status": "UTILIZAVEL",
+  "obs": ""
+ },
+ {
+  "id": "MET-DP883330",
+  "grupo": "MET-DP883330",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": 6,
+  "versiculo": "1Sm 17:51",
+  "status": "FLAG_NUDEZ",
+  "obs": ""
+ },
+ {
+  "id": "MET-DP822765",
+  "grupo": "MET-DP822765",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "1Sm 17:54",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": ""
+ },
+ {
+  "id": "MET-DP828363",
+  "grupo": "MET-DP828363",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "1Sm 17:54",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": ""
+ },
+ {
+  "id": "FOTO-ELAH-VALLEY",
+  "grupo": "FOTO-ELAH-VALLEY",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": 1,
+  "versiculo": "1Sm 17:2",
+  "status": "UTILIZAVEL",
+  "obs": "Matson/LOC P&B; anacronismo assumido como 'o lugar'"
+ },
+ {
+  "id": "FOTO-ELAH-TEL-AZEKA",
+  "grupo": "FOTO-ELAH-TEL-AZEKA",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": 3,
+  "versiculo": "1Sm 17:1-3",
+  "status": "UTILIZAVEL",
+  "obs": "Matson/LOC P&B; anacronismo assumido como 'o lugar'"
+ },
+ {
+  "id": "FOTO-ELAH-SHARON-03787",
+  "grupo": "FOTO-ELAH-SHARON-03787",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": 8,
+  "versiculo": "1Sm 17:2",
+  "status": "UTILIZAVEL",
+  "obs": "Matson/LOC P&B; anacronismo assumido como 'o lugar'"
+ },
+ {
+  "id": "FOTO-ELAH-ESTEREO-01391",
+  "grupo": "FOTO-ELAH-ESTEREO-01391",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": 8,
+  "versiculo": "1Sm 17:2",
+  "status": "UTILIZAVEL",
+  "obs": "Matson/LOC P&B; anacronismo assumido como 'o lugar'"
+ },
+ {
+  "id": "FOTO-BELEM-971",
+  "grupo": "FOTO-BELEM-971",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": 4,
+  "versiculo": "1Sm 17:12",
+  "status": "UTILIZAVEL",
+  "obs": "Matson/LOC P&B; anacronismo assumido como 'o lugar'"
+ },
+ {
+  "id": "FOTO-PASTOR-13819",
+  "grupo": "FOTO-PASTOR-13819",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": 4,
+  "versiculo": "1Sm 17:15",
+  "status": "UTILIZAVEL",
+  "obs": "Matson/LOC P&B; anacronismo assumido como 'o lugar'"
+ },
+ {
+  "id": "FOTO-PASTOR-02981",
+  "grupo": "FOTO-PASTOR-02981",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": 4,
+  "versiculo": "1Sm 17:34",
+  "status": "UTILIZAVEL",
+  "obs": "Matson/LOC P&B; anacronismo assumido como 'o lugar'"
+ },
+ {
+  "id": "FOTO-REBANHO-NOITE-02988",
+  "grupo": "FOTO-REBANHO-NOITE-02988",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": 4,
+  "versiculo": "1Sm 17:20",
+  "status": "UTILIZAVEL",
+  "obs": "Matson/LOC P&B; anacronismo assumido como 'o lugar'"
+ },
+ {
+  "id": "FOTO-BELEM-VINHEDOS-969",
+  "grupo": "FOTO-BELEM-VINHEDOS-969",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "-",
+  "status": "RESERVA_FOTO_EXCEDENTE",
+  "obs": "fotos alem do teto de ~8"
+ },
+ {
+  "id": "FOTO-BELEM-RUA-973",
+  "grupo": "FOTO-BELEM-RUA-973",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "-",
+  "status": "RESERVA_FOTO_EXCEDENTE",
+  "obs": "fotos alem do teto de ~8"
+ },
+ {
+  "id": "FOTO-APRISCO-03289",
+  "grupo": "FOTO-APRISCO-03289",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "-",
+  "status": "RESERVA_FOTO_EXCEDENTE",
+  "obs": "fotos alem do teto de ~8"
+ },
+ {
+  "id": "FOTO-APRISCO-03291",
+  "grupo": "FOTO-APRISCO-03291",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "-",
+  "status": "RESERVA_FOTO_EXCEDENTE",
+  "obs": "fotos alem do teto de ~8"
+ },
+ {
+  "id": "FOTO-PASTOR-02979",
+  "grupo": "FOTO-PASTOR-02979",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "-",
+  "status": "RESERVA_FOTO_EXCEDENTE",
+  "obs": "fotos alem do teto de ~8"
+ },
+ {
+  "id": "FOTO-APRISCO-02985",
+  "grupo": "FOTO-APRISCO-02985",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "-",
+  "status": "RESERVA_FOTO_EXCEDENTE",
+  "obs": "fotos alem do teto de ~8"
+ },
+ {
+  "id": "FOTO-PASTOR-02983",
+  "grupo": "FOTO-PASTOR-02983",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "-",
+  "status": "RESERVA_FOTO_EXCEDENTE",
+  "obs": "fotos alem do teto de ~8"
+ },
+ {
+  "id": "FOTO-NOITE-BELEM-14998",
+  "grupo": "FOTO-NOITE-BELEM-14998",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "-",
+  "status": "RESERVA_FOTO_EXCEDENTE",
+  "obs": "fotos alem do teto de ~8"
+ },
+ {
+  "id": "FOTO-BELEM-MERCADO-974",
+  "grupo": "FOTO-BELEM-MERCADO-974",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "-",
+  "status": "RESERVA_FOTO_EXCEDENTE",
+  "obs": "fotos alem do teto de ~8"
+ },
+ {
+  "id": "FOTO-BELEM-CAMPO-980",
+  "grupo": "FOTO-BELEM-CAMPO-980",
+  "tipo": "foto",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "-",
+  "status": "RESERVA_FOTO_EXCEDENTE",
+  "obs": "fotos alem do teto de ~8"
+ }
+]
