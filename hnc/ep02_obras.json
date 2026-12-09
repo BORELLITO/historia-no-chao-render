@@ -534,20 +534,20 @@
   "grupo": "FOTO-ELAH-TEL-AZEKA",
   "tipo": "foto",
   "licenca": "PD",
-  "cena": 3,
+  "cena": 1,
   "versiculo": "1Sm 17:1-3",
   "status": "UTILIZAVEL",
-  "obs": "Matson/LOC P&B; anacronismo assumido como 'o lugar'"
+  "obs": "Matson/LOC P&B; anacronismo assumido como 'o lugar' | realocada da cena 3 para a 1 (1Sm 17:1-3 cobre a abertura; cena 1 tinha 1 obra) - rodada 10"
  },
  {
   "id": "FOTO-ELAH-SHARON-03787",
   "grupo": "FOTO-ELAH-SHARON-03787",
   "tipo": "foto",
   "licenca": "PD",
-  "cena": 8,
+  "cena": 1,
   "versiculo": "1Sm 17:2",
   "status": "UTILIZAVEL",
-  "obs": "Matson/LOC P&B; anacronismo assumido como 'o lugar'"
+  "obs": "Matson/LOC P&B; anacronismo assumido como 'o lugar' | realocada da cena 8 para a 1 (1Sm 17:2) - rodada 10"
  },
  {
   "id": "FOTO-ELAH-ESTEREO-01391",
@@ -928,5 +928,95 @@
   "versiculo": "-",
   "status": "DESCARTE_OU_RESERVA",
   "obs": "nudez, vinhetas, duplicata, formato ruim ou fora do texto"
+ },
+ {
+  "id": "MET-626650-NAOPD",
+  "grupo": "MET-626650-NAOPD",
+  "tipo": "gravura",
+  "licenca": "NAO-PD (API Met isPublicDomain=false)",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTADA",
+  "obs": "Heemskerck pl.4; API do Met sem imagem/PD, rodada 10"
+ },
+ {
+  "id": "MET-626644-NAOPD",
+  "grupo": "MET-626644-NAOPD",
+  "tipo": "gravura",
+  "licenca": "NAO-PD (API Met isPublicDomain=false)",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTADA",
+  "obs": "Heemskerck pl.5; API do Met sem imagem/PD, rodada 10"
+ },
+ {
+  "id": "MET-626655-NAOPD",
+  "grupo": "MET-626655-NAOPD",
+  "tipo": "gravura",
+  "licenca": "NAO-PD (API Met isPublicDomain=false)",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTADA",
+  "obs": "Heemskerck pl.7; API do Met sem imagem/PD, rodada 10"
+ },
+ {
+  "id": "MET-626658-NAOPD",
+  "grupo": "MET-626658-NAOPD",
+  "tipo": "gravura",
+  "licenca": "NAO-PD (API Met isPublicDomain=false)",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTADA",
+  "obs": "Heemskerck pl.8; API do Met sem imagem/PD, rodada 10"
+ },
+ {
+  "id": "MET-360905-NAOPD",
+  "grupo": "MET-360905-NAOPD",
+  "tipo": "gravura",
+  "licenca": "NAO-PD (API Met isPublicDomain=false)",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTADA",
+  "obs": "Hollar apos Holbein; API do Met sem imagem/PD, rodada 10"
+ },
+ {
+  "id": "MET-751047-NAOPD",
+  "grupo": "MET-751047-NAOPD",
+  "tipo": "gravura",
+  "licenca": "NAO-PD (API Met isPublicDomain=false)",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTADA",
+  "obs": "Delaune apos Marcantonio; API do Met sem imagem/PD, rodada 10"
+ },
+ {
+  "id": "MET-653915-NAOPD",
+  "grupo": "MET-653915-NAOPD",
+  "tipo": "gravura",
+  "licenca": "NAO-PD (API Met isPublicDomain=false)",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTADA",
+  "obs": "Collaert apos Francken; API do Met sem imagem/PD, rodada 10"
+ },
+ {
+  "id": "MET-364812-NAOPD",
+  "grupo": "MET-364812-NAOPD",
+  "tipo": "gravura",
+  "licenca": "NAO-PD (API Met isPublicDomain=false)",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTADA",
+  "obs": "Lucas van Leyden copia; API do Met sem imagem/PD, rodada 10"
+ },
+ {
+  "id": "RIJKS-SAENREDAM-1944-3160",
+  "grupo": "RIJKS-SAENREDAM-1944-3160",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "1Sm 18:6-7",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": "Triunfo de Davi (mulheres de Israel); so entra se o roteiro cobrir 1Sm 18:6-7; vista na folha da rodada 10"
  }
 ]
