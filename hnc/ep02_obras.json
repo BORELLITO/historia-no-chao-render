@@ -1118,5 +1118,125 @@
   "versiculo": "1Sm 18:6-7",
   "status": "RESERVA_FORA_DO_ROTEIRO",
   "obs": "mulheres de Israel com a cabeca na haste; 1Sm 18 fora da narracao"
+ },
+ {
+  "id": "TISSOT-265",
+  "grupo": "TISSOT-265",
+  "tipo": "desenho (foto)",
+  "licenca": "PD (Tissot, Commons)",
+  "cena": 5,
+  "versiculo": "1Sm 17:38-39",
+  "status": "UTILIZAVEL",
+  "obs": "Saul arma Davi; foto de desenho: recortar moldura interna; linha azul de catalogacao a mascarar; rodada 14 (09/12), visto so em folha"
+ },
+ {
+  "id": "LAVAL-BNF-LAT920-157V",
+  "grupo": "LAVAL-BNF-LAT920-157V",
+  "tipo": "iluminura colorida",
+  "licenca": "PD (BnF/Commons)",
+  "cena": 3,
+  "versiculo": "1Sm 17:4-10",
+  "status": "UTILIZAVEL",
+  "obs": "Goliat armado e Davi, Heures de Louis de Laval f157v; recortar moldura interna; rodada 14, visto so em folha"
+ },
+ {
+  "id": "MEJANES-MS22-P161",
+  "grupo": "MEJANES-MS22-P161",
+  "tipo": "iluminura colorida",
+  "licenca": "PD (Bibl. Mejanes/Commons)",
+  "cena": 6,
+  "versiculo": "1Sm 17:51",
+  "status": "UTILIZAVEL",
+  "obs": "Davi decapita Goliat, inicial historiada; recortar o medalhao circular; rodada 14, visto so em folha"
+ },
+ {
+  "id": "FRANCKEN-1579-DAVI-GOLIAS",
+  "grupo": "FRANCKEN-1579-DAVI-GOLIAS",
+  "tipo": "gravura",
+  "licenca": "PD (KBR/Commons)",
+  "cena": 6,
+  "versiculo": "1Sm 17:49-51",
+  "status": "UTILIZAVEL",
+  "obs": "Gravura Ambrosius Francken I 1579 (legenda latina Reg 1); Goliat vestido; rodada 14; conferir duplicata com FIG-/NGA-: composicao diferente na folha; visto so em folha"
+ },
+ {
+  "id": "TEMPESTA-GRISAILLE-MOTAIS",
+  "grupo": "TEMPESTA-GRISAILLE-MOTAIS",
+  "tipo": "pintura grisaille",
+  "licenca": "PD (Commons)",
+  "cena": null,
+  "versiculo": "?",
+  "status": "RESERVA",
+  "obs": "batalha monocromatica; cena nao identificada com certeza (17:52-53?) e quase P&B; so com OK do dono"
+ },
+ {
+  "id": "TISSOT-MEDHURST-SAUL-ARMAS",
+  "grupo": "TISSOT-265",
+  "tipo": "gravura sepia",
+  "licenca": "CC BY-SA 4.0",
+  "cena": null,
+  "versiculo": "1Sm 17:38",
+  "status": "RESERVA_LICENCA_A_CONFIRMAR",
+  "obs": "provavel mesma composicao do TISSOT-265 e exige atribuicao/compartilha-igual"
+ },
+ {
+  "id": "PSALTER-ELEANOR-KB76F13-29R",
+  "grupo": "PSALTER-ELEANOR",
+  "tipo": "iluminura colorida",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "Sl 1",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": "inicial do Salmo 1 com Davi harpista e Goliat; so se cena 7 (outros textos) precisar"
+ },
+ {
+  "id": "MARIAWALD-VITRAL-18",
+  "grupo": "MARIAWALD-VITRAL-18",
+  "tipo": "vitral",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "1Sm 18:6-7",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": "mulheres de Israel com a cabeca; fora da narracao"
+ },
+ {
+  "id": "CARAVAGGIO-VIENA-DAVI",
+  "grupo": "CARAVAGGIO-VIENA-DAVI",
+  "tipo": "pintura/foto",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "1Sm 17:51",
+  "status": "RESERVA_PRECISA_OK_DONO",
+  "obs": "torso/peito expostos; mesma regra de nudez do Rubens: so com OK do dono"
+ },
+ {
+  "id": "ZOFFANY-AUTORRETRATO-DAVI",
+  "grupo": "ZOFFANY-AUTORRETRATO-DAVI",
+  "tipo": "pintura/foto",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "1Sm 17:51",
+  "status": "DESCARTADA",
+  "obs": "torso nu: fora (regra de nudez)"
+ },
+ {
+  "id": "FORD-MADOX-BROWN-CLE-2013.247",
+  "grupo": "FORD-MADOX-BROWN-CLE-2013.247",
+  "tipo": "pintura/foto",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "1Sm 17:51",
+  "status": "DESCARTADA",
+  "obs": "Davi com torso nu: fora (regra de nudez)"
+ },
+ {
+  "id": "WASHINGTON-CATHEDRAL-TAPECARIAS",
+  "grupo": "WASHINGTON-CATHEDRAL-TAPECARIAS",
+  "tipo": "pintura/foto",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "1Sm 17:51",
+  "status": "DESCARTADA",
+  "obs": "fotos amadoras de tapecaria, baixa qualidade"
  }
 ]
