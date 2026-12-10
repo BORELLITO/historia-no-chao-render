@@ -1238,5 +1238,95 @@
   "versiculo": "1Sm 17:51",
   "status": "DESCARTADA",
   "obs": "fotos amadoras de tapecaria, baixa qualidade"
+ },
+ {
+  "id": "NGA-39354-HIRSCHVOGEL-JESSE",
+  "grupo": "NGA-39354-HIRSCHVOGEL-JESSE",
+  "tipo": "gravura (agua-forte)",
+  "licenca": "CC0 (NGA Open Access)",
+  "cena": 4,
+  "versiculo": "1Sm 17:17-18",
+  "status": "UTILIZAVEL",
+  "obs": "Jesse envia Davi aos irmaos (legenda alema 1.Reg.17); 1548; rodada 15; visto so em folha; recortar margem de papel e legenda se pesar"
+ },
+ {
+  "id": "RIJKS-PK-1889-P-10-ARMADURA",
+  "grupo": "RIJKS-PK-1889-P-10-ARMADURA",
+  "tipo": "gravura",
+  "licenca": "CC BY 4.0",
+  "cena": 5,
+  "versiculo": "1Sm 17:38-39",
+  "status": "UTILIZAVEL",
+  "obs": "credito: Rijksmuseum (PK-1889-P-10), CC BY 4.0 (obrigatorio na descricao do video); Davi recebe armadura de Saul; composicao diferente de FIG-150; rodada 15; visto so em folha"
+ },
+ {
+  "id": "FETTI-NM159249-DAVI",
+  "grupo": "FETTI-NM159249-DAVI",
+  "tipo": "pintura",
+  "licenca": "PD (Nationalmuseum/Commons)",
+  "cena": 9,
+  "versiculo": "1Sm 17:51",
+  "status": "UTILIZAVEL",
+  "obs": "Fetti, Davi com a cabeca de Golias; borda branca a recortar; rodada 15; visto so em folha; conferir rosto em tamanho cheio"
+ },
+ {
+  "id": "ARTBIBLE-DAVI-RIACHO",
+  "grupo": "ARTBIBLE-DAVI-RIACHO",
+  "tipo": "gravura (livro 1890s)",
+  "licenca": "PD (livro anterior a 1930)",
+  "cena": 6,
+  "versiculo": "1Sm 17:40",
+  "status": "UTILIZAVEL",
+  "obs": "Davi colhe pedras no riacho; circulo de vinheta a recortar; rodada 15; licenca Commons \"No restrictions\"; visto so em folha"
+ },
+ {
+  "id": "FOSTER-SAUL-HARPA",
+  "grupo": "FOSTER-SAUL-HARPA",
+  "tipo": "gravura",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "1Sm 16",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": "Davi toca para Saul: 1Sm 16"
+ },
+ {
+  "id": "DAVI-ABISAI-SAUL-1SM26",
+  "grupo": "DAVI-ABISAI-SAUL-1SM26",
+  "tipo": "gravura",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "1Sm 26",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": "1Sm 26"
+ },
+ {
+  "id": "PANORAMA-MICAL-JANELA",
+  "grupo": "PANORAMA-MICAL-JANELA",
+  "tipo": "gravura",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "1Sm 19",
+  "status": "RESERVA_FORA_DO_ROTEIRO",
+  "obs": "1Sm 19"
+ },
+ {
+  "id": "CHROMO-DAVI-SOBRE-GOLIAS",
+  "grupo": "CHROMO-DAVI-SOBRE-GOLIAS",
+  "tipo": "cromolitografia",
+  "licenca": "PD",
+  "cena": null,
+  "versiculo": "1Sm 17:49-51",
+  "status": "RESERVA_PRECISA_OK_DONO",
+  "obs": "Davi com pele de leopardo, torso e coxas nus sobre Golias: so com OK do dono (regra de nudez)"
+ },
+ {
+  "id": "FIG-SAUL-SUICIDIO",
+  "grupo": "FIG-SAUL-SUICIDIO",
+  "tipo": "gravura",
+  "licenca": "CC0",
+  "cena": null,
+  "versiculo": "1Sm 31",
+  "status": "DESCARTADA",
+  "obs": "Figuer: suicidio de Saul (1Sm 31)"
  }
 ]
