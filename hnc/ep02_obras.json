@@ -1027,7 +1027,7 @@
   "cena": 5,
   "versiculo": "1Sm 17:31",
   "status": "UTILIZAVEL",
-  "obs": "Heemskerck: David diante de Saul no trono ('Annuntiata sunt verba'); rodada 12, vista na folha; inscricao latina confere com o versiculo; rostos visiveis"
+  "obs": "Heemskerck: David diante de Saul no trono ('Annuntiata sunt verba'); rodada 12, vista na folha; inscricao latina confere com o versiculo; rostos visiveis | so miniatura vista: tamanho cheio e nudez NAO VERIFICADOS"
  },
  {
   "id": "NGA-54339-HEEMSKERCK-ARMA",
@@ -1037,7 +1037,7 @@
   "cena": 5,
   "versiculo": "1Sm 17:39-40",
   "status": "UTILIZAVEL",
-  "obs": "Heemskerck: David larga a armadura e toma cajado, funda e pedras; rodada 12, vista na folha; inscricao latina confere com o versiculo; rostos visiveis"
+  "obs": "Heemskerck: David larga a armadura e toma cajado, funda e pedras; rodada 12, vista na folha; inscricao latina confere com o versiculo; rostos visiveis | so miniatura vista: tamanho cheio e nudez NAO VERIFICADOS"
  },
  {
   "id": "NGA-54340-HEEMSKERCK-CAO",
@@ -1047,7 +1047,7 @@
   "cena": 9,
   "versiculo": "1Sm 17:43-44",
   "status": "UTILIZAVEL",
-  "obs": "Heemskerck: Golias 'Num canis ego sum'; rodada 12, vista na folha; inscricao latina confere com o versiculo; rostos visiveis"
+  "obs": "Heemskerck: Golias 'Num canis ego sum'; rodada 12, vista na folha; inscricao latina confere com o versiculo; rostos visiveis | so miniatura vista: tamanho cheio e nudez NAO VERIFICADOS"
  },
  {
   "id": "NGA-54341-HEEMSKERCK-CABECA",
@@ -1057,7 +1057,7 @@
   "cena": 2,
   "versiculo": "1Sm 17:49-51",
   "status": "UTILIZAVEL",
-  "obs": "Heemskerck: David corta a cabeca de Golias; sem nudez visivel na folha, conferir em tamanho cheio; rodada 12, vista na folha; inscricao latina confere com o versiculo; rostos visiveis"
+  "obs": "Heemskerck: David corta a cabeca de Golias; sem nudez visivel na folha, conferir em tamanho cheio; rodada 12, vista na folha; inscricao latina confere com o versiculo; rostos visiveis | TAMANHO CHEIO VISTO 09/12: rosto de David visivel (cabeca baixa), roupa completa; soldados fugindo na ESQUERDA mostram nadegas nuas -> RECORTE OBRIGATORIO sem o terco esquerdo (usar x>=35% da largura: David, Golias caido e acampamento a direita)"
  },
  {
   "id": "NGA-54342-HEEMSKERCK-CABECA-SAUL",
@@ -1087,7 +1087,7 @@
   "cena": 1,
   "versiculo": "1Sm 17:1-2",
   "status": "UTILIZAVEL",
-  "obs": "Pencz: retrato de Saul (serie Tiranos do AT; titulo do museu 'Saul'); rosto visivel; folha com borda: recortar"
+  "obs": "Pencz: retrato de Saul (serie Tiranos do AT; titulo do museu 'Saul'); rosto visivel; folha com borda: recortar | TAMANHO CHEIO VISTO 09/12: rosto nitido, armadura completa, sem nudez; retrato convencional (ramo de palma na mao); recortar a borda de papel"
  },
  {
   "id": "CLE-1928.15.B-LORRAIN",
