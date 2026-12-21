@@ -1,2 +1,12 @@
-{"nota": "Trilha EP02 - Mixkit License (gratis, uso comercial, sem atribuicao). Tom sobrio/classico. NAO APROVADA pelo dono. Slugs de contracts/vnc_music_candidates.json (privado).",
- "faixas": ["classical-10", "classical-4", "classical-vibes-4", "possible-dreams", "classical-vibes-3", "discover", "classical-3", "classical-6"]}
+{
+ "nota": "Trilha EP02 - Mixkit License (gratis, uso comercial, sem atribuicao). Tom sobrio/classico. NAO APROVADA pelo dono. Formato slug=id_mixkit (id de contracts/vnc_music_candidates.json). 'discover' fora: marcador de licenca nao confirmado na pagina; 'classical-4' e 'classical-vibes-4' vinham com o mesmo mp3 (pagina lista relacionadas).",
+ "faixas": [
+  "classical-10=717",
+  "classical-4=711",
+  "classical-vibes-4=684",
+  "possible-dreams=599",
+  "classical-vibes-3=683",
+  "classical-3=710",
+  "classical-6=713"
+ ]
+}

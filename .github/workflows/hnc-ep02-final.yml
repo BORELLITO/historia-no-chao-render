@@ -10,7 +10,17 @@ concurrency:
   group: hnc-ep02-final
   cancel-in-progress: false
 jobs:
+  plano:
+    runs-on: ubuntu-24.04
+    outputs:
+      reuse: ${{ steps.r.outputs.reuse }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - id: r
+        run: echo "reuse=$(python3 -c "import json;print(json.load(open('run/ep02_final.json')).get('reusar_blocos_do_run',''))")" >> "$GITHUB_OUTPUT"
   bloco:
+    needs: plano
+    if: needs.plano.outputs.reuse == ''
     runs-on: ubuntu-24.04
     timeout-minutes: 150
     strategy:
@@ -46,7 +56,8 @@ jobs:
           path: /tmp/out/*
           retention-days: 3
   montagem:
-    needs: bloco
+    needs: [plano, bloco]
+    if: ${{ !cancelled() && needs.plano.result == 'success' && (needs.bloco.result == 'success' || needs.bloco.result == 'skipped') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 120
     steps:
@@ -63,8 +74,10 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           path: /tmp/blocos
+          run-id: ${{ needs.plano.outputs.reuse || github.run_id }}
+          github-token: ${{ github.token }}
       - name: Montagem final
-        run: python voz/montar_final_ep02.py /tmp/blocos /tmp/final 2>&1 | tee /tmp/final.log
+        run: set -o pipefail; python voz/montar_final_ep02.py /tmp/blocos /tmp/final 2>&1 | tee /tmp/final.log
       - name: Publica na branch final-ep02 e consome gatilho
         run: |
           mkdir /tmp/pub && cp /tmp/final.log /tmp/ledger_musica.json /tmp/pub/

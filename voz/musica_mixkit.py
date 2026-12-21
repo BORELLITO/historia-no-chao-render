@@ -6,11 +6,13 @@ def get(u, b=False):
     with urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=45) as r: d = r.read(40_000_000)
     return d if b else d.decode("utf-8", "replace")
 os.makedirs("hnc/quarentena", exist_ok=True); led = []
-for slug in sys.argv[1:]:
+for arg in sys.argv[1:]:
+    slug, _, mid = arg.partition('=')
     try:
         pg = get(f"https://mixkit.co/free-stock-music/{slug}/")
         ok = "mixkit license" in pg.lower()
         m = re.findall(r'https://assets\.mixkit\.co/[^"\' <>]+?\.mp3', pg)
+        if mid: m = [u for u in m if u.endswith(f"/{mid}.mp3")]  # a pagina lista tambem faixas relacionadas: so a do id pedido
         led.append({"slug": slug, "licenca_ok": ok, "mp3": m[:2]})
         if ok and m:
             d = get(m[0], True); fn = f"hnc/quarentena/MUS-MK-{slug}.mp3"; open(fn, "wb").write(d)

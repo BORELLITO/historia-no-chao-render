@@ -6,7 +6,7 @@ import imageio_ffmpeg
 FF = imageio_ffmpeg.get_ffmpeg_exe(); R = Path(__file__).resolve().parent.parent
 D = Path(sys.argv[1]); OUT = Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True); tmp = Path(tempfile.mkdtemp())
 ORDER = [f"c{i}" for i in range(1, 10)]; Q = R / "hnc/quarentena"
-TRACKS = json.load(open(R / "voz/ep02_musica.json"))["faixas"]; XF = 6.0
+TRACKS = [t.split("=")[0] for t in json.load(open(R / "voz/ep02_musica.json"))["faixas"]]; XF = 6.0
 def run(a): subprocess.run([FF, "-y", "-loglevel", "error"] + a, check=True)
 def dur(p):
     e = subprocess.run([FF, "-i", str(p)], capture_output=True, text=True).stderr
