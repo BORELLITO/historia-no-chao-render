@@ -1,0 +1,11151 @@
+{
+ "fonte_texto": "tools/narracao_aberta.json (privado, main) - texto falado EP02, voz Chatterbox aprovada 09/12",
+ "trechos": {
+  "C1": {
+   "duracao_s": 53.85,
+   "inicio_global_s": 0.0,
+   "palavras": [
+    {
+     "w": "Durante",
+     "ini": 0.0,
+     "fim": 0.42,
+     "casou": true
+    },
+    {
+     "w": "quarenta",
+     "ini": 0.59,
+     "fim": 0.76,
+     "casou": false
+    },
+    {
+     "w": "dias,",
+     "ini": 0.76,
+     "fim": 1.24,
+     "casou": true
+    },
+    {
+     "w": "duas",
+     "ini": 1.64,
+     "fim": 1.84,
+     "casou": true
+    },
+    {
+     "w": "vezes",
+     "ini": 1.84,
+     "fim": 2.2,
+     "casou": true
+    },
+    {
+     "w": "por",
+     "ini": 2.2,
+     "fim": 2.46,
+     "casou": true
+    },
+    {
+     "w": "dia,",
+     "ini": 2.46,
+     "fim": 2.76,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 3.44,
+     "fim": 3.6,
+     "casou": true
+    },
+    {
+     "w": "homem",
+     "ini": 3.6,
+     "fim": 3.8,
+     "casou": true
+    },
+    {
+     "w": "gritou",
+     "ini": 3.8,
+     "fim": 4.26,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 4.26,
+     "fim": 4.4,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 4.4,
+     "fim": 4.52,
+     "casou": true
+    },
+    {
+     "w": "lado",
+     "ini": 4.52,
+     "fim": 4.68,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 4.68,
+     "fim": 4.84,
+     "casou": true
+    },
+    {
+     "w": "vale.",
+     "ini": 4.84,
+     "fim": 5.12,
+     "casou": true
+    },
+    {
+     "w": "De",
+     "ini": 7.28,
+     "fim": 7.52,
+     "casou": true
+    },
+    {
+     "w": "manhã.",
+     "ini": 7.52,
+     "fim": 7.96,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 8.72,
+     "fim": 9.34,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 9.34,
+     "fim": 9.4,
+     "casou": true
+    },
+    {
+     "w": "tarde.",
+     "ini": 9.4,
+     "fim": 9.8,
+     "casou": true
+    },
+    {
+     "w": "Do",
+     "ini": 12.1,
+     "fim": 12.3,
+     "casou": true
+    },
+    {
+     "w": "outro",
+     "ini": 12.3,
+     "fim": 12.62,
+     "casou": true
+    },
+    {
+     "w": "lado,",
+     "ini": 12.62,
+     "fim": 13.04,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 13.68,
+     "fim": 13.78,
+     "casou": true
+    },
+    {
+     "w": "exército",
+     "ini": 13.78,
+     "fim": 14.32,
+     "casou": true
+    },
+    {
+     "w": "inteiro",
+     "ini": 14.32,
+     "fim": 14.8,
+     "casou": true
+    },
+    {
+     "w": "ouvia.",
+     "ini": 14.8,
+     "fim": 15.34,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 15.34,
+     "fim": 16.78,
+     "casou": true
+    },
+    {
+     "w": "ninguém",
+     "ini": 16.78,
+     "fim": 17.08,
+     "casou": true
+    },
+    {
+     "w": "respondia.",
+     "ini": 17.08,
+     "fim": 17.96,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 21.76,
+     "fim": 22.52,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 22.52,
+     "fim": 22.82,
+     "casou": true
+    },
+    {
+     "w": "diz",
+     "ini": 22.82,
+     "fim": 23.2,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 23.2,
+     "fim": 23.44,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 23.44,
+     "fim": 23.56,
+     "casou": true
+    },
+    {
+     "w": "rei",
+     "ini": 23.56,
+     "fim": 23.96,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 23.96,
+     "fim": 24.18,
+     "casou": true
+    },
+    {
+     "w": "todo",
+     "ini": 24.18,
+     "fim": 24.4,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 24.4,
+     "fim": 24.6,
+     "casou": true
+    },
+    {
+     "w": "Israel,",
+     "ini": 24.6,
+     "fim": 24.96,
+     "casou": true
+    },
+    {
+     "w": "ao",
+     "ini": 25.58,
+     "fim": 25.74,
+     "casou": true
+    },
+    {
+     "w": "ouvirem",
+     "ini": 25.74,
+     "fim": 26.2,
+     "casou": true
+    },
+    {
+     "w": "aquelas",
+     "ini": 26.2,
+     "fim": 26.52,
+     "casou": true
+    },
+    {
+     "w": "palavras,",
+     "ini": 26.52,
+     "fim": 26.98,
+     "casou": true
+    },
+    {
+     "w": "ficaram",
+     "ini": 27.46,
+     "fim": 27.88,
+     "casou": true
+    },
+    {
+     "w": "abalados,",
+     "ini": 27.88,
+     "fim": 28.44,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 28.44,
+     "fim": 28.92,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 28.92,
+     "fim": 29.1,
+     "casou": true
+    },
+    {
+     "w": "muito",
+     "ini": 29.1,
+     "fim": 29.38,
+     "casou": true
+    },
+    {
+     "w": "medo.",
+     "ini": 29.38,
+     "fim": 29.76,
+     "casou": true
+    },
+    {
+     "w": "Até",
+     "ini": 31.74,
+     "fim": 32.46,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 32.46,
+     "fim": 32.68,
+     "casou": true
+    },
+    {
+     "w": "chegou",
+     "ini": 32.68,
+     "fim": 32.96,
+     "casou": true
+    },
+    {
+     "w": "alguém",
+     "ini": 32.96,
+     "fim": 33.46,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 33.46,
+     "fim": 34.06,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 34.06,
+     "fim": 34.2,
+     "casou": true
+    },
+    {
+     "w": "estava",
+     "ini": 34.2,
+     "fim": 34.52,
+     "casou": true
+    },
+    {
+     "w": "ali",
+     "ini": 34.52,
+     "fim": 34.78,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 34.78,
+     "fim": 34.98,
+     "casou": true
+    },
+    {
+     "w": "lutar.",
+     "ini": 34.98,
+     "fim": 35.38,
+     "casou": true
+    },
+    {
+     "w": "Estava",
+     "ini": 36.26,
+     "fim": 36.74,
+     "casou": true
+    },
+    {
+     "w": "ali",
+     "ini": 36.74,
+     "fim": 37.08,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 37.08,
+     "fim": 37.66,
+     "casou": true
+    },
+    {
+     "w": "entregar",
+     "ini": 37.66,
+     "fim": 38.06,
+     "casou": true
+    },
+    {
+     "w": "comida.",
+     "ini": 38.06,
+     "fim": 38.44,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 40.5,
+     "fim": 40.78,
+     "casou": true
+    },
+    {
+     "w": "nome",
+     "ini": 40.78,
+     "fim": 41.02,
+     "casou": true
+    },
+    {
+     "w": "dele",
+     "ini": 41.02,
+     "fim": 41.38,
+     "casou": true
+    },
+    {
+     "w": "era",
+     "ini": 41.38,
+     "fim": 41.8,
+     "casou": true
+    },
+    {
+     "w": "Davi.",
+     "ini": 41.8,
+     "fim": 42.28,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 43.5,
+     "fim": 43.68,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 43.68,
+     "fim": 43.76,
+     "casou": true
+    },
+    {
+     "w": "homem",
+     "ini": 43.76,
+     "fim": 44.04,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 44.04,
+     "fim": 44.22,
+     "casou": true
+    },
+    {
+     "w": "gritava,",
+     "ini": 44.22,
+     "fim": 44.8,
+     "casou": true
+    },
+    {
+     "w": "Golias.",
+     "ini": 45.44,
+     "fim": 46.1,
+     "casou": true
+    },
+    {
+     "w": "Para",
+     "ini": 47.36,
+     "fim": 47.74,
+     "casou": true
+    },
+    {
+     "w": "entender",
+     "ini": 47.74,
+     "fim": 48.18,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 48.18,
+     "fim": 48.42,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 48.42,
+     "fim": 48.48,
+     "casou": true
+    },
+    {
+     "w": "acontece",
+     "ini": 48.48,
+     "fim": 49.0,
+     "casou": true
+    },
+    {
+     "w": "nesse",
+     "ini": 49.0,
+     "fim": 49.32,
+     "casou": true
+    },
+    {
+     "w": "vale,",
+     "ini": 49.32,
+     "fim": 49.76,
+     "casou": true
+    },
+    {
+     "w": "vamos",
+     "ini": 50.6,
+     "fim": 50.68,
+     "casou": true
+    },
+    {
+     "w": "seguir",
+     "ini": 50.68,
+     "fim": 51.02,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 51.02,
+     "fim": 51.26,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 51.26,
+     "fim": 51.46,
+     "casou": true
+    },
+    {
+     "w": "na",
+     "ini": 51.46,
+     "fim": 51.72,
+     "casou": true
+    },
+    {
+     "w": "ordem",
+     "ini": 51.72,
+     "fim": 52.22,
+     "casou": true
+    },
+    {
+     "w": "em",
+     "ini": 52.22,
+     "fim": 52.46,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 52.46,
+     "fim": 52.62,
+     "casou": true
+    },
+    {
+     "w": "ele",
+     "ini": 52.62,
+     "fim": 52.72,
+     "casou": true
+    },
+    {
+     "w": "aparece.",
+     "ini": 52.72,
+     "fim": 53.08,
+     "casou": true
+    }
+   ],
+   "frases": [
+    {
+     "texto": "Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale.",
+     "ini": 0.0,
+     "fim": 5.12
+    },
+    {
+     "texto": "De manhã.",
+     "ini": 7.28,
+     "fim": 7.96
+    },
+    {
+     "texto": "E de tarde.",
+     "ini": 8.72,
+     "fim": 9.8
+    },
+    {
+     "texto": "Do outro lado, um exército inteiro ouvia.",
+     "ini": 12.1,
+     "fim": 15.34
+    },
+    {
+     "texto": "E ninguém respondia.",
+     "ini": 15.34,
+     "fim": 17.96
+    },
+    {
+     "texto": "O texto diz que o rei e todo o Israel, ao ouvirem aquelas palavras, ficaram abalados, e com muito medo.",
+     "ini": 21.76,
+     "fim": 29.76
+    },
+    {
+     "texto": "Até que chegou alguém que não estava ali para lutar.",
+     "ini": 31.74,
+     "fim": 35.38
+    },
+    {
+     "texto": "Estava ali para entregar comida.",
+     "ini": 36.26,
+     "fim": 38.44
+    },
+    {
+     "texto": "O nome dele era Davi.",
+     "ini": 40.5,
+     "fim": 42.28
+    },
+    {
+     "texto": "O do homem que gritava, Golias.",
+     "ini": 43.5,
+     "fim": 46.1
+    },
+    {
+     "texto": "Para entender o que acontece nesse vale, vamos seguir o texto na ordem em que ele aparece.",
+     "ini": 47.36,
+     "fim": 53.08
+    }
+   ],
+   "cobertura": 0.989,
+   "palavras_asr": 93
+  },
+  "C2": {
+   "duracao_s": 42.34,
+   "inicio_global_s": 53.85,
+   "palavras": [
+    {
+     "w": "Muita",
+     "ini": 0.0,
+     "fim": 0.48,
+     "casou": true
+    },
+    {
+     "w": "gente",
+     "ini": 0.48,
+     "fim": 0.74,
+     "casou": true
+    },
+    {
+     "w": "conhece",
+     "ini": 0.74,
+     "fim": 1.3,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 1.3,
+     "fim": 1.4,
+     "casou": true
+    },
+    {
+     "w": "final:",
+     "ini": 1.4,
+     "fim": 1.66,
+     "casou": true
+    },
+    {
+     "w": "uma",
+     "ini": 2.3,
+     "fim": 2.64,
+     "casou": true
+    },
+    {
+     "w": "pedra,",
+     "ini": 2.64,
+     "fim": 3.16,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 3.72,
+     "fim": 3.82,
+     "casou": true
+    },
+    {
+     "w": "gigante",
+     "ini": 3.82,
+     "fim": 4.26,
+     "casou": true
+    },
+    {
+     "w": "caído.",
+     "ini": 4.26,
+     "fim": 4.76,
+     "casou": true
+    },
+    {
+     "w": "Mas",
+     "ini": 5.38,
+     "fim": 6.58,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 6.58,
+     "fim": 6.68,
+     "casou": true
+    },
+    {
+     "w": "começo",
+     "ini": 6.68,
+     "fim": 6.98,
+     "casou": true
+    },
+    {
+     "w": "costuma",
+     "ini": 6.98,
+     "fim": 7.7,
+     "casou": true
+    },
+    {
+     "w": "ficar",
+     "ini": 7.7,
+     "fim": 7.96,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 7.96,
+     "fim": 8.18,
+     "casou": true
+    },
+    {
+     "w": "fora.",
+     "ini": 8.18,
+     "fim": 8.54,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 10.58,
+     "fim": 11.2,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 11.2,
+     "fim": 11.32,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 11.32,
+     "fim": 11.38,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 11.38,
+     "fim": 11.5,
+     "casou": true
+    },
+    {
+     "w": "próprio",
+     "ini": 11.5,
+     "fim": 11.72,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 11.72,
+     "fim": 12.18,
+     "casou": true
+    },
+    {
+     "w": "diz",
+     "ini": 12.18,
+     "fim": 12.54,
+     "casou": true
+    },
+    {
+     "w": "sobre",
+     "ini": 12.54,
+     "fim": 12.88,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 12.88,
+     "fim": 13.0,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 13.0,
+     "fim": 13.04,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 13.04,
+     "fim": 13.38,
+     "casou": true
+    },
+    {
+     "w": "já",
+     "ini": 13.38,
+     "fim": 13.54,
+     "casou": true
+    },
+    {
+     "w": "tinha",
+     "ini": 13.54,
+     "fim": 13.76,
+     "casou": true
+    },
+    {
+     "w": "vivido,",
+     "ini": 13.76,
+     "fim": 14.44,
+     "casou": true
+    },
+    {
+     "w": "antes",
+     "ini": 14.44,
+     "fim": 14.98,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 14.98,
+     "fim": 15.2,
+     "casou": true
+    },
+    {
+     "w": "lançar",
+     "ini": 15.2,
+     "fim": 15.52,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 15.52,
+     "fim": 15.66,
+     "casou": true
+    },
+    {
+     "w": "pedra,",
+     "ini": 15.66,
+     "fim": 16.1,
+     "casou": true
+    },
+    {
+     "w": "também",
+     "ini": 16.1,
+     "fim": 16.68,
+     "casou": true
+    },
+    {
+     "w": "fica",
+     "ini": 16.68,
+     "fim": 17.04,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 17.04,
+     "fim": 17.16,
+     "casou": true
+    },
+    {
+     "w": "fora.",
+     "ini": 17.16,
+     "fim": 17.52,
+     "casou": true
+    },
+    {
+     "w": "No",
+     "ini": 19.47,
+     "fim": 19.78,
+     "casou": true
+    },
+    {
+     "w": "caminho,",
+     "ini": 19.78,
+     "fim": 20.08,
+     "casou": true
+    },
+    {
+     "w": "você",
+     "ini": 20.7,
+     "fim": 20.92,
+     "casou": true
+    },
+    {
+     "w": "vai",
+     "ini": 20.92,
+     "fim": 21.1,
+     "casou": true
+    },
+    {
+     "w": "ver",
+     "ini": 21.1,
+     "fim": 21.34,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 21.34,
+     "fim": 21.46,
+     "casou": true
+    },
+    {
+     "w": "rapaz",
+     "ini": 21.46,
+     "fim": 21.82,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 21.82,
+     "fim": 22.08,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 22.08,
+     "fim": 22.14,
+     "casou": true
+    },
+    {
+     "w": "irmão",
+     "ini": 22.14,
+     "fim": 22.42,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 22.42,
+     "fim": 22.56,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 22.56,
+     "fim": 22.64,
+     "casou": true
+    },
+    {
+     "w": "rei",
+     "ini": 22.64,
+     "fim": 22.84,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 22.84,
+     "fim": 22.98,
+     "casou": true
+    },
+    {
+     "w": "levaram",
+     "ini": 22.98,
+     "fim": 23.42,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 23.42,
+     "fim": 23.54,
+     "casou": true
+    },
+    {
+     "w": "sério,",
+     "ini": 23.54,
+     "fim": 23.98,
+     "casou": true
+    },
+    {
+     "w": "uma",
+     "ini": 24.38,
+     "fim": 24.52,
+     "casou": true
+    },
+    {
+     "w": "armadura",
+     "ini": 24.52,
+     "fim": 24.9,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 24.9,
+     "fim": 25.06,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 25.06,
+     "fim": 25.22,
+     "casou": true
+    },
+    {
+     "w": "serviu,",
+     "ini": 25.22,
+     "fim": 25.7,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 25.7,
+     "fim": 26.2,
+     "casou": true
+    },
+    {
+     "w": "uma",
+     "ini": 26.2,
+     "fim": 26.36,
+     "casou": true
+    },
+    {
+     "w": "frase",
+     "ini": 26.36,
+     "fim": 26.7,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 26.7,
+     "fim": 26.9,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 26.9,
+     "fim": 27.34,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 27.34,
+     "fim": 27.64,
+     "casou": true
+    },
+    {
+     "w": "explica",
+     "ini": 27.64,
+     "fim": 28.04,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 28.04,
+     "fim": 28.09,
+     "casou": false
+    },
+    {
+     "w": "batalha",
+     "ini": 28.04,
+     "fim": 28.5,
+     "casou": true
+    },
+    {
+     "w": "melhor",
+     "ini": 28.5,
+     "fim": 28.82,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 28.82,
+     "fim": 29.04,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 29.04,
+     "fim": 29.14,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 29.14,
+     "fim": 29.2,
+     "casou": true
+    },
+    {
+     "w": "própria",
+     "ini": 29.2,
+     "fim": 29.4,
+     "casou": true
+    },
+    {
+     "w": "pedra.",
+     "ini": 29.4,
+     "fim": 29.94,
+     "casou": true
+    },
+    {
+     "w": "E,",
+     "ini": 30.84,
+     "fim": 31.36,
+     "casou": true
+    },
+    {
+     "w": "no",
+     "ini": 31.6,
+     "fim": 31.8,
+     "casou": true
+    },
+    {
+     "w": "fim,",
+     "ini": 31.8,
+     "fim": 32.02,
+     "casou": true
+    },
+    {
+     "w": "dois",
+     "ini": 32.66,
+     "fim": 32.84,
+     "casou": true
+    },
+    {
+     "w": "textos",
+     "ini": 32.84,
+     "fim": 33.46,
+     "casou": true
+    },
+    {
+     "w": "da",
+     "ini": 33.46,
+     "fim": 33.6,
+     "casou": true
+    },
+    {
+     "w": "Bíblia",
+     "ini": 33.6,
+     "fim": 34.12,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 34.12,
+     "fim": 34.4,
+     "casou": true
+    },
+    {
+     "w": "parecem",
+     "ini": 34.4,
+     "fim": 34.9,
+     "casou": true
+    },
+    {
+     "w": "discordar",
+     "ini": 34.9,
+     "fim": 35.62,
+     "casou": true
+    },
+    {
+     "w": "sobre",
+     "ini": 35.62,
+     "fim": 36.3,
+     "casou": true
+    },
+    {
+     "w": "quem",
+     "ini": 36.3,
+     "fim": 36.54,
+     "casou": true
+    },
+    {
+     "w": "matou",
+     "ini": 36.54,
+     "fim": 36.9,
+     "casou": true
+    },
+    {
+     "w": "Golias.",
+     "ini": 36.9,
+     "fim": 37.54,
+     "casou": true
+    },
+    {
+     "w": "Tudo",
+     "ini": 38.94,
+     "fim": 39.26,
+     "casou": true
+    },
+    {
+     "w": "começa",
+     "ini": 39.26,
+     "fim": 39.74,
+     "casou": true
+    },
+    {
+     "w": "num",
+     "ini": 39.74,
+     "fim": 39.98,
+     "casou": true
+    },
+    {
+     "w": "vale.",
+     "ini": 39.98,
+     "fim": 40.38,
+     "casou": true
+    }
+   ],
+   "frases": [
+    {
+     "texto": "Muita gente conhece o final:",
+     "ini": 0.0,
+     "fim": 1.66
+    },
+    {
+     "texto": "uma pedra, um gigante caído.",
+     "ini": 2.3,
+     "fim": 4.76
+    },
+    {
+     "texto": "Mas o começo costuma ficar de fora.",
+     "ini": 5.38,
+     "fim": 8.54
+    },
+    {
+     "texto": "E o que o próprio texto diz sobre o que Davi já tinha vivido, antes de lançar a pedra, também fica de fora.",
+     "ini": 10.58,
+     "fim": 17.52
+    },
+    {
+     "texto": "No caminho, você vai ver um rapaz que o irmão e o rei não levaram a sério, uma armadura que não serviu, e uma frase de Davi que explica a batalha melhor do que a própria pedra.",
+     "ini": 19.47,
+     "fim": 29.94
+    },
+    {
+     "texto": "E, no fim, dois textos da Bíblia que parecem discordar sobre quem matou Golias.",
+     "ini": 30.84,
+     "fim": 37.54
+    },
+    {
+     "texto": "Tudo começa num vale.",
+     "ini": 38.94,
+     "fim": 40.38
+    }
+   ],
+   "cobertura": 0.989,
+   "palavras_asr": 94
+  },
+  "C3": {
+   "duracao_s": 148.2,
+   "inicio_global_s": 96.19,
+   "palavras": [
+    {
+     "w": "Os",
+     "ini": 0.0,
+     "fim": 0.28,
+     "casou": true
+    },
+    {
+     "w": "filisteus",
+     "ini": 0.28,
+     "fim": 0.78,
+     "casou": true
+    },
+    {
+     "w": "reuniram",
+     "ini": 0.78,
+     "fim": 1.36,
+     "casou": true
+    },
+    {
+     "w": "os",
+     "ini": 1.36,
+     "fim": 1.56,
+     "casou": true
+    },
+    {
+     "w": "seus",
+     "ini": 1.56,
+     "fim": 1.66,
+     "casou": true
+    },
+    {
+     "w": "exércitos",
+     "ini": 1.66,
+     "fim": 2.28,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 2.28,
+     "fim": 2.6,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 2.6,
+     "fim": 2.78,
+     "casou": true
+    },
+    {
+     "w": "guerra,",
+     "ini": 2.78,
+     "fim": 3.06,
+     "casou": true
+    },
+    {
+     "w": "em",
+     "ini": 3.38,
+     "fim": 3.56,
+     "casou": true
+    },
+    {
+     "w": "Socó,",
+     "ini": 3.56,
+     "fim": 3.92,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 4.32,
+     "fim": 4.46,
+     "casou": true
+    },
+    {
+     "w": "pertence",
+     "ini": 4.46,
+     "fim": 4.9,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 4.9,
+     "fim": 5.06,
+     "casou": true
+    },
+    {
+     "w": "Judá.",
+     "ini": 5.06,
+     "fim": 5.36,
+     "casou": true
+    },
+    {
+     "w": "Acamparam",
+     "ini": 7.3,
+     "fim": 7.94,
+     "casou": true
+    },
+    {
+     "w": "entre",
+     "ini": 7.94,
+     "fim": 8.32,
+     "casou": true
+    },
+    {
+     "w": "Socó",
+     "ini": 8.32,
+     "fim": 8.76,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 8.76,
+     "fim": 9.02,
+     "casou": true
+    },
+    {
+     "w": "Azeca.",
+     "ini": 9.02,
+     "fim": 9.5,
+     "casou": true
+    },
+    {
+     "w": "Saul",
+     "ini": 10.64,
+     "fim": 11.28,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 11.28,
+     "fim": 11.8,
+     "casou": true
+    },
+    {
+     "w": "os",
+     "ini": 11.8,
+     "fim": 11.94,
+     "casou": true
+    },
+    {
+     "w": "homens",
+     "ini": 11.94,
+     "fim": 12.2,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 12.2,
+     "fim": 12.28,
+     "casou": true
+    },
+    {
+     "w": "Israel",
+     "ini": 12.28,
+     "fim": 12.64,
+     "casou": true
+    },
+    {
+     "w": "se",
+     "ini": 12.64,
+     "fim": 12.98,
+     "casou": true
+    },
+    {
+     "w": "reuniram",
+     "ini": 12.98,
+     "fim": 13.42,
+     "casou": true
+    },
+    {
+     "w": "no",
+     "ini": 13.42,
+     "fim": 13.62,
+     "casou": true
+    },
+    {
+     "w": "vale",
+     "ini": 13.62,
+     "fim": 13.88,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 13.88,
+     "fim": 14.08,
+     "casou": true
+    },
+    {
+     "w": "Elá,",
+     "ini": 14.08,
+     "fim": 14.34,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 14.34,
+     "fim": 14.84,
+     "casou": true
+    },
+    {
+     "w": "se",
+     "ini": 14.84,
+     "fim": 14.96,
+     "casou": true
+    },
+    {
+     "w": "alinharam",
+     "ini": 14.96,
+     "fim": 15.52,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 15.52,
+     "fim": 15.68,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 15.68,
+     "fim": 15.78,
+     "casou": true
+    },
+    {
+     "w": "combate.",
+     "ini": 15.78,
+     "fim": 16.26,
+     "casou": true
+    },
+    {
+     "w": "Um",
+     "ini": 17.6,
+     "fim": 17.92,
+     "casou": true
+    },
+    {
+     "w": "monte",
+     "ini": 17.92,
+     "fim": 18.18,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 18.18,
+     "fim": 18.36,
+     "casou": true
+    },
+    {
+     "w": "cada",
+     "ini": 18.36,
+     "fim": 18.58,
+     "casou": true
+    },
+    {
+     "w": "lado.",
+     "ini": 18.58,
+     "fim": 18.96,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 21.18,
+     "fim": 21.36,
+     "casou": true
+    },
+    {
+     "w": "vale",
+     "ini": 21.36,
+     "fim": 21.64,
+     "casou": true
+    },
+    {
+     "w": "no",
+     "ini": 21.64,
+     "fim": 21.86,
+     "casou": true
+    },
+    {
+     "w": "meio.",
+     "ini": 21.86,
+     "fim": 22.28,
+     "casou": true
+    },
+    {
+     "w": "Do",
+     "ini": 24.88,
+     "fim": 25.72,
+     "casou": true
+    },
+    {
+     "w": "acampamento",
+     "ini": 25.72,
+     "fim": 26.5,
+     "casou": true
+    },
+    {
+     "w": "filisteu",
+     "ini": 26.92,
+     "fim": 27.7,
+     "casou": true
+    },
+    {
+     "w": "sai",
+     "ini": 27.7,
+     "fim": 28.28,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 28.28,
+     "fim": 28.4,
+     "casou": true
+    },
+    {
+     "w": "campeão.",
+     "ini": 28.4,
+     "fim": 28.94,
+     "casou": true
+    },
+    {
+     "w": "Chama-se",
+     "ini": 30.42,
+     "fim": 31.26,
+     "casou": true
+    },
+    {
+     "w": "Golias,",
+     "ini": 31.42,
+     "fim": 31.92,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 31.92,
+     "fim": 32.7,
+     "casou": true
+    },
+    {
+     "w": "vem",
+     "ini": 32.7,
+     "fim": 32.84,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 32.84,
+     "fim": 33.0,
+     "casou": true
+    },
+    {
+     "w": "Gate.",
+     "ini": 33.0,
+     "fim": 33.44,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 33.96,
+     "fim": 34.1,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 34.1,
+     "fim": 34.46,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 34.46,
+     "fim": 35.12,
+     "casou": true
+    },
+    {
+     "w": "descreve",
+     "ini": 35.12,
+     "fim": 35.82,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 35.82,
+     "fim": 36.34,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 36.34,
+     "fim": 36.48,
+     "casou": true
+    },
+    {
+     "w": "cuidado",
+     "ini": 36.48,
+     "fim": 36.78,
+     "casou": true
+    },
+    {
+     "w": "raro.",
+     "ini": 36.78,
+     "fim": 37.34,
+     "casou": true
+    },
+    {
+     "w": "Capacete",
+     "ini": 39.54,
+     "fim": 40.3,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 40.3,
+     "fim": 40.56,
+     "casou": true
+    },
+    {
+     "w": "bronze",
+     "ini": 40.56,
+     "fim": 40.84,
+     "casou": true
+    },
+    {
+     "w": "na",
+     "ini": 40.84,
+     "fim": 41.08,
+     "casou": true
+    },
+    {
+     "w": "cabeça.",
+     "ini": 41.08,
+     "fim": 41.58,
+     "casou": true
+    },
+    {
+     "w": "Uma",
+     "ini": 42.98,
+     "fim": 43.46,
+     "casou": true
+    },
+    {
+     "w": "couraça",
+     "ini": 43.46,
+     "fim": 44.0,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 44.0,
+     "fim": 44.16,
+     "casou": true
+    },
+    {
+     "w": "escamas,",
+     "ini": 44.16,
+     "fim": 44.62,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 44.62,
+     "fim": 45.3,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 45.3,
+     "fim": 45.44,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 45.44,
+     "fim": 45.72,
+     "casou": true
+    },
+    {
+     "w": "diz",
+     "ini": 45.72,
+     "fim": 46.08,
+     "casou": true
+    },
+    {
+     "w": "pesar",
+     "ini": 46.08,
+     "fim": 46.64,
+     "casou": true
+    },
+    {
+     "w": "cinco",
+     "ini": 46.84,
+     "fim": 47.04,
+     "casou": false
+    },
+    {
+     "w": "mil",
+     "ini": 47.04,
+     "fim": 47.26,
+     "casou": true
+    },
+    {
+     "w": "siclos",
+     "ini": 47.26,
+     "fim": 47.62,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 47.62,
+     "fim": 47.76,
+     "casou": true
+    },
+    {
+     "w": "bronze,",
+     "ini": 47.76,
+     "fim": 48.16,
+     "casou": true
+    },
+    {
+     "w": "algo",
+     "ini": 48.58,
+     "fim": 48.98,
+     "casou": true
+    },
+    {
+     "w": "algo",
+     "ini": 48.98,
+     "fim": 49.38,
+     "casou": true
+    },
+    {
+     "w": "entre",
+     "ini": 49.38,
+     "fim": 49.82,
+     "casou": true
+    },
+    {
+     "w": "cinquenta",
+     "ini": 50.03,
+     "fim": 50.24,
+     "casou": false
+    },
+    {
+     "w": "e",
+     "ini": 50.24,
+     "fim": 50.52,
+     "casou": true
+    },
+    {
+     "w": "sessenta",
+     "ini": 50.72,
+     "fim": 50.92,
+     "casou": false
+    },
+    {
+     "w": "quilos.",
+     "ini": 50.92,
+     "fim": 51.34,
+     "casou": true
+    },
+    {
+     "w": "Proteção",
+     "ini": 52.6,
+     "fim": 53.32,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 53.32,
+     "fim": 53.52,
+     "casou": true
+    },
+    {
+     "w": "bronze",
+     "ini": 53.52,
+     "fim": 53.78,
+     "casou": true
+    },
+    {
+     "w": "nas",
+     "ini": 53.78,
+     "fim": 54.16,
+     "casou": true
+    },
+    {
+     "w": "pernas.",
+     "ini": 54.16,
+     "fim": 54.7,
+     "casou": true
+    },
+    {
+     "w": "Um",
+     "ini": 56.0,
+     "fim": 56.02,
+     "casou": true
+    },
+    {
+     "w": "escudo",
+     "ini": 56.02,
+     "fim": 56.42,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 56.42,
+     "fim": 56.6,
+     "casou": true
+    },
+    {
+     "w": "bronze",
+     "ini": 56.6,
+     "fim": 56.92,
+     "casou": true
+    },
+    {
+     "w": "nas",
+     "ini": 56.92,
+     "fim": 57.22,
+     "casou": true
+    },
+    {
+     "w": "costas.",
+     "ini": 57.22,
+     "fim": 57.72,
+     "casou": true
+    },
+    {
+     "w": "A",
+     "ini": 58.74,
+     "fim": 58.9,
+     "casou": true
+    },
+    {
+     "w": "haste",
+     "ini": 58.9,
+     "fim": 59.26,
+     "casou": true
+    },
+    {
+     "w": "da",
+     "ini": 59.26,
+     "fim": 59.4,
+     "casou": true
+    },
+    {
+     "w": "lança,",
+     "ini": 59.4,
+     "fim": 59.88,
+     "casou": true
+    },
+    {
+     "w": "grossa",
+     "ini": 59.88,
+     "fim": 60.76,
+     "casou": true
+    },
+    {
+     "w": "como",
+     "ini": 60.76,
+     "fim": 61.08,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 61.08,
+     "fim": 61.26,
+     "casou": true
+    },
+    {
+     "w": "cilindro",
+     "ini": 61.26,
+     "fim": 61.66,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 61.66,
+     "fim": 61.8,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 61.8,
+     "fim": 61.94,
+     "casou": true
+    },
+    {
+     "w": "tear,",
+     "ini": 61.94,
+     "fim": 62.34,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 62.34,
+     "fim": 62.86,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 62.86,
+     "fim": 62.96,
+     "casou": true
+    },
+    {
+     "w": "ponta",
+     "ini": 62.96,
+     "fim": 63.3,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 63.3,
+     "fim": 63.42,
+     "casou": true
+    },
+    {
+     "w": "ferro,",
+     "ini": 63.42,
+     "fim": 63.86,
+     "casou": true
+    },
+    {
+     "w": "entre",
+     "ini": 64.04,
+     "fim": 64.36,
+     "casou": true
+    },
+    {
+     "w": "seis",
+     "ini": 64.57,
+     "fim": 64.78,
+     "casou": false
+    },
+    {
+     "w": "e",
+     "ini": 64.78,
+     "fim": 65.24,
+     "casou": true
+    },
+    {
+     "w": "sete",
+     "ini": 65.4,
+     "fim": 65.56,
+     "casou": false
+    },
+    {
+     "w": "quilos.",
+     "ini": 65.56,
+     "fim": 65.94,
+     "casou": true
+    },
+    {
+     "w": "À",
+     "ini": 67.04,
+     "fim": 67.3,
+     "casou": true
+    },
+    {
+     "w": "frente",
+     "ini": 67.3,
+     "fim": 67.56,
+     "casou": true
+    },
+    {
+     "w": "dele,",
+     "ini": 67.56,
+     "fim": 68.0,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 68.56,
+     "fim": 68.66,
+     "casou": true
+    },
+    {
+     "w": "homem",
+     "ini": 68.66,
+     "fim": 68.82,
+     "casou": true
+    },
+    {
+     "w": "só",
+     "ini": 68.82,
+     "fim": 69.18,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 69.18,
+     "fim": 69.4,
+     "casou": true
+    },
+    {
+     "w": "carregar",
+     "ini": 69.4,
+     "fim": 69.84,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 69.84,
+     "fim": 69.98,
+     "casou": true
+    },
+    {
+     "w": "escudo.",
+     "ini": 69.98,
+     "fim": 70.42,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 72.16,
+     "fim": 72.42,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 72.42,
+     "fim": 72.56,
+     "casou": true
+    },
+    {
+     "w": "altura.",
+     "ini": 72.56,
+     "fim": 72.82,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 74.38,
+     "fim": 74.56,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 74.56,
+     "fim": 74.82,
+     "casou": true
+    },
+    {
+     "w": "hebraico",
+     "ini": 74.82,
+     "fim": 75.38,
+     "casou": true
+    },
+    {
+     "w": "tradicional",
+     "ini": 75.38,
+     "fim": 76.02,
+     "casou": true
+    },
+    {
+     "w": "diz",
+     "ini": 76.02,
+     "fim": 76.94,
+     "casou": true
+    },
+    {
+     "w": "seis",
+     "ini": 76.94,
+     "fim": 77.44,
+     "casou": true
+    },
+    {
+     "w": "côvados",
+     "ini": 77.44,
+     "fim": 78.0,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 78.0,
+     "fim": 78.18,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 78.18,
+     "fim": 78.3,
+     "casou": true
+    },
+    {
+     "w": "palmo,",
+     "ini": 78.3,
+     "fim": 78.66,
+     "casou": true
+    },
+    {
+     "w": "quase",
+     "ini": 79.04,
+     "fim": 79.4,
+     "casou": true
+    },
+    {
+     "w": "três",
+     "ini": 79.4,
+     "fim": 79.76,
+     "casou": true
+    },
+    {
+     "w": "metros.",
+     "ini": 79.76,
+     "fim": 80.1,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 81.64,
+     "fim": 82.44,
+     "casou": true
+    },
+    {
+     "w": "manuscrito",
+     "ini": 82.44,
+     "fim": 83.2,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 83.2,
+     "fim": 83.44,
+     "casou": true
+    },
+    {
+     "w": "Qumran",
+     "ini": 83.74,
+     "fim": 84.04,
+     "casou": false
+    },
+    {
+     "w": "e",
+     "ini": 84.04,
+     "fim": 84.66,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 84.66,
+     "fim": 84.76,
+     "casou": true
+    },
+    {
+     "w": "tradução",
+     "ini": 84.76,
+     "fim": 85.16,
+     "casou": true
+    },
+    {
+     "w": "grega",
+     "ini": 85.16,
+     "fim": 85.82,
+     "casou": true
+    },
+    {
+     "w": "antiga",
+     "ini": 86.08,
+     "fim": 86.6,
+     "casou": true
+    },
+    {
+     "w": "trazem",
+     "ini": 87.3,
+     "fim": 87.68,
+     "casou": true
+    },
+    {
+     "w": "quatro",
+     "ini": 87.68,
+     "fim": 88.04,
+     "casou": true
+    },
+    {
+     "w": "côvados",
+     "ini": 88.04,
+     "fim": 88.6,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 88.6,
+     "fim": 88.98,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 88.98,
+     "fim": 89.12,
+     "casou": true
+    },
+    {
+     "w": "palmo.",
+     "ini": 89.12,
+     "fim": 89.46,
+     "casou": true
+    },
+    {
+     "w": "Os",
+     "ini": 90.4,
+     "fim": 90.6,
+     "casou": true
+    },
+    {
+     "w": "estudiosos",
+     "ini": 90.6,
+     "fim": 91.34,
+     "casou": true
+    },
+    {
+     "w": "discutem",
+     "ini": 91.34,
+     "fim": 92.04,
+     "casou": true
+    },
+    {
+     "w": "qual",
+     "ini": 92.04,
+     "fim": 92.88,
+     "casou": true
+    },
+    {
+     "w": "é",
+     "ini": 92.88,
+     "fim": 93.18,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 93.18,
+     "fim": 93.3,
+     "casou": true
+    },
+    {
+     "w": "leitura",
+     "ini": 93.3,
+     "fim": 93.7,
+     "casou": true
+    },
+    {
+     "w": "original.",
+     "ini": 93.7,
+     "fim": 94.14,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 95.24,
+     "fim": 95.38,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 95.38,
+     "fim": 95.48,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 95.48,
+     "fim": 95.64,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 95.64,
+     "fim": 95.82,
+     "casou": true
+    },
+    {
+     "w": "quer",
+     "ini": 95.82,
+     "fim": 96.08,
+     "casou": true
+    },
+    {
+     "w": "dizer",
+     "ini": 96.08,
+     "fim": 96.36,
+     "casou": true
+    },
+    {
+     "w": "é",
+     "ini": 96.36,
+     "fim": 96.54,
+     "casou": true
+    },
+    {
+     "w": "simples:",
+     "ini": 96.54,
+     "fim": 96.94,
+     "casou": true
+    },
+    {
+     "w": "ninguém",
+     "ini": 97.68,
+     "fim": 97.96,
+     "casou": true
+    },
+    {
+     "w": "ali",
+     "ini": 97.96,
+     "fim": 98.18,
+     "casou": true
+    },
+    {
+     "w": "parecia",
+     "ini": 98.18,
+     "fim": 98.66,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 98.66,
+     "fim": 98.82,
+     "casou": true
+    },
+    {
+     "w": "adversário",
+     "ini": 98.82,
+     "fim": 99.42,
+     "casou": true
+    },
+    {
+     "w": "possível.",
+     "ini": 99.42,
+     "fim": 99.94,
+     "casou": true
+    },
+    {
+     "w": "Golias",
+     "ini": 101.76,
+     "fim": 102.56,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 102.56,
+     "fim": 102.88,
+     "casou": true
+    },
+    {
+     "w": "diante",
+     "ini": 102.88,
+     "fim": 103.36,
+     "casou": true
+    },
+    {
+     "w": "das",
+     "ini": 103.36,
+     "fim": 103.6,
+     "casou": true
+    },
+    {
+     "w": "fileiras",
+     "ini": 103.6,
+     "fim": 104.2,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 104.2,
+     "fim": 104.82,
+     "casou": true
+    },
+    {
+     "w": "grita:",
+     "ini": 104.82,
+     "fim": 105.2,
+     "casou": true
+    },
+    {
+     "w": "por",
+     "ini": 105.2,
+     "fim": 105.25,
+     "casou": false
+    },
+    {
+     "w": "que",
+     "ini": 105.2,
+     "fim": 106.0,
+     "casou": true
+    },
+    {
+     "w": "saem",
+     "ini": 106.0,
+     "fim": 106.52,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 106.52,
+     "fim": 106.72,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 106.72,
+     "fim": 106.84,
+     "casou": true
+    },
+    {
+     "w": "batalha?",
+     "ini": 106.84,
+     "fim": 107.36,
+     "casou": true
+    },
+    {
+     "w": "Escolham",
+     "ini": 108.36,
+     "fim": 108.82,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 108.82,
+     "fim": 109.0,
+     "casou": true
+    },
+    {
+     "w": "homem.",
+     "ini": 109.0,
+     "fim": 109.26,
+     "casou": true
+    },
+    {
+     "w": "Se",
+     "ini": 110.54,
+     "fim": 110.88,
+     "casou": true
+    },
+    {
+     "w": "ele",
+     "ini": 110.88,
+     "fim": 111.0,
+     "casou": true
+    },
+    {
+     "w": "me",
+     "ini": 111.0,
+     "fim": 111.16,
+     "casou": true
+    },
+    {
+     "w": "vencer,",
+     "ini": 111.16,
+     "fim": 111.6,
+     "casou": true
+    },
+    {
+     "w": "seremos",
+     "ini": 112.1,
+     "fim": 112.48,
+     "casou": true
+    },
+    {
+     "w": "servos",
+     "ini": 112.48,
+     "fim": 113.08,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 113.08,
+     "fim": 113.22,
+     "casou": true
+    },
+    {
+     "w": "vocês.",
+     "ini": 113.22,
+     "fim": 113.46,
+     "casou": true
+    },
+    {
+     "w": "Se",
+     "ini": 114.44,
+     "fim": 115.04,
+     "casou": true
+    },
+    {
+     "w": "eu",
+     "ini": 115.04,
+     "fim": 115.24,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 115.24,
+     "fim": 115.4,
+     "casou": true
+    },
+    {
+     "w": "vencer,",
+     "ini": 115.4,
+     "fim": 115.94,
+     "casou": true
+    },
+    {
+     "w": "vocês",
+     "ini": 116.36,
+     "fim": 116.72,
+     "casou": true
+    },
+    {
+     "w": "serão",
+     "ini": 116.72,
+     "fim": 117.12,
+     "casou": true
+    },
+    {
+     "w": "servos",
+     "ini": 117.32,
+     "fim": 117.68,
+     "casou": true
+    },
+    {
+     "w": "nossos.",
+     "ini": 117.68,
+     "fim": 118.02,
+     "casou": true
+    },
+    {
+     "w": "Eu",
+     "ini": 119.26,
+     "fim": 119.62,
+     "casou": true
+    },
+    {
+     "w": "desafio",
+     "ini": 119.62,
+     "fim": 120.36,
+     "casou": true
+    },
+    {
+     "w": "hoje",
+     "ini": 120.36,
+     "fim": 120.78,
+     "casou": true
+    },
+    {
+     "w": "os",
+     "ini": 120.78,
+     "fim": 121.56,
+     "casou": true
+    },
+    {
+     "w": "exércitos",
+     "ini": 121.56,
+     "fim": 122.22,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 122.22,
+     "fim": 122.46,
+     "casou": true
+    },
+    {
+     "w": "Israel.",
+     "ini": 122.46,
+     "fim": 122.82,
+     "casou": true
+    },
+    {
+     "w": "Deem-me",
+     "ini": 124.34,
+     "fim": 124.8,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 124.94,
+     "fim": 125.12,
+     "casou": true
+    },
+    {
+     "w": "homem,",
+     "ini": 125.12,
+     "fim": 125.42,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 125.42,
+     "fim": 125.94,
+     "casou": true
+    },
+    {
+     "w": "lutaremos.",
+     "ini": 125.94,
+     "fim": 126.44,
+     "casou": true
+    },
+    {
+     "w": "Saul",
+     "ini": 128.26,
+     "fim": 129.06,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 129.06,
+     "fim": 129.58,
+     "casou": true
+    },
+    {
+     "w": "todo",
+     "ini": 129.58,
+     "fim": 129.84,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 129.84,
+     "fim": 130.06,
+     "casou": true
+    },
+    {
+     "w": "Israel",
+     "ini": 130.06,
+     "fim": 130.44,
+     "casou": true
+    },
+    {
+     "w": "ouvem.",
+     "ini": 130.44,
+     "fim": 131.06,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 132.0,
+     "fim": 132.54,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 132.54,
+     "fim": 132.64,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 132.64,
+     "fim": 133.02,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 133.02,
+     "fim": 133.32,
+     "casou": true
+    },
+    {
+     "w": "suaviza:",
+     "ini": 133.32,
+     "fim": 134.0,
+     "casou": true
+    },
+    {
+     "w": "ficam",
+     "ini": 134.52,
+     "fim": 134.9,
+     "casou": true
+    },
+    {
+     "w": "abalados,",
+     "ini": 134.9,
+     "fim": 135.54,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 135.54,
+     "fim": 135.92,
+     "casou": true
+    },
+    {
+     "w": "muito",
+     "ini": 135.92,
+     "fim": 136.3,
+     "casou": true
+    },
+    {
+     "w": "medo.",
+     "ini": 136.3,
+     "fim": 136.7,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 139.14,
+     "fim": 139.78,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 139.78,
+     "fim": 139.84,
+     "casou": true
+    },
+    {
+     "w": "desafio",
+     "ini": 139.84,
+     "fim": 140.38,
+     "casou": true
+    },
+    {
+     "w": "se",
+     "ini": 140.38,
+     "fim": 140.6,
+     "casou": true
+    },
+    {
+     "w": "repete.",
+     "ini": 140.6,
+     "fim": 141.16,
+     "casou": true
+    },
+    {
+     "w": "Quarenta",
+     "ini": 141.7,
+     "fim": 142.24,
+     "casou": false
+    },
+    {
+     "w": "dias.",
+     "ini": 142.24,
+     "fim": 142.84,
+     "casou": true
+    },
+    {
+     "w": "De",
+     "ini": 142.84,
+     "fim": 144.48,
+     "casou": true
+    },
+    {
+     "w": "manhã.",
+     "ini": 144.48,
+     "fim": 145.12,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 145.12,
+     "fim": 146.28,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 146.28,
+     "fim": 146.38,
+     "casou": true
+    },
+    {
+     "w": "tarde.",
+     "ini": 146.38,
+     "fim": 146.72,
+     "casou": true
+    }
+   ],
+   "frases": [
+    {
+     "texto": "Os filisteus reuniram os seus exércitos para a guerra, em Socó, que pertence a Judá.",
+     "ini": 0.0,
+     "fim": 5.36
+    },
+    {
+     "texto": "Acamparam entre Socó e Azeca.",
+     "ini": 7.3,
+     "fim": 9.5
+    },
+    {
+     "texto": "Saul e os homens de Israel se reuniram no vale de Elá, e se alinharam para o combate.",
+     "ini": 10.64,
+     "fim": 16.26
+    },
+    {
+     "texto": "Um monte de cada lado.",
+     "ini": 17.6,
+     "fim": 18.96
+    },
+    {
+     "texto": "O vale no meio.",
+     "ini": 21.18,
+     "fim": 22.28
+    },
+    {
+     "texto": "Do acampamento filisteu sai um campeão.",
+     "ini": 24.88,
+     "fim": 28.94
+    },
+    {
+     "texto": "Chama-se Golias, e vem de Gate.",
+     "ini": 30.42,
+     "fim": 33.44
+    },
+    {
+     "texto": "O texto o descreve com um cuidado raro.",
+     "ini": 33.96,
+     "fim": 37.34
+    },
+    {
+     "texto": "Capacete de bronze na cabeça.",
+     "ini": 39.54,
+     "fim": 41.58
+    },
+    {
+     "texto": "Uma couraça de escamas, que o texto diz pesar cinco mil siclos de bronze, algo algo entre cinquenta e sessenta quilos.",
+     "ini": 42.98,
+     "fim": 51.34
+    },
+    {
+     "texto": "Proteção de bronze nas pernas.",
+     "ini": 52.6,
+     "fim": 54.7
+    },
+    {
+     "texto": "Um escudo de bronze nas costas.",
+     "ini": 56.0,
+     "fim": 57.72
+    },
+    {
+     "texto": "A haste da lança, grossa como o cilindro de um tear, e a ponta de ferro, entre seis e sete quilos.",
+     "ini": 58.74,
+     "fim": 65.94
+    },
+    {
+     "texto": "À frente dele, um homem só para carregar o escudo.",
+     "ini": 67.04,
+     "fim": 70.42
+    },
+    {
+     "texto": "E a altura.",
+     "ini": 72.16,
+     "fim": 72.82
+    },
+    {
+     "texto": "O texto hebraico tradicional diz seis côvados e um palmo, quase três metros.",
+     "ini": 74.38,
+     "fim": 80.1
+    },
+    {
+     "texto": "O manuscrito de Qumran e a tradução grega antiga trazem quatro côvados e um palmo.",
+     "ini": 81.64,
+     "fim": 89.46
+    },
+    {
+     "texto": "Os estudiosos discutem qual é a leitura original.",
+     "ini": 90.4,
+     "fim": 94.14
+    },
+    {
+     "texto": "O que o texto quer dizer é simples:",
+     "ini": 95.24,
+     "fim": 96.94
+    },
+    {
+     "texto": "ninguém ali parecia um adversário possível.",
+     "ini": 97.68,
+     "fim": 99.94
+    },
+    {
+     "texto": "Golias para diante das fileiras e grita:",
+     "ini": 101.76,
+     "fim": 105.2
+    },
+    {
+     "texto": "por que saem para a batalha?",
+     "ini": 105.2,
+     "fim": 107.36
+    },
+    {
+     "texto": "Escolham um homem.",
+     "ini": 108.36,
+     "fim": 109.26
+    },
+    {
+     "texto": "Se ele me vencer, seremos servos de vocês.",
+     "ini": 110.54,
+     "fim": 113.46
+    },
+    {
+     "texto": "Se eu o vencer, vocês serão servos nossos.",
+     "ini": 114.44,
+     "fim": 118.02
+    },
+    {
+     "texto": "Eu desafio hoje os exércitos de Israel.",
+     "ini": 119.26,
+     "fim": 122.82
+    },
+    {
+     "texto": "Deem-me um homem, e lutaremos.",
+     "ini": 124.34,
+     "fim": 126.44
+    },
+    {
+     "texto": "Saul e todo o Israel ouvem.",
+     "ini": 128.26,
+     "fim": 131.06
+    },
+    {
+     "texto": "E o texto não suaviza:",
+     "ini": 132.0,
+     "fim": 134.0
+    },
+    {
+     "texto": "ficam abalados, com muito medo.",
+     "ini": 134.52,
+     "fim": 136.7
+    },
+    {
+     "texto": "E o desafio se repete.",
+     "ini": 139.14,
+     "fim": 141.16
+    },
+    {
+     "texto": "Quarenta dias.",
+     "ini": 141.7,
+     "fim": 142.84
+    },
+    {
+     "texto": "De manhã.",
+     "ini": 142.84,
+     "fim": 145.12
+    },
+    {
+     "texto": "E de tarde.",
+     "ini": 145.12,
+     "fim": 146.72
+    }
+   ],
+   "cobertura": 0.969,
+   "palavras_asr": 262
+  },
+  "C4": {
+   "duracao_s": 151.92,
+   "inicio_global_s": 244.39,
+   "palavras": [
+    {
+     "w": "Agora",
+     "ini": 0.0,
+     "fim": 0.44,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 0.98,
+     "fim": 1.08,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 1.08,
+     "fim": 1.34,
+     "casou": true
+    },
+    {
+     "w": "muda",
+     "ini": 1.34,
+     "fim": 1.84,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 1.84,
+     "fim": 1.96,
+     "casou": true
+    },
+    {
+     "w": "lugar.",
+     "ini": 1.96,
+     "fim": 2.26,
+     "casou": true
+    },
+    {
+     "w": "Em",
+     "ini": 3.76,
+     "fim": 3.88,
+     "casou": true
+    },
+    {
+     "w": "Belém,",
+     "ini": 3.88,
+     "fim": 4.32,
+     "casou": true
+    },
+    {
+     "w": "mora",
+     "ini": 4.86,
+     "fim": 5.34,
+     "casou": true
+    },
+    {
+     "w": "Jessé,",
+     "ini": 5.34,
+     "fim": 5.78,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 6.04,
+     "fim": 6.12,
+     "casou": true
+    },
+    {
+     "w": "tem",
+     "ini": 6.12,
+     "fim": 6.3,
+     "casou": true
+    },
+    {
+     "w": "oito",
+     "ini": 6.3,
+     "fim": 6.54,
+     "casou": true
+    },
+    {
+     "w": "filhos.",
+     "ini": 6.54,
+     "fim": 7.02,
+     "casou": true
+    },
+    {
+     "w": "Os",
+     "ini": 8.24,
+     "fim": 8.46,
+     "casou": true
+    },
+    {
+     "w": "três",
+     "ini": 8.46,
+     "fim": 8.74,
+     "casou": true
+    },
+    {
+     "w": "mais",
+     "ini": 8.74,
+     "fim": 9.0,
+     "casou": true
+    },
+    {
+     "w": "velhos",
+     "ini": 9.0,
+     "fim": 9.48,
+     "casou": true
+    },
+    {
+     "w": "seguiram",
+     "ini": 9.48,
+     "fim": 10.08,
+     "casou": true
+    },
+    {
+     "w": "Saul",
+     "ini": 10.08,
+     "fim": 10.48,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 10.48,
+     "fim": 10.72,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 10.72,
+     "fim": 10.86,
+     "casou": true
+    },
+    {
+     "w": "guerra.",
+     "ini": 10.86,
+     "fim": 11.1,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 12.48,
+     "fim": 12.72,
+     "casou": true
+    },
+    {
+     "w": "mais",
+     "ini": 12.72,
+     "fim": 12.98,
+     "casou": true
+    },
+    {
+     "w": "novo",
+     "ini": 12.98,
+     "fim": 13.3,
+     "casou": true
+    },
+    {
+     "w": "é",
+     "ini": 13.3,
+     "fim": 13.68,
+     "casou": true
+    },
+    {
+     "w": "Davi.",
+     "ini": 13.68,
+     "fim": 14.02,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 15.66,
+     "fim": 16.32,
+     "casou": true
+    },
+    {
+     "w": "ia",
+     "ini": 16.32,
+     "fim": 16.64,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 16.64,
+     "fim": 16.76,
+     "casou": true
+    },
+    {
+     "w": "voltava.",
+     "ini": 16.76,
+     "fim": 17.34,
+     "casou": true
+    },
+    {
+     "w": "Ficava",
+     "ini": 18.84,
+     "fim": 19.28,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 19.28,
+     "fim": 19.44,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 19.44,
+     "fim": 19.56,
+     "casou": true
+    },
+    {
+     "w": "lado",
+     "ini": 19.56,
+     "fim": 19.94,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 19.94,
+     "fim": 20.24,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 20.24,
+     "fim": 20.4,
+     "casou": true
+    },
+    {
+     "w": "outro:",
+     "ini": 20.4,
+     "fim": 20.78,
+     "casou": true
+    },
+    {
+     "w": "ora",
+     "ini": 21.44,
+     "fim": 21.74,
+     "casou": true
+    },
+    {
+     "w": "junto",
+     "ini": 21.74,
+     "fim": 21.98,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 21.98,
+     "fim": 22.26,
+     "casou": true
+    },
+    {
+     "w": "Saul,",
+     "ini": 22.26,
+     "fim": 22.66,
+     "casou": true
+    },
+    {
+     "w": "ora",
+     "ini": 23.06,
+     "fim": 23.58,
+     "casou": true
+    },
+    {
+     "w": "apascentando",
+     "ini": 23.58,
+     "fim": 24.34,
+     "casou": true
+    },
+    {
+     "w": "as",
+     "ini": 24.34,
+     "fim": 24.52,
+     "casou": true
+    },
+    {
+     "w": "ovelhas",
+     "ini": 24.52,
+     "fim": 24.9,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 24.9,
+     "fim": 25.02,
+     "casou": true
+    },
+    {
+     "w": "pai.",
+     "ini": 25.02,
+     "fim": 25.32,
+     "casou": true
+    },
+    {
+     "w": "Um",
+     "ini": 26.86,
+     "fim": 27.58,
+     "casou": true
+    },
+    {
+     "w": "dia,",
+     "ini": 27.58,
+     "fim": 27.92,
+     "casou": true
+    },
+    {
+     "w": "Jessé",
+     "ini": 28.34,
+     "fim": 28.82,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 28.82,
+     "fim": 28.98,
+     "casou": true
+    },
+    {
+     "w": "chama:",
+     "ini": 28.98,
+     "fim": 29.28,
+     "casou": true
+    },
+    {
+     "w": "leve",
+     "ini": 29.86,
+     "fim": 30.02,
+     "casou": true
+    },
+    {
+     "w": "aos",
+     "ini": 30.02,
+     "fim": 30.2,
+     "casou": true
+    },
+    {
+     "w": "seus",
+     "ini": 30.2,
+     "fim": 30.34,
+     "casou": true
+    },
+    {
+     "w": "irmãos",
+     "ini": 30.34,
+     "fim": 30.86,
+     "casou": true
+    },
+    {
+     "w": "esta",
+     "ini": 30.86,
+     "fim": 31.46,
+     "casou": true
+    },
+    {
+     "w": "medida",
+     "ini": 31.46,
+     "fim": 31.9,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 31.9,
+     "fim": 32.1,
+     "casou": true
+    },
+    {
+     "w": "grão",
+     "ini": 32.1,
+     "fim": 32.3,
+     "casou": true
+    },
+    {
+     "w": "tostado",
+     "ini": 32.3,
+     "fim": 32.92,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 32.92,
+     "fim": 33.4,
+     "casou": true
+    },
+    {
+     "w": "estes",
+     "ini": 33.4,
+     "fim": 33.72,
+     "casou": true
+    },
+    {
+     "w": "dez",
+     "ini": 33.72,
+     "fim": 33.94,
+     "casou": true
+    },
+    {
+     "w": "pães.",
+     "ini": 33.94,
+     "fim": 34.62,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 35.12,
+     "fim": 35.44,
+     "casou": true
+    },
+    {
+     "w": "leve",
+     "ini": 35.44,
+     "fim": 35.74,
+     "casou": true
+    },
+    {
+     "w": "dez",
+     "ini": 35.74,
+     "fim": 36.18,
+     "casou": true
+    },
+    {
+     "w": "queijos",
+     "ini": 36.18,
+     "fim": 36.68,
+     "casou": true
+    },
+    {
+     "w": "ao",
+     "ini": 36.68,
+     "fim": 36.88,
+     "casou": true
+    },
+    {
+     "w": "comandante",
+     "ini": 36.88,
+     "fim": 37.46,
+     "casou": true
+    },
+    {
+     "w": "da",
+     "ini": 37.46,
+     "fim": 37.62,
+     "casou": true
+    },
+    {
+     "w": "tropa.",
+     "ini": 37.62,
+     "fim": 38.16,
+     "casou": true
+    },
+    {
+     "w": "Veja",
+     "ini": 39.2,
+     "fim": 39.6,
+     "casou": true
+    },
+    {
+     "w": "como",
+     "ini": 39.6,
+     "fim": 39.84,
+     "casou": true
+    },
+    {
+     "w": "estão",
+     "ini": 39.84,
+     "fim": 40.2,
+     "casou": true
+    },
+    {
+     "w": "os",
+     "ini": 40.2,
+     "fim": 40.4,
+     "casou": true
+    },
+    {
+     "w": "seus",
+     "ini": 40.4,
+     "fim": 40.5,
+     "casou": true
+    },
+    {
+     "w": "irmãos,",
+     "ini": 40.5,
+     "fim": 41.06,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 41.06,
+     "fim": 41.76,
+     "casou": true
+    },
+    {
+     "w": "traga",
+     "ini": 41.76,
+     "fim": 42.08,
+     "casou": true
+    },
+    {
+     "w": "uma",
+     "ini": 42.08,
+     "fim": 42.22,
+     "casou": true
+    },
+    {
+     "w": "prova",
+     "ini": 42.22,
+     "fim": 42.58,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 42.58,
+     "fim": 42.78,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 42.78,
+     "fim": 42.92,
+     "casou": true
+    },
+    {
+     "w": "estão",
+     "ini": 42.92,
+     "fim": 43.16,
+     "casou": true
+    },
+    {
+     "w": "bem.",
+     "ini": 43.16,
+     "fim": 43.42,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 46.0,
+     "fim": 46.72,
+     "casou": true
+    },
+    {
+     "w": "se",
+     "ini": 46.72,
+     "fim": 46.86,
+     "casou": true
+    },
+    {
+     "w": "levanta",
+     "ini": 46.86,
+     "fim": 47.38,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 47.38,
+     "fim": 47.48,
+     "casou": true
+    },
+    {
+     "w": "madrugada.",
+     "ini": 47.48,
+     "fim": 48.14,
+     "casou": true
+    },
+    {
+     "w": "Deixa",
+     "ini": 50.2,
+     "fim": 50.7,
+     "casou": true
+    },
+    {
+     "w": "as",
+     "ini": 50.7,
+     "fim": 50.86,
+     "casou": true
+    },
+    {
+     "w": "ovelhas",
+     "ini": 50.86,
+     "fim": 51.34,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 51.34,
+     "fim": 51.64,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 51.64,
+     "fim": 51.69,
+     "casou": false
+    },
+    {
+     "w": "guarda",
+     "ini": 51.64,
+     "fim": 52.16,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 52.16,
+     "fim": 52.28,
+     "casou": true
+    },
+    {
+     "w": "vai.",
+     "ini": 52.28,
+     "fim": 52.54,
+     "casou": true
+    },
+    {
+     "w": "Chega",
+     "ini": 54.42,
+     "fim": 55.18,
+     "casou": true
+    },
+    {
+     "w": "ao",
+     "ini": 55.18,
+     "fim": 55.32,
+     "casou": true
+    },
+    {
+     "w": "acampamento",
+     "ini": 55.32,
+     "fim": 56.04,
+     "casou": true
+    },
+    {
+     "w": "justo",
+     "ini": 56.32,
+     "fim": 56.72,
+     "casou": true
+    },
+    {
+     "w": "na",
+     "ini": 56.72,
+     "fim": 57.06,
+     "casou": true
+    },
+    {
+     "w": "hora",
+     "ini": 57.06,
+     "fim": 57.3,
+     "casou": true
+    },
+    {
+     "w": "em",
+     "ini": 57.3,
+     "fim": 57.44,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 57.44,
+     "fim": 57.52,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 57.52,
+     "fim": 57.62,
+     "casou": true
+    },
+    {
+     "w": "exército",
+     "ini": 57.62,
+     "fim": 58.0,
+     "casou": true
+    },
+    {
+     "w": "sai",
+     "ini": 58.0,
+     "fim": 58.3,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 58.3,
+     "fim": 58.52,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 58.52,
+     "fim": 58.62,
+     "casou": true
+    },
+    {
+     "w": "linha",
+     "ini": 58.62,
+     "fim": 58.78,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 58.78,
+     "fim": 58.92,
+     "casou": true
+    },
+    {
+     "w": "batalha,",
+     "ini": 58.92,
+     "fim": 59.44,
+     "casou": true
+    },
+    {
+     "w": "gritando.",
+     "ini": 59.72,
+     "fim": 60.28,
+     "casou": true
+    },
+    {
+     "w": "Deixa",
+     "ini": 61.5,
+     "fim": 62.0,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 62.0,
+     "fim": 62.12,
+     "casou": true
+    },
+    {
+     "w": "bagagem",
+     "ini": 62.12,
+     "fim": 62.54,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 62.54,
+     "fim": 62.78,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 62.78,
+     "fim": 62.83,
+     "casou": false
+    },
+    {
+     "w": "guarda",
+     "ini": 62.78,
+     "fim": 63.4,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 63.4,
+     "fim": 64.04,
+     "casou": true
+    },
+    {
+     "w": "corre",
+     "ini": 64.04,
+     "fim": 64.42,
+     "casou": true
+    },
+    {
+     "w": "ao",
+     "ini": 64.42,
+     "fim": 64.64,
+     "casou": true
+    },
+    {
+     "w": "encontro",
+     "ini": 64.64,
+     "fim": 65.14,
+     "casou": true
+    },
+    {
+     "w": "dos",
+     "ini": 65.14,
+     "fim": 65.34,
+     "casou": true
+    },
+    {
+     "w": "irmãos.",
+     "ini": 65.34,
+     "fim": 65.76,
+     "casou": true
+    },
+    {
+     "w": "E,",
+     "ini": 66.66,
+     "fim": 66.92,
+     "casou": true
+    },
+    {
+     "w": "enquanto",
+     "ini": 66.92,
+     "fim": 67.18,
+     "casou": true
+    },
+    {
+     "w": "conversa",
+     "ini": 67.18,
+     "fim": 67.78,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 67.78,
+     "fim": 67.92,
+     "casou": true
+    },
+    {
+     "w": "eles,",
+     "ini": 67.92,
+     "fim": 68.22,
+     "casou": true
+    },
+    {
+     "w": "aparece",
+     "ini": 68.68,
+     "fim": 69.1,
+     "casou": true
+    },
+    {
+     "w": "Golias,",
+     "ini": 69.1,
+     "fim": 69.76,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 70.3,
+     "fim": 70.36,
+     "casou": true
+    },
+    {
+     "w": "campeão,",
+     "ini": 70.36,
+     "fim": 70.9,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 71.32,
+     "fim": 71.38,
+     "casou": true
+    },
+    {
+     "w": "repete",
+     "ini": 71.38,
+     "fim": 71.78,
+     "casou": true
+    },
+    {
+     "w": "as",
+     "ini": 71.78,
+     "fim": 71.96,
+     "casou": true
+    },
+    {
+     "w": "mesmas",
+     "ini": 71.96,
+     "fim": 72.38,
+     "casou": true
+    },
+    {
+     "w": "palavras.",
+     "ini": 72.38,
+     "fim": 72.9,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 74.0,
+     "fim": 74.1,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 74.1,
+     "fim": 74.48,
+     "casou": true
+    },
+    {
+     "w": "ouve.",
+     "ini": 74.48,
+     "fim": 74.9,
+     "casou": true
+    },
+    {
+     "w": "Os",
+     "ini": 77.18,
+     "fim": 77.42,
+     "casou": true
+    },
+    {
+     "w": "homens",
+     "ini": 77.42,
+     "fim": 77.7,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 77.7,
+     "fim": 77.8,
+     "casou": true
+    },
+    {
+     "w": "Israel,",
+     "ini": 77.8,
+     "fim": 78.2,
+     "casou": true
+    },
+    {
+     "w": "ao",
+     "ini": 78.74,
+     "fim": 79.02,
+     "casou": true
+    },
+    {
+     "w": "verem",
+     "ini": 79.02,
+     "fim": 79.22,
+     "casou": true
+    },
+    {
+     "w": "Golias,",
+     "ini": 79.22,
+     "fim": 79.74,
+     "casou": true
+    },
+    {
+     "w": "fogem,",
+     "ini": 80.3,
+     "fim": 80.64,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 80.64,
+     "fim": 81.16,
+     "casou": true
+    },
+    {
+     "w": "muito",
+     "ini": 81.16,
+     "fim": 81.38,
+     "casou": true
+    },
+    {
+     "w": "medo.",
+     "ini": 81.38,
+     "fim": 81.7,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 83.66,
+     "fim": 84.26,
+     "casou": true
+    },
+    {
+     "w": "pergunta",
+     "ini": 84.26,
+     "fim": 84.84,
+     "casou": true
+    },
+    {
+     "w": "aos",
+     "ini": 85.1,
+     "fim": 85.24,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 85.24,
+     "fim": 85.36,
+     "casou": true
+    },
+    {
+     "w": "estão",
+     "ini": 85.36,
+     "fim": 85.56,
+     "casou": true
+    },
+    {
+     "w": "perto:",
+     "ini": 85.56,
+     "fim": 85.96,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 86.48,
+     "fim": 86.5,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 86.5,
+     "fim": 86.58,
+     "casou": true
+    },
+    {
+     "w": "será",
+     "ini": 86.58,
+     "fim": 86.82,
+     "casou": true
+    },
+    {
+     "w": "feito",
+     "ini": 86.82,
+     "fim": 87.16,
+     "casou": true
+    },
+    {
+     "w": "ao",
+     "ini": 87.16,
+     "fim": 87.42,
+     "casou": true
+    },
+    {
+     "w": "homem",
+     "ini": 87.42,
+     "fim": 87.64,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 87.64,
+     "fim": 87.8,
+     "casou": true
+    },
+    {
+     "w": "matar",
+     "ini": 87.8,
+     "fim": 88.06,
+     "casou": true
+    },
+    {
+     "w": "esse",
+     "ini": 88.06,
+     "fim": 88.26,
+     "casou": true
+    },
+    {
+     "w": "filisteu",
+     "ini": 88.26,
+     "fim": 88.9,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 88.9,
+     "fim": 89.34,
+     "casou": true
+    },
+    {
+     "w": "tirar",
+     "ini": 89.34,
+     "fim": 89.58,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 89.58,
+     "fim": 89.72,
+     "casou": true
+    },
+    {
+     "w": "vergonha",
+     "ini": 89.72,
+     "fim": 90.08,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 90.08,
+     "fim": 90.2,
+     "casou": true
+    },
+    {
+     "w": "Israel?",
+     "ini": 90.2,
+     "fim": 90.5,
+     "casou": true
+    },
+    {
+     "w": "Respondem:",
+     "ini": 91.88,
+     "fim": 92.48,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 93.06,
+     "fim": 93.2,
+     "casou": true
+    },
+    {
+     "w": "rei",
+     "ini": 93.2,
+     "fim": 93.44,
+     "casou": true
+    },
+    {
+     "w": "enriquecerá",
+     "ini": 93.44,
+     "fim": 94.18,
+     "casou": true
+    },
+    {
+     "w": "esse",
+     "ini": 94.18,
+     "fim": 94.42,
+     "casou": true
+    },
+    {
+     "w": "homem,",
+     "ini": 94.42,
+     "fim": 94.78,
+     "casou": true
+    },
+    {
+     "w": "dará",
+     "ini": 95.42,
+     "fim": 95.76,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 95.86,
+     "fim": 95.96,
+     "casou": false
+    },
+    {
+     "w": "ele",
+     "ini": 95.96,
+     "fim": 96.06,
+     "casou": false
+    },
+    {
+     "w": "a",
+     "ini": 96.06,
+     "fim": 96.12,
+     "casou": true
+    },
+    {
+     "w": "filha,",
+     "ini": 96.12,
+     "fim": 96.6,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 96.6,
+     "fim": 97.06,
+     "casou": true
+    },
+    {
+     "w": "livrará",
+     "ini": 97.06,
+     "fim": 97.54,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 97.54,
+     "fim": 97.66,
+     "casou": true
+    },
+    {
+     "w": "casa",
+     "ini": 97.66,
+     "fim": 97.78,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 97.78,
+     "fim": 97.96,
+     "casou": true
+    },
+    {
+     "w": "pai",
+     "ini": 97.96,
+     "fim": 98.12,
+     "casou": true
+    },
+    {
+     "w": "dele",
+     "ini": 98.12,
+     "fim": 98.42,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 98.42,
+     "fim": 98.56,
+     "casou": true
+    },
+    {
+     "w": "obrigações",
+     "ini": 98.56,
+     "fim": 99.02,
+     "casou": true
+    },
+    {
+     "w": "em",
+     "ini": 99.02,
+     "fim": 99.22,
+     "casou": true
+    },
+    {
+     "w": "Israel.",
+     "ini": 99.22,
+     "fim": 99.56,
+     "casou": true
+    },
+    {
+     "w": "Mas",
+     "ini": 101.2,
+     "fim": 101.7,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 101.7,
+     "fim": 102.04,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 102.04,
+     "fim": 102.1,
+     "casou": true
+    },
+    {
+     "w": "pergunta",
+     "ini": 102.1,
+     "fim": 102.52,
+     "casou": true
+    },
+    {
+     "w": "só",
+     "ini": 102.52,
+     "fim": 102.88,
+     "casou": true
+    },
+    {
+     "w": "pelo",
+     "ini": 102.88,
+     "fim": 103.1,
+     "casou": true
+    },
+    {
+     "w": "prêmio.",
+     "ini": 103.1,
+     "fim": 103.64,
+     "casou": true
+    },
+    {
+     "w": "Ele",
+     "ini": 105.34,
+     "fim": 106.18,
+     "casou": true
+    },
+    {
+     "w": "pergunta",
+     "ini": 106.18,
+     "fim": 106.62,
+     "casou": true
+    },
+    {
+     "w": "quem",
+     "ini": 106.62,
+     "fim": 106.94,
+     "casou": true
+    },
+    {
+     "w": "é",
+     "ini": 106.94,
+     "fim": 107.08,
+     "casou": true
+    },
+    {
+     "w": "esse",
+     "ini": 107.08,
+     "fim": 107.32,
+     "casou": true
+    },
+    {
+     "w": "filisteu",
+     "ini": 107.32,
+     "fim": 107.92,
+     "casou": true
+    },
+    {
+     "w": "incircunciso,",
+     "ini": 107.92,
+     "fim": 109.08,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 109.08,
+     "fim": 109.76,
+     "casou": true
+    },
+    {
+     "w": "desafiar",
+     "ini": 109.76,
+     "fim": 110.34,
+     "casou": true
+    },
+    {
+     "w": "os",
+     "ini": 110.34,
+     "fim": 110.56,
+     "casou": true
+    },
+    {
+     "w": "exércitos",
+     "ini": 110.56,
+     "fim": 111.04,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 111.04,
+     "fim": 111.24,
+     "casou": true
+    },
+    {
+     "w": "Deus",
+     "ini": 111.24,
+     "fim": 111.46,
+     "casou": true
+    },
+    {
+     "w": "vivo.",
+     "ini": 111.46,
+     "fim": 111.8,
+     "casou": true
+    },
+    {
+     "w": "Eliabe,",
+     "ini": 114.24,
+     "fim": 114.78,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 114.78,
+     "fim": 115.04,
+     "casou": true
+    },
+    {
+     "w": "irmão",
+     "ini": 115.04,
+     "fim": 115.32,
+     "casou": true
+    },
+    {
+     "w": "mais",
+     "ini": 115.32,
+     "fim": 115.56,
+     "casou": true
+    },
+    {
+     "w": "velho,",
+     "ini": 115.56,
+     "fim": 115.9,
+     "casou": true
+    },
+    {
+     "w": "ouve.",
+     "ini": 116.54,
+     "fim": 116.86,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 116.86,
+     "fim": 117.68,
+     "casou": true
+    },
+    {
+     "w": "se",
+     "ini": 117.68,
+     "fim": 117.86,
+     "casou": true
+    },
+    {
+     "w": "enche",
+     "ini": 117.86,
+     "fim": 118.16,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 118.16,
+     "fim": 118.38,
+     "casou": true
+    },
+    {
+     "w": "ira.",
+     "ini": 118.38,
+     "fim": 118.86,
+     "casou": true
+    },
+    {
+     "w": "Pergunta",
+     "ini": 120.24,
+     "fim": 121.08,
+     "casou": true
+    },
+    {
+     "w": "por",
+     "ini": 121.08,
+     "fim": 121.42,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 121.42,
+     "fim": 121.68,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 121.68,
+     "fim": 122.26,
+     "casou": true
+    },
+    {
+     "w": "desceu,",
+     "ini": 122.26,
+     "fim": 122.68,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 122.68,
+     "fim": 123.3,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 123.3,
+     "fim": 123.48,
+     "casou": true
+    },
+    {
+     "w": "quem",
+     "ini": 123.48,
+     "fim": 123.74,
+     "casou": true
+    },
+    {
+     "w": "deixou",
+     "ini": 123.74,
+     "fim": 124.26,
+     "casou": true
+    },
+    {
+     "w": "aquelas",
+     "ini": 124.26,
+     "fim": 124.76,
+     "casou": true
+    },
+    {
+     "w": "poucas",
+     "ini": 124.76,
+     "fim": 125.26,
+     "casou": true
+    },
+    {
+     "w": "ovelhas.",
+     "ini": 125.26,
+     "fim": 125.8,
+     "casou": true
+    },
+    {
+     "w": "Diz",
+     "ini": 126.9,
+     "fim": 127.32,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 127.32,
+     "fim": 127.52,
+     "casou": true
+    },
+    {
+     "w": "conhece",
+     "ini": 127.52,
+     "fim": 128.16,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 128.16,
+     "fim": 128.28,
+     "casou": true
+    },
+    {
+     "w": "orgulho",
+     "ini": 128.28,
+     "fim": 128.58,
+     "casou": true
+    },
+    {
+     "w": "dele,",
+     "ini": 128.58,
+     "fim": 128.92,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 128.92,
+     "fim": 129.64,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 129.64,
+     "fim": 129.72,
+     "casou": true
+    },
+    {
+     "w": "maldade",
+     "ini": 129.72,
+     "fim": 130.16,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 130.16,
+     "fim": 130.32,
+     "casou": true
+    },
+    {
+     "w": "seu",
+     "ini": 130.32,
+     "fim": 130.48,
+     "casou": true
+    },
+    {
+     "w": "coração.",
+     "ini": 130.48,
+     "fim": 130.88,
+     "casou": true
+    },
+    {
+     "w": "Que",
+     "ini": 131.88,
+     "fim": 132.56,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 132.56,
+     "fim": 133.08,
+     "casou": true
+    },
+    {
+     "w": "veio",
+     "ini": 133.08,
+     "fim": 133.74,
+     "casou": true
+    },
+    {
+     "w": "só",
+     "ini": 133.74,
+     "fim": 134.18,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 134.18,
+     "fim": 134.46,
+     "casou": true
+    },
+    {
+     "w": "ver",
+     "ini": 134.46,
+     "fim": 134.72,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 134.72,
+     "fim": 134.82,
+     "casou": true
+    },
+    {
+     "w": "guerra.",
+     "ini": 134.82,
+     "fim": 135.14,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 137.06,
+     "fim": 137.66,
+     "casou": true
+    },
+    {
+     "w": "responde:",
+     "ini": 137.66,
+     "fim": 138.38,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 139.0,
+     "fim": 139.1,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 139.1,
+     "fim": 139.22,
+     "casou": true
+    },
+    {
+     "w": "foi",
+     "ini": 139.22,
+     "fim": 139.5,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 139.5,
+     "fim": 139.7,
+     "casou": true
+    },
+    {
+     "w": "eu",
+     "ini": 139.7,
+     "fim": 139.8,
+     "casou": true
+    },
+    {
+     "w": "fiz",
+     "ini": 139.8,
+     "fim": 140.02,
+     "casou": true
+    },
+    {
+     "w": "agora?",
+     "ini": 140.02,
+     "fim": 140.46,
+     "casou": true
+    },
+    {
+     "w": "Não",
+     "ini": 141.7,
+     "fim": 141.92,
+     "casou": true
+    },
+    {
+     "w": "havia",
+     "ini": 141.92,
+     "fim": 142.16,
+     "casou": true
+    },
+    {
+     "w": "motivo?",
+     "ini": 142.16,
+     "fim": 142.68,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 145.04,
+     "fim": 145.72,
+     "casou": true
+    },
+    {
+     "w": "volta",
+     "ini": 145.72,
+     "fim": 146.04,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 146.04,
+     "fim": 146.22,
+     "casou": true
+    },
+    {
+     "w": "perguntar",
+     "ini": 146.22,
+     "fim": 146.78,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 146.78,
+     "fim": 146.9,
+     "casou": true
+    },
+    {
+     "w": "outros.",
+     "ini": 146.9,
+     "fim": 147.24,
+     "casou": true
+    },
+    {
+     "w": "A",
+     "ini": 148.44,
+     "fim": 148.58,
+     "casou": true
+    },
+    {
+     "w": "mesma",
+     "ini": 148.58,
+     "fim": 148.86,
+     "casou": true
+    },
+    {
+     "w": "coisa.",
+     "ini": 148.86,
+     "fim": 149.32,
+     "casou": true
+    }
+   ],
+   "frases": [
+    {
+     "texto": "Agora o texto muda de lugar.",
+     "ini": 0.0,
+     "fim": 2.26
+    },
+    {
+     "texto": "Em Belém, mora Jessé, que tem oito filhos.",
+     "ini": 3.76,
+     "fim": 7.02
+    },
+    {
+     "texto": "Os três mais velhos seguiram Saul para a guerra.",
+     "ini": 8.24,
+     "fim": 11.1
+    },
+    {
+     "texto": "O mais novo é Davi.",
+     "ini": 12.48,
+     "fim": 14.02
+    },
+    {
+     "texto": "Davi ia e voltava.",
+     "ini": 15.66,
+     "fim": 17.34
+    },
+    {
+     "texto": "Ficava de um lado e do outro:",
+     "ini": 18.84,
+     "fim": 20.78
+    },
+    {
+     "texto": "ora junto de Saul, ora apascentando as ovelhas do pai.",
+     "ini": 21.44,
+     "fim": 25.32
+    },
+    {
+     "texto": "Um dia, Jessé o chama:",
+     "ini": 26.86,
+     "fim": 29.28
+    },
+    {
+     "texto": "leve aos seus irmãos esta medida de grão tostado e estes dez pães.",
+     "ini": 29.86,
+     "fim": 34.62
+    },
+    {
+     "texto": "E leve dez queijos ao comandante da tropa.",
+     "ini": 35.12,
+     "fim": 38.16
+    },
+    {
+     "texto": "Veja como estão os seus irmãos, e traga uma prova de que estão bem.",
+     "ini": 39.2,
+     "fim": 43.42
+    },
+    {
+     "texto": "Davi se levanta de madrugada.",
+     "ini": 46.0,
+     "fim": 48.14
+    },
+    {
+     "texto": "Deixa as ovelhas com um guarda e vai.",
+     "ini": 50.2,
+     "fim": 52.54
+    },
+    {
+     "texto": "Chega ao acampamento justo na hora em que o exército sai para a linha de batalha, gritando.",
+     "ini": 54.42,
+     "fim": 60.28
+    },
+    {
+     "texto": "Deixa a bagagem com o guarda e corre ao encontro dos irmãos.",
+     "ini": 61.5,
+     "fim": 65.76
+    },
+    {
+     "texto": "E, enquanto conversa com eles, aparece Golias, o campeão, e repete as mesmas palavras.",
+     "ini": 66.66,
+     "fim": 72.9
+    },
+    {
+     "texto": "E Davi ouve.",
+     "ini": 74.0,
+     "fim": 74.9
+    },
+    {
+     "texto": "Os homens de Israel, ao verem Golias, fogem, com muito medo.",
+     "ini": 77.18,
+     "fim": 81.7
+    },
+    {
+     "texto": "Davi pergunta aos que estão perto:",
+     "ini": 83.66,
+     "fim": 85.96
+    },
+    {
+     "texto": "o que será feito ao homem que matar esse filisteu e tirar a vergonha de Israel?",
+     "ini": 86.48,
+     "fim": 90.5
+    },
+    {
+     "texto": "Respondem:",
+     "ini": 91.88,
+     "fim": 92.48
+    },
+    {
+     "texto": "o rei enriquecerá esse homem, dará a ele a filha, e livrará a casa do pai dele de obrigações em Israel.",
+     "ini": 93.06,
+     "fim": 99.56
+    },
+    {
+     "texto": "Mas Davi não pergunta só pelo prêmio.",
+     "ini": 101.2,
+     "fim": 103.64
+    },
+    {
+     "texto": "Ele pergunta quem é esse filisteu incircunciso, para desafiar os exércitos do Deus vivo.",
+     "ini": 105.34,
+     "fim": 111.8
+    },
+    {
+     "texto": "Eliabe, o irmão mais velho, ouve.",
+     "ini": 114.24,
+     "fim": 116.86
+    },
+    {
+     "texto": "E se enche de ira.",
+     "ini": 116.86,
+     "fim": 118.86
+    },
+    {
+     "texto": "Pergunta por que Davi desceu, e com quem deixou aquelas poucas ovelhas.",
+     "ini": 120.24,
+     "fim": 125.8
+    },
+    {
+     "texto": "Diz que conhece o orgulho dele, e a maldade do seu coração.",
+     "ini": 126.9,
+     "fim": 130.88
+    },
+    {
+     "texto": "Que Davi veio só para ver a guerra.",
+     "ini": 131.88,
+     "fim": 135.14
+    },
+    {
+     "texto": "Davi responde:",
+     "ini": 137.06,
+     "fim": 138.38
+    },
+    {
+     "texto": "o que foi que eu fiz agora?",
+     "ini": 139.0,
+     "fim": 140.46
+    },
+    {
+     "texto": "Não havia motivo?",
+     "ini": 141.7,
+     "fim": 142.68
+    },
+    {
+     "texto": "E volta a perguntar a outros.",
+     "ini": 145.04,
+     "fim": 147.24
+    },
+    {
+     "texto": "A mesma coisa.",
+     "ini": 148.44,
+     "fim": 149.32
+    }
+   ],
+   "cobertura": 0.986,
+   "palavras_asr": 286
+  },
+  "C5": {
+   "duracao_s": 164.76,
+   "inicio_global_s": 396.31,
+   "palavras": [
+    {
+     "w": "Alguém",
+     "ini": 0.0,
+     "fim": 0.5,
+     "casou": true
+    },
+    {
+     "w": "conta",
+     "ini": 0.5,
+     "fim": 0.88,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 0.88,
+     "fim": 1.04,
+     "casou": true
+    },
+    {
+     "w": "Saul",
+     "ini": 1.04,
+     "fim": 1.46,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 1.82,
+     "fim": 1.98,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 1.98,
+     "fim": 2.1,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 2.1,
+     "fim": 2.52,
+     "casou": true
+    },
+    {
+     "w": "anda",
+     "ini": 2.52,
+     "fim": 2.78,
+     "casou": true
+    },
+    {
+     "w": "dizendo.",
+     "ini": 2.78,
+     "fim": 3.14,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 4.28,
+     "fim": 4.52,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 4.52,
+     "fim": 4.64,
+     "casou": true
+    },
+    {
+     "w": "rei",
+     "ini": 4.64,
+     "fim": 5.0,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 5.0,
+     "fim": 5.36,
+     "casou": true
+    },
+    {
+     "w": "manda",
+     "ini": 5.36,
+     "fim": 5.64,
+     "casou": true
+    },
+    {
+     "w": "chamar.",
+     "ini": 5.64,
+     "fim": 6.12,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 7.6,
+     "fim": 8.36,
+     "casou": true
+    },
+    {
+     "w": "diz",
+     "ini": 8.36,
+     "fim": 8.88,
+     "casou": true
+    },
+    {
+     "w": "ao",
+     "ini": 8.88,
+     "fim": 9.06,
+     "casou": true
+    },
+    {
+     "w": "rei:",
+     "ini": 9.06,
+     "fim": 9.44,
+     "casou": true
+    },
+    {
+     "w": "ninguém",
+     "ini": 10.1,
+     "fim": 10.54,
+     "casou": true
+    },
+    {
+     "w": "desanime",
+     "ini": 10.54,
+     "fim": 11.34,
+     "casou": true
+    },
+    {
+     "w": "por",
+     "ini": 11.34,
+     "fim": 11.6,
+     "casou": true
+    },
+    {
+     "w": "causa",
+     "ini": 11.6,
+     "fim": 11.9,
+     "casou": true
+    },
+    {
+     "w": "desse",
+     "ini": 11.9,
+     "fim": 12.26,
+     "casou": true
+    },
+    {
+     "w": "homem.",
+     "ini": 12.26,
+     "fim": 12.64,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 14.26,
+     "fim": 14.38,
+     "casou": true
+    },
+    {
+     "w": "teu",
+     "ini": 14.38,
+     "fim": 14.5,
+     "casou": true
+    },
+    {
+     "w": "servo",
+     "ini": 14.5,
+     "fim": 15.02,
+     "casou": true
+    },
+    {
+     "w": "irá,",
+     "ini": 15.02,
+     "fim": 15.38,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 15.38,
+     "fim": 16.04,
+     "casou": true
+    },
+    {
+     "w": "lutará",
+     "ini": 16.04,
+     "fim": 16.52,
+     "casou": true
+    },
+    {
+     "w": "contra",
+     "ini": 16.52,
+     "fim": 16.98,
+     "casou": true
+    },
+    {
+     "w": "esse",
+     "ini": 16.98,
+     "fim": 17.34,
+     "casou": true
+    },
+    {
+     "w": "filisteu.",
+     "ini": 17.34,
+     "fim": 18.04,
+     "casou": true
+    },
+    {
+     "w": "Saul",
+     "ini": 19.58,
+     "fim": 20.34,
+     "casou": true
+    },
+    {
+     "w": "responde",
+     "ini": 20.34,
+     "fim": 21.02,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 21.02,
+     "fim": 21.08,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 21.08,
+     "fim": 21.16,
+     "casou": true
+    },
+    {
+     "w": "qualquer",
+     "ini": 21.16,
+     "fim": 21.62,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 21.62,
+     "fim": 21.82,
+     "casou": true
+    },
+    {
+     "w": "responderia:",
+     "ini": 21.82,
+     "fim": 22.62,
+     "casou": true
+    },
+    {
+     "w": "você",
+     "ini": 23.22,
+     "fim": 23.44,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 23.44,
+     "fim": 23.64,
+     "casou": true
+    },
+    {
+     "w": "pode.",
+     "ini": 23.64,
+     "fim": 24.14,
+     "casou": true
+    },
+    {
+     "w": "Você",
+     "ini": 24.98,
+     "fim": 25.34,
+     "casou": true
+    },
+    {
+     "w": "é",
+     "ini": 25.34,
+     "fim": 25.64,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 25.64,
+     "fim": 25.76,
+     "casou": true
+    },
+    {
+     "w": "rapaz.",
+     "ini": 25.76,
+     "fim": 26.28,
+     "casou": true
+    },
+    {
+     "w": "Ele",
+     "ini": 26.9,
+     "fim": 27.42,
+     "casou": true
+    },
+    {
+     "w": "é",
+     "ini": 27.42,
+     "fim": 27.56,
+     "casou": true
+    },
+    {
+     "w": "guerreiro",
+     "ini": 27.56,
+     "fim": 28.02,
+     "casou": true
+    },
+    {
+     "w": "desde",
+     "ini": 28.02,
+     "fim": 28.24,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 28.24,
+     "fim": 28.42,
+     "casou": true
+    },
+    {
+     "w": "mocidade.",
+     "ini": 28.42,
+     "fim": 28.96,
+     "casou": true
+    },
+    {
+     "w": "Então",
+     "ini": 32.92,
+     "fim": 33.44,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 33.44,
+     "fim": 33.8,
+     "casou": true
+    },
+    {
+     "w": "conta",
+     "ini": 33.8,
+     "fim": 34.08,
+     "casou": true
+    },
+    {
+     "w": "ao",
+     "ini": 34.08,
+     "fim": 34.3,
+     "casou": true
+    },
+    {
+     "w": "rei",
+     "ini": 34.3,
+     "fim": 34.5,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 34.5,
+     "fim": 34.6,
+     "casou": true
+    },
+    {
+     "w": "razão",
+     "ini": 34.6,
+     "fim": 34.88,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 34.88,
+     "fim": 35.0,
+     "casou": true
+    },
+    {
+     "w": "dá",
+     "ini": 35.0,
+     "fim": 35.14,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 35.14,
+     "fim": 35.32,
+     "casou": true
+    },
+    {
+     "w": "ir.",
+     "ini": 35.32,
+     "fim": 35.52,
+     "casou": true
+    },
+    {
+     "w": "Quando",
+     "ini": 37.38,
+     "fim": 37.7,
+     "casou": true
+    },
+    {
+     "w": "eu",
+     "ini": 37.7,
+     "fim": 37.86,
+     "casou": true
+    },
+    {
+     "w": "apascentava",
+     "ini": 37.86,
+     "fim": 38.48,
+     "casou": true
+    },
+    {
+     "w": "as",
+     "ini": 38.48,
+     "fim": 38.7,
+     "casou": true
+    },
+    {
+     "w": "ovelhas",
+     "ini": 38.7,
+     "fim": 39.02,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 39.02,
+     "fim": 39.16,
+     "casou": true
+    },
+    {
+     "w": "meu",
+     "ini": 39.16,
+     "fim": 39.28,
+     "casou": true
+    },
+    {
+     "w": "pai,",
+     "ini": 39.28,
+     "fim": 39.62,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 40.2,
+     "fim": 40.26,
+     "casou": true
+    },
+    {
+     "w": "vinha",
+     "ini": 40.26,
+     "fim": 40.52,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 40.52,
+     "fim": 40.68,
+     "casou": true
+    },
+    {
+     "w": "leão,",
+     "ini": 40.68,
+     "fim": 41.0,
+     "casou": true
+    },
+    {
+     "w": "ou",
+     "ini": 41.0,
+     "fim": 41.32,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 41.32,
+     "fim": 41.46,
+     "casou": true
+    },
+    {
+     "w": "urso,",
+     "ini": 41.46,
+     "fim": 41.84,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 42.04,
+     "fim": 42.26,
+     "casou": true
+    },
+    {
+     "w": "levava",
+     "ini": 42.26,
+     "fim": 42.62,
+     "casou": true
+    },
+    {
+     "w": "uma",
+     "ini": 42.62,
+     "fim": 42.8,
+     "casou": true
+    },
+    {
+     "w": "ovelha",
+     "ini": 42.8,
+     "fim": 43.12,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 43.12,
+     "fim": 43.24,
+     "casou": true
+    },
+    {
+     "w": "rebanho,",
+     "ini": 43.24,
+     "fim": 43.78,
+     "casou": true
+    },
+    {
+     "w": "eu",
+     "ini": 44.02,
+     "fim": 44.14,
+     "casou": true
+    },
+    {
+     "w": "saía",
+     "ini": 44.14,
+     "fim": 44.36,
+     "casou": true
+    },
+    {
+     "w": "atrás",
+     "ini": 44.36,
+     "fim": 44.64,
+     "casou": true
+    },
+    {
+     "w": "dele,",
+     "ini": 44.64,
+     "fim": 44.96,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 45.22,
+     "fim": 45.3,
+     "casou": true
+    },
+    {
+     "w": "feria,",
+     "ini": 45.3,
+     "fim": 45.7,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 46.02,
+     "fim": 46.1,
+     "casou": true
+    },
+    {
+     "w": "livrava",
+     "ini": 46.1,
+     "fim": 46.5,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 46.5,
+     "fim": 46.6,
+     "casou": true
+    },
+    {
+     "w": "ovelha",
+     "ini": 46.6,
+     "fim": 46.94,
+     "casou": true
+    },
+    {
+     "w": "da",
+     "ini": 46.94,
+     "fim": 47.06,
+     "casou": true
+    },
+    {
+     "w": "boca",
+     "ini": 47.06,
+     "fim": 47.28,
+     "casou": true
+    },
+    {
+     "w": "dele.",
+     "ini": 47.28,
+     "fim": 47.66,
+     "casou": true
+    },
+    {
+     "w": "E,",
+     "ini": 48.68,
+     "fim": 48.94,
+     "casou": true
+    },
+    {
+     "w": "se",
+     "ini": 48.94,
+     "fim": 49.02,
+     "casou": true
+    },
+    {
+     "w": "se",
+     "ini": 49.02,
+     "fim": 49.2,
+     "casou": true
+    },
+    {
+     "w": "levantava",
+     "ini": 49.2,
+     "fim": 49.76,
+     "casou": true
+    },
+    {
+     "w": "contra",
+     "ini": 49.76,
+     "fim": 50.08,
+     "casou": true
+    },
+    {
+     "w": "mim,",
+     "ini": 50.08,
+     "fim": 50.34,
+     "casou": true
+    },
+    {
+     "w": "eu",
+     "ini": 50.94,
+     "fim": 51.1,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 51.1,
+     "fim": 51.28,
+     "casou": true
+    },
+    {
+     "w": "agarrava",
+     "ini": 51.28,
+     "fim": 51.7,
+     "casou": true
+    },
+    {
+     "w": "pela",
+     "ini": 51.7,
+     "fim": 51.94,
+     "casou": true
+    },
+    {
+     "w": "barba,",
+     "ini": 51.94,
+     "fim": 52.44,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 52.76,
+     "fim": 52.92,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 52.92,
+     "fim": 53.02,
+     "casou": true
+    },
+    {
+     "w": "ferindo,",
+     "ini": 53.02,
+     "fim": 53.48,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 53.48,
+     "fim": 53.86,
+     "casou": true
+    },
+    {
+     "w": "matava.",
+     "ini": 53.86,
+     "fim": 54.34,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 55.2,
+     "fim": 55.5,
+     "casou": true
+    },
+    {
+     "w": "teu",
+     "ini": 55.5,
+     "fim": 55.66,
+     "casou": true
+    },
+    {
+     "w": "servo",
+     "ini": 55.66,
+     "fim": 56.28,
+     "casou": true
+    },
+    {
+     "w": "matou",
+     "ini": 56.28,
+     "fim": 56.96,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 56.96,
+     "fim": 57.1,
+     "casou": true
+    },
+    {
+     "w": "leão",
+     "ini": 57.1,
+     "fim": 57.48,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 57.48,
+     "fim": 57.8,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 57.8,
+     "fim": 57.94,
+     "casou": true
+    },
+    {
+     "w": "urso.",
+     "ini": 57.94,
+     "fim": 58.3,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 58.82,
+     "fim": 59.12,
+     "casou": true
+    },
+    {
+     "w": "este",
+     "ini": 59.12,
+     "fim": 59.36,
+     "casou": true
+    },
+    {
+     "w": "filisteu",
+     "ini": 59.36,
+     "fim": 60.06,
+     "casou": true
+    },
+    {
+     "w": "será",
+     "ini": 60.06,
+     "fim": 60.72,
+     "casou": true
+    },
+    {
+     "w": "como",
+     "ini": 60.72,
+     "fim": 60.98,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 60.98,
+     "fim": 61.18,
+     "casou": true
+    },
+    {
+     "w": "deles.",
+     "ini": 61.18,
+     "fim": 61.4,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 62.74,
+     "fim": 63.34,
+     "casou": true
+    },
+    {
+     "w": "ele",
+     "ini": 63.34,
+     "fim": 63.52,
+     "casou": true
+    },
+    {
+     "w": "diz",
+     "ini": 63.52,
+     "fim": 63.72,
+     "casou": true
+    },
+    {
+     "w": "por",
+     "ini": 63.72,
+     "fim": 63.77,
+     "casou": false
+    },
+    {
+     "w": "quê.",
+     "ini": 63.72,
+     "fim": 64.16,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 65.28,
+     "fim": 65.44,
+     "casou": true
+    },
+    {
+     "w": "Senhor,",
+     "ini": 65.44,
+     "fim": 65.78,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 66.44,
+     "fim": 66.52,
+     "casou": true
+    },
+    {
+     "w": "me",
+     "ini": 66.52,
+     "fim": 66.62,
+     "casou": true
+    },
+    {
+     "w": "livrou",
+     "ini": 66.62,
+     "fim": 66.96,
+     "casou": true
+    },
+    {
+     "w": "da",
+     "ini": 66.96,
+     "fim": 67.14,
+     "casou": true
+    },
+    {
+     "w": "pata",
+     "ini": 67.14,
+     "fim": 67.56,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 67.56,
+     "fim": 67.7,
+     "casou": true
+    },
+    {
+     "w": "leão",
+     "ini": 67.7,
+     "fim": 68.12,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 68.12,
+     "fim": 68.48,
+     "casou": true
+    },
+    {
+     "w": "da",
+     "ini": 68.48,
+     "fim": 68.62,
+     "casou": true
+    },
+    {
+     "w": "pata",
+     "ini": 68.62,
+     "fim": 68.92,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 68.92,
+     "fim": 69.1,
+     "casou": true
+    },
+    {
+     "w": "urso,",
+     "ini": 69.1,
+     "fim": 69.5,
+     "casou": true
+    },
+    {
+     "w": "me",
+     "ini": 69.88,
+     "fim": 70.08,
+     "casou": true
+    },
+    {
+     "w": "livrará",
+     "ini": 70.08,
+     "fim": 70.58,
+     "casou": true
+    },
+    {
+     "w": "da",
+     "ini": 70.58,
+     "fim": 70.78,
+     "casou": true
+    },
+    {
+     "w": "mão",
+     "ini": 70.78,
+     "fim": 71.02,
+     "casou": true
+    },
+    {
+     "w": "deste",
+     "ini": 71.02,
+     "fim": 71.32,
+     "casou": true
+    },
+    {
+     "w": "filisteu.",
+     "ini": 71.32,
+     "fim": 72.1,
+     "casou": true
+    },
+    {
+     "w": "Repare",
+     "ini": 73.54,
+     "fim": 74.14,
+     "casou": true
+    },
+    {
+     "w": "no",
+     "ini": 74.14,
+     "fim": 74.32,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 74.32,
+     "fim": 74.46,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 74.46,
+     "fim": 74.74,
+     "casou": true
+    },
+    {
+     "w": "faz.",
+     "ini": 74.74,
+     "fim": 75.02,
+     "casou": true
+    },
+    {
+     "w": "Ele",
+     "ini": 75.94,
+     "fim": 76.08,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 76.08,
+     "fim": 76.24,
+     "casou": true
+    },
+    {
+     "w": "fala",
+     "ini": 76.24,
+     "fim": 76.54,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 76.54,
+     "fim": 76.78,
+     "casou": true
+    },
+    {
+     "w": "si",
+     "ini": 76.78,
+     "fim": 76.96,
+     "casou": true
+    },
+    {
+     "w": "como",
+     "ini": 76.96,
+     "fim": 77.18,
+     "casou": true
+    },
+    {
+     "w": "herói.",
+     "ini": 77.18,
+     "fim": 77.64,
+     "casou": true
+    },
+    {
+     "w": "Fala",
+     "ini": 79.18,
+     "fim": 79.78,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 79.78,
+     "fim": 79.96,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 79.96,
+     "fim": 80.08,
+     "casou": true
+    },
+    {
+     "w": "viveu,",
+     "ini": 80.08,
+     "fim": 80.64,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 81.0,
+     "fim": 81.24,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 81.24,
+     "fim": 81.34,
+     "casou": true
+    },
+    {
+     "w": "quem",
+     "ini": 81.34,
+     "fim": 81.46,
+     "casou": true
+    },
+    {
+     "w": "atribui",
+     "ini": 81.46,
+     "fim": 82.0,
+     "casou": true
+    },
+    {
+     "w": "ter",
+     "ini": 82.0,
+     "fim": 82.3,
+     "casou": true
+    },
+    {
+     "w": "sobrevivido.",
+     "ini": 82.3,
+     "fim": 83.36,
+     "casou": true
+    },
+    {
+     "w": "Saul",
+     "ini": 84.98,
+     "fim": 85.82,
+     "casou": true
+    },
+    {
+     "w": "cede:",
+     "ini": 85.82,
+     "fim": 86.18,
+     "casou": true
+    },
+    {
+     "w": "vai,",
+     "ini": 86.52,
+     "fim": 86.84,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 87.36,
+     "fim": 87.44,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 87.44,
+     "fim": 87.56,
+     "casou": true
+    },
+    {
+     "w": "Senhor",
+     "ini": 87.56,
+     "fim": 87.86,
+     "casou": true
+    },
+    {
+     "w": "seja",
+     "ini": 87.86,
+     "fim": 88.28,
+     "casou": true
+    },
+    {
+     "w": "contigo.",
+     "ini": 88.28,
+     "fim": 88.9,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 91.1,
+     "fim": 91.68,
+     "casou": true
+    },
+    {
+     "w": "então",
+     "ini": 91.68,
+     "fim": 92.12,
+     "casou": true
+    },
+    {
+     "w": "Saul",
+     "ini": 92.32,
+     "fim": 93.42,
+     "casou": true
+    },
+    {
+     "w": "faz",
+     "ini": 93.5,
+     "fim": 93.88,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 93.88,
+     "fim": 94.02,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 94.02,
+     "fim": 94.14,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 94.14,
+     "fim": 94.28,
+     "casou": true
+    },
+    {
+     "w": "rei",
+     "ini": 94.28,
+     "fim": 94.54,
+     "casou": true
+    },
+    {
+     "w": "faria.",
+     "ini": 94.54,
+     "fim": 94.98,
+     "casou": true
+    },
+    {
+     "w": "Veste",
+     "ini": 96.08,
+     "fim": 96.36,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 96.36,
+     "fim": 96.88,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 96.88,
+     "fim": 97.46,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 97.46,
+     "fim": 97.56,
+     "casou": true
+    },
+    {
+     "w": "sua",
+     "ini": 97.56,
+     "fim": 97.74,
+     "casou": true
+    },
+    {
+     "w": "própria",
+     "ini": 97.74,
+     "fim": 98.16,
+     "casou": true
+    },
+    {
+     "w": "armadura.",
+     "ini": 98.16,
+     "fim": 98.72,
+     "casou": true
+    },
+    {
+     "w": "Capacete",
+     "ini": 100.08,
+     "fim": 100.66,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 100.66,
+     "fim": 100.86,
+     "casou": true
+    },
+    {
+     "w": "bronze.",
+     "ini": 100.86,
+     "fim": 101.18,
+     "casou": true
+    },
+    {
+     "w": "Couraça.",
+     "ini": 102.58,
+     "fim": 103.26,
+     "casou": true
+    },
+    {
+     "w": "Prende",
+     "ini": 104.62,
+     "fim": 104.96,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 104.96,
+     "fim": 105.06,
+     "casou": true
+    },
+    {
+     "w": "espada",
+     "ini": 105.06,
+     "fim": 105.6,
+     "casou": true
+    },
+    {
+     "w": "sobre",
+     "ini": 105.6,
+     "fim": 106.24,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 106.24,
+     "fim": 106.4,
+     "casou": true
+    },
+    {
+     "w": "roupa.",
+     "ini": 106.4,
+     "fim": 106.8,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 108.88,
+     "fim": 109.6,
+     "casou": true
+    },
+    {
+     "w": "tenta",
+     "ini": 109.6,
+     "fim": 109.88,
+     "casou": true
+    },
+    {
+     "w": "andar.",
+     "ini": 109.88,
+     "fim": 110.22,
+     "casou": true
+    },
+    {
+     "w": "Não",
+     "ini": 111.46,
+     "fim": 111.62,
+     "casou": true
+    },
+    {
+     "w": "consegue.",
+     "ini": 111.62,
+     "fim": 112.1,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 114.34,
+     "fim": 114.52,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 114.52,
+     "fim": 114.92,
+     "casou": true
+    },
+    {
+     "w": "diz",
+     "ini": 114.92,
+     "fim": 115.28,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 115.28,
+     "fim": 115.38,
+     "casou": true
+    },
+    {
+     "w": "motivo:",
+     "ini": 115.38,
+     "fim": 115.76,
+     "casou": true
+    },
+    {
+     "w": "ele",
+     "ini": 116.48,
+     "fim": 116.68,
+     "casou": true
+    },
+    {
+     "w": "nunca",
+     "ini": 116.68,
+     "fim": 116.96,
+     "casou": true
+    },
+    {
+     "w": "tinha",
+     "ini": 116.96,
+     "fim": 117.2,
+     "casou": true
+    },
+    {
+     "w": "experimentado",
+     "ini": 117.2,
+     "fim": 117.88,
+     "casou": true
+    },
+    {
+     "w": "aquilo.",
+     "ini": 117.88,
+     "fim": 118.24,
+     "casou": true
+    },
+    {
+     "w": "Ele",
+     "ini": 120.52,
+     "fim": 121.2,
+     "casou": true
+    },
+    {
+     "w": "tira",
+     "ini": 121.2,
+     "fim": 121.5,
+     "casou": true
+    },
+    {
+     "w": "tudo.",
+     "ini": 121.5,
+     "fim": 121.86,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 123.22,
+     "fim": 123.36,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 123.36,
+     "fim": 123.76,
+     "casou": true
+    },
+    {
+     "w": "dá",
+     "ini": 123.76,
+     "fim": 124.08,
+     "casou": true
+    },
+    {
+     "w": "só",
+     "ini": 124.08,
+     "fim": 124.44,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 124.44,
+     "fim": 124.56,
+     "casou": true
+    },
+    {
+     "w": "motivo",
+     "ini": 124.56,
+     "fim": 125.0,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 125.0,
+     "fim": 125.28,
+     "casou": true
+    },
+    {
+     "w": "ele",
+     "ini": 125.28,
+     "fim": 125.44,
+     "casou": true
+    },
+    {
+     "w": "mesmo",
+     "ini": 125.44,
+     "fim": 125.82,
+     "casou": true
+    },
+    {
+     "w": "dá:",
+     "ini": 125.82,
+     "fim": 126.16,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 126.4,
+     "fim": 126.56,
+     "casou": true
+    },
+    {
+     "w": "estava",
+     "ini": 126.56,
+     "fim": 126.9,
+     "casou": true
+    },
+    {
+     "w": "acostumado.",
+     "ini": 126.9,
+     "fim": 127.66,
+     "casou": true
+    },
+    {
+     "w": "Pega",
+     "ini": 130.0,
+     "fim": 130.68,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 130.68,
+     "fim": 130.82,
+     "casou": true
+    },
+    {
+     "w": "cajado.",
+     "ini": 130.82,
+     "fim": 131.36,
+     "casou": true
+    },
+    {
+     "w": "Escolhe",
+     "ini": 133.46,
+     "fim": 134.02,
+     "casou": true
+    },
+    {
+     "w": "cinco",
+     "ini": 134.02,
+     "fim": 134.32,
+     "casou": true
+    },
+    {
+     "w": "pedras",
+     "ini": 134.32,
+     "fim": 134.76,
+     "casou": true
+    },
+    {
+     "w": "lisas",
+     "ini": 134.76,
+     "fim": 135.14,
+     "casou": true
+    },
+    {
+     "w": "no",
+     "ini": 135.14,
+     "fim": 135.34,
+     "casou": true
+    },
+    {
+     "w": "ribeiro,",
+     "ini": 135.34,
+     "fim": 135.84,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 136.26,
+     "fim": 136.34,
+     "casou": true
+    },
+    {
+     "w": "as",
+     "ini": 136.34,
+     "fim": 136.48,
+     "casou": true
+    },
+    {
+     "w": "põe",
+     "ini": 136.48,
+     "fim": 136.76,
+     "casou": true
+    },
+    {
+     "w": "na",
+     "ini": 136.76,
+     "fim": 136.86,
+     "casou": true
+    },
+    {
+     "w": "bolsa",
+     "ini": 136.86,
+     "fim": 137.2,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 137.2,
+     "fim": 137.34,
+     "casou": true
+    },
+    {
+     "w": "pastor.",
+     "ini": 137.34,
+     "fim": 137.68,
+     "casou": true
+    },
+    {
+     "w": "Com",
+     "ini": 138.48,
+     "fim": 138.7,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 138.7,
+     "fim": 138.86,
+     "casou": true
+    },
+    {
+     "w": "funda",
+     "ini": 138.86,
+     "fim": 139.26,
+     "casou": true
+    },
+    {
+     "w": "na",
+     "ini": 139.26,
+     "fim": 139.4,
+     "casou": true
+    },
+    {
+     "w": "mão,",
+     "ini": 139.4,
+     "fim": 139.7,
+     "casou": true
+    },
+    {
+     "w": "se",
+     "ini": 140.3,
+     "fim": 140.32,
+     "casou": true
+    },
+    {
+     "w": "aproxima",
+     "ini": 140.32,
+     "fim": 140.92,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 140.92,
+     "fim": 141.02,
+     "casou": true
+    },
+    {
+     "w": "filisteu.",
+     "ini": 141.02,
+     "fim": 141.68,
+     "casou": true
+    },
+    {
+     "w": "Hoje,",
+     "ini": 142.86,
+     "fim": 143.66,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 144.22,
+     "fim": 144.52,
+     "casou": true
+    },
+    {
+     "w": "funda",
+     "ini": 144.52,
+     "fim": 144.84,
+     "casou": true
+    },
+    {
+     "w": "parece",
+     "ini": 144.84,
+     "fim": 145.28,
+     "casou": true
+    },
+    {
+     "w": "uma",
+     "ini": 145.28,
+     "fim": 145.62,
+     "casou": true
+    },
+    {
+     "w": "arma",
+     "ini": 145.62,
+     "fim": 145.88,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 145.88,
+     "fim": 146.04,
+     "casou": true
+    },
+    {
+     "w": "criança.",
+     "ini": 146.04,
+     "fim": 146.62,
+     "casou": true
+    },
+    {
+     "w": "Mas",
+     "ini": 147.62,
+     "fim": 148.04,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 148.04,
+     "fim": 148.2,
+     "casou": true
+    },
+    {
+     "w": "texto,",
+     "ini": 148.2,
+     "fim": 148.52,
+     "casou": true
+    },
+    {
+     "w": "em",
+     "ini": 148.82,
+     "fim": 149.12,
+     "casou": true
+    },
+    {
+     "w": "outro",
+     "ini": 149.12,
+     "fim": 149.34,
+     "casou": true
+    },
+    {
+     "w": "livro,",
+     "ini": 149.34,
+     "fim": 149.78,
+     "casou": true
+    },
+    {
+     "w": "mostra",
+     "ini": 150.28,
+     "fim": 150.7,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 150.7,
+     "fim": 150.84,
+     "casou": true
+    },
+    {
+     "w": "contrário.",
+     "ini": 150.84,
+     "fim": 151.44,
+     "casou": true
+    },
+    {
+     "w": "Em",
+     "ini": 152.34,
+     "fim": 152.52,
+     "casou": true
+    },
+    {
+     "w": "Juízes",
+     "ini": 152.52,
+     "fim": 152.98,
+     "casou": true
+    },
+    {
+     "w": "vinte,",
+     "ini": 153.447,
+     "fim": 153.913,
+     "casou": false
+    },
+    {
+     "w": "setecentos",
+     "ini": 153.913,
+     "fim": 154.38,
+     "casou": false
+    },
+    {
+     "w": "homens",
+     "ini": 154.38,
+     "fim": 155.0,
+     "casou": true
+    },
+    {
+     "w": "canhotos,",
+     "ini": 155.0,
+     "fim": 155.8,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 156.24,
+     "fim": 156.28,
+     "casou": true
+    },
+    {
+     "w": "Benjamim,",
+     "ini": 156.28,
+     "fim": 156.92,
+     "casou": true
+    },
+    {
+     "w": "atiravam",
+     "ini": 157.38,
+     "fim": 157.94,
+     "casou": true
+    },
+    {
+     "w": "uma",
+     "ini": 157.94,
+     "fim": 158.16,
+     "casou": true
+    },
+    {
+     "w": "pedra",
+     "ini": 158.16,
+     "fim": 158.6,
+     "casou": true
+    },
+    {
+     "w": "num",
+     "ini": 158.6,
+     "fim": 158.76,
+     "casou": true
+    },
+    {
+     "w": "fio",
+     "ini": 158.76,
+     "fim": 159.04,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 159.04,
+     "fim": 159.16,
+     "casou": true
+    },
+    {
+     "w": "cabelo",
+     "ini": 159.16,
+     "fim": 159.62,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 159.96,
+     "fim": 160.06,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 160.06,
+     "fim": 160.22,
+     "casou": true
+    },
+    {
+     "w": "erravam.",
+     "ini": 160.22,
+     "fim": 160.76,
+     "casou": true
+    },
+    {
+     "w": "A",
+     "ini": 161.58,
+     "fim": 161.88,
+     "casou": true
+    },
+    {
+     "w": "funda",
+     "ini": 161.88,
+     "fim": 162.4,
+     "casou": true
+    },
+    {
+     "w": "era",
+     "ini": 162.4,
+     "fim": 162.9,
+     "casou": true
+    },
+    {
+     "w": "arma",
+     "ini": 163.04,
+     "fim": 163.28,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 163.28,
+     "fim": 163.44,
+     "casou": true
+    },
+    {
+     "w": "guerra.",
+     "ini": 163.44,
+     "fim": 163.74,
+     "casou": true
+    }
+   ],
+   "frases": [
+    {
+     "texto": "Alguém conta a Saul o que Davi anda dizendo.",
+     "ini": 0.0,
+     "fim": 3.14
+    },
+    {
+     "texto": "E o rei o manda chamar.",
+     "ini": 4.28,
+     "fim": 6.12
+    },
+    {
+     "texto": "Davi diz ao rei:",
+     "ini": 7.6,
+     "fim": 9.44
+    },
+    {
+     "texto": "ninguém desanime por causa desse homem.",
+     "ini": 10.1,
+     "fim": 12.64
+    },
+    {
+     "texto": "O teu servo irá, e lutará contra esse filisteu.",
+     "ini": 14.26,
+     "fim": 18.04
+    },
+    {
+     "texto": "Saul responde o que qualquer um responderia:",
+     "ini": 19.58,
+     "fim": 22.62
+    },
+    {
+     "texto": "você não pode.",
+     "ini": 23.22,
+     "fim": 24.14
+    },
+    {
+     "texto": "Você é um rapaz.",
+     "ini": 24.98,
+     "fim": 26.28
+    },
+    {
+     "texto": "Ele é guerreiro desde a mocidade.",
+     "ini": 26.9,
+     "fim": 28.96
+    },
+    {
+     "texto": "Então Davi conta ao rei a razão que dá para ir.",
+     "ini": 32.92,
+     "fim": 35.52
+    },
+    {
+     "texto": "Quando eu apascentava as ovelhas do meu pai, e vinha um leão, ou um urso, e levava uma ovelha do rebanho, eu saía atrás dele, o feria, e livrava a ovelha da boca dele.",
+     "ini": 37.38,
+     "fim": 47.66
+    },
+    {
+     "texto": "E, se se levantava contra mim, eu o agarrava pela barba, e o ferindo, o matava.",
+     "ini": 48.68,
+     "fim": 54.34
+    },
+    {
+     "texto": "O teu servo matou o leão e o urso.",
+     "ini": 55.2,
+     "fim": 58.3
+    },
+    {
+     "texto": "E este filisteu será como um deles.",
+     "ini": 58.82,
+     "fim": 61.4
+    },
+    {
+     "texto": "E ele diz por quê.",
+     "ini": 62.74,
+     "fim": 64.16
+    },
+    {
+     "texto": "O Senhor, que me livrou da pata do leão e da pata do urso, me livrará da mão deste filisteu.",
+     "ini": 65.28,
+     "fim": 72.1
+    },
+    {
+     "texto": "Repare no que Davi faz.",
+     "ini": 73.54,
+     "fim": 75.02
+    },
+    {
+     "texto": "Ele não fala de si como herói.",
+     "ini": 75.94,
+     "fim": 77.64
+    },
+    {
+     "texto": "Fala do que viveu, e a quem atribui ter sobrevivido.",
+     "ini": 79.18,
+     "fim": 83.36
+    },
+    {
+     "texto": "Saul cede:",
+     "ini": 84.98,
+     "fim": 86.18
+    },
+    {
+     "texto": "vai, e o Senhor seja contigo.",
+     "ini": 86.52,
+     "fim": 88.9
+    },
+    {
+     "texto": "E então Saul faz o que um rei faria.",
+     "ini": 91.1,
+     "fim": 94.98
+    },
+    {
+     "texto": "Veste Davi com a sua própria armadura.",
+     "ini": 96.08,
+     "fim": 98.72
+    },
+    {
+     "texto": "Capacete de bronze.",
+     "ini": 100.08,
+     "fim": 101.18
+    },
+    {
+     "texto": "Couraça.",
+     "ini": 102.58,
+     "fim": 103.26
+    },
+    {
+     "texto": "Prende a espada sobre a roupa.",
+     "ini": 104.62,
+     "fim": 106.8
+    },
+    {
+     "texto": "Davi tenta andar.",
+     "ini": 108.88,
+     "fim": 110.22
+    },
+    {
+     "texto": "Não consegue.",
+     "ini": 111.46,
+     "fim": 112.1
+    },
+    {
+     "texto": "O texto diz o motivo:",
+     "ini": 114.34,
+     "fim": 115.76
+    },
+    {
+     "texto": "ele nunca tinha experimentado aquilo.",
+     "ini": 116.48,
+     "fim": 118.24
+    },
+    {
+     "texto": "Ele tira tudo.",
+     "ini": 120.52,
+     "fim": 121.86
+    },
+    {
+     "texto": "O texto dá só o motivo que ele mesmo dá:",
+     "ini": 123.22,
+     "fim": 126.16
+    },
+    {
+     "texto": "não estava acostumado.",
+     "ini": 126.4,
+     "fim": 127.66
+    },
+    {
+     "texto": "Pega o cajado.",
+     "ini": 130.0,
+     "fim": 131.36
+    },
+    {
+     "texto": "Escolhe cinco pedras lisas no ribeiro, e as põe na bolsa de pastor.",
+     "ini": 133.46,
+     "fim": 137.68
+    },
+    {
+     "texto": "Com a funda na mão, se aproxima do filisteu.",
+     "ini": 138.48,
+     "fim": 141.68
+    },
+    {
+     "texto": "Hoje, a funda parece uma arma de criança.",
+     "ini": 142.86,
+     "fim": 146.62
+    },
+    {
+     "texto": "Mas o texto, em outro livro, mostra o contrário.",
+     "ini": 147.62,
+     "fim": 151.44
+    },
+    {
+     "texto": "Em Juízes vinte, setecentos homens canhotos, de Benjamim, atiravam uma pedra num fio de cabelo e não erravam.",
+     "ini": 152.34,
+     "fim": 160.76
+    },
+    {
+     "texto": "A funda era arma de guerra.",
+     "ini": 161.58,
+     "fim": 163.74
+    }
+   ],
+   "cobertura": 0.99,
+   "palavras_asr": 309
+  },
+  "C6": {
+   "duracao_s": 134.01,
+   "inicio_global_s": 561.07,
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fim": 0.2,
+     "casou": true
+    },
+    {
+     "w": "filisteu",
+     "ini": 0.2,
+     "fim": 0.72,
+     "casou": true
+    },
+    {
+     "w": "avança.",
+     "ini": 0.72,
+     "fim": 1.26,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 2.3,
+     "fim": 2.82,
+     "casou": true
+    },
+    {
+     "w": "escudeiro",
+     "ini": 2.82,
+     "fim": 3.32,
+     "casou": true
+    },
+    {
+     "w": "vai",
+     "ini": 3.32,
+     "fim": 3.52,
+     "casou": true
+    },
+    {
+     "w": "à",
+     "ini": 3.52,
+     "fim": 3.68,
+     "casou": true
+    },
+    {
+     "w": "frente",
+     "ini": 3.68,
+     "fim": 3.86,
+     "casou": true
+    },
+    {
+     "w": "dele.",
+     "ini": 3.86,
+     "fim": 4.28,
+     "casou": true
+    },
+    {
+     "w": "Golias",
+     "ini": 7.54,
+     "fim": 8.26,
+     "casou": true
+    },
+    {
+     "w": "olha,",
+     "ini": 8.6,
+     "fim": 8.84,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 8.84,
+     "fim": 9.6,
+     "casou": true
+    },
+    {
+     "w": "vê",
+     "ini": 9.6,
+     "fim": 9.8,
+     "casou": true
+    },
+    {
+     "w": "Davi.",
+     "ini": 9.8,
+     "fim": 10.3,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 10.3,
+     "fim": 11.38,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 11.38,
+     "fim": 11.48,
+     "casou": true
+    },
+    {
+     "w": "despreza.",
+     "ini": 11.48,
+     "fim": 12.08,
+     "casou": true
+    },
+    {
+     "w": "Era",
+     "ini": 13.12,
+     "fim": 13.56,
+     "casou": true
+    },
+    {
+     "w": "jovem,",
+     "ini": 13.56,
+     "fim": 14.18,
+     "casou": true
+    },
+    {
+     "w": "ruivo,",
+     "ini": 14.5,
+     "fim": 14.86,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 15.3,
+     "fim": 15.36,
+     "casou": true
+    },
+    {
+     "w": "boa",
+     "ini": 15.36,
+     "fim": 15.56,
+     "casou": true
+    },
+    {
+     "w": "aparência.",
+     "ini": 15.56,
+     "fim": 16.16,
+     "casou": true
+    },
+    {
+     "w": "Ele",
+     "ini": 17.96,
+     "fim": 18.18,
+     "casou": true
+    },
+    {
+     "w": "diz:",
+     "ini": 18.18,
+     "fim": 18.5,
+     "casou": true
+    },
+    {
+     "w": "sou",
+     "ini": 18.96,
+     "fim": 19.12,
+     "casou": true
+    },
+    {
+     "w": "eu",
+     "ini": 19.12,
+     "fim": 19.36,
+     "casou": true
+    },
+    {
+     "w": "algum",
+     "ini": 19.36,
+     "fim": 19.64,
+     "casou": true
+    },
+    {
+     "w": "cão,",
+     "ini": 19.64,
+     "fim": 20.04,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 20.04,
+     "fim": 20.38,
+     "casou": true
+    },
+    {
+     "w": "você",
+     "ini": 20.38,
+     "fim": 20.66,
+     "casou": true
+    },
+    {
+     "w": "vir",
+     "ini": 20.66,
+     "fim": 20.86,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 20.86,
+     "fim": 21.0,
+     "casou": true
+    },
+    {
+     "w": "mim",
+     "ini": 21.0,
+     "fim": 21.16,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 21.16,
+     "fim": 21.36,
+     "casou": true
+    },
+    {
+     "w": "pau?",
+     "ini": 21.36,
+     "fim": 21.74,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 22.54,
+     "fim": 22.88,
+     "casou": true
+    },
+    {
+     "w": "amaldiçoa",
+     "ini": 22.98,
+     "fim": 23.74,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 23.74,
+     "fim": 24.26,
+     "casou": true
+    },
+    {
+     "w": "pelos",
+     "ini": 24.74,
+     "fim": 25.0,
+     "casou": true
+    },
+    {
+     "w": "seus",
+     "ini": 25.0,
+     "fim": 25.26,
+     "casou": true
+    },
+    {
+     "w": "deuses.",
+     "ini": 25.26,
+     "fim": 25.76,
+     "casou": true
+    },
+    {
+     "w": "Vem",
+     "ini": 26.62,
+     "fim": 26.82,
+     "casou": true
+    },
+    {
+     "w": "cá,",
+     "ini": 26.82,
+     "fim": 27.14,
+     "casou": true
+    },
+    {
+     "w": "diz",
+     "ini": 27.14,
+     "fim": 27.96,
+     "casou": true
+    },
+    {
+     "w": "ele,",
+     "ini": 27.96,
+     "fim": 28.32,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 28.54,
+     "fim": 28.76,
+     "casou": true
+    },
+    {
+     "w": "darei",
+     "ini": 28.76,
+     "fim": 29.04,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 29.04,
+     "fim": 29.14,
+     "casou": true
+    },
+    {
+     "w": "tua",
+     "ini": 29.14,
+     "fim": 29.2,
+     "casou": true
+    },
+    {
+     "w": "carne",
+     "ini": 29.2,
+     "fim": 29.54,
+     "casou": true
+    },
+    {
+     "w": "às",
+     "ini": 29.7,
+     "fim": 29.76,
+     "casou": true
+    },
+    {
+     "w": "aves",
+     "ini": 29.76,
+     "fim": 29.98,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 29.98,
+     "fim": 30.14,
+     "casou": true
+    },
+    {
+     "w": "céu",
+     "ini": 30.14,
+     "fim": 30.44,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 30.44,
+     "fim": 30.76,
+     "casou": true
+    },
+    {
+     "w": "às",
+     "ini": 30.76,
+     "fim": 30.92,
+     "casou": true
+    },
+    {
+     "w": "feras",
+     "ini": 30.92,
+     "fim": 31.16,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 31.16,
+     "fim": 31.36,
+     "casou": true
+    },
+    {
+     "w": "campo.",
+     "ini": 31.36,
+     "fim": 31.68,
+     "casou": true
+    },
+    {
+     "w": "É",
+     "ini": 33.14,
+     "fim": 33.52,
+     "casou": true
+    },
+    {
+     "w": "nesse",
+     "ini": 33.52,
+     "fim": 33.86,
+     "casou": true
+    },
+    {
+     "w": "momento",
+     "ini": 33.86,
+     "fim": 34.24,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 34.24,
+     "fim": 35.1,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 35.1,
+     "fim": 35.6,
+     "casou": true
+    },
+    {
+     "w": "dá",
+     "ini": 35.6,
+     "fim": 36.24,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 36.24,
+     "fim": 36.4,
+     "casou": true
+    },
+    {
+     "w": "resposta",
+     "ini": 36.4,
+     "fim": 36.82,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 36.82,
+     "fim": 37.16,
+     "casou": true
+    },
+    {
+     "w": "explica",
+     "ini": 37.16,
+     "fim": 37.6,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 37.6,
+     "fim": 37.7,
+     "casou": true
+    },
+    {
+     "w": "resto.",
+     "ini": 37.7,
+     "fim": 38.02,
+     "casou": true
+    },
+    {
+     "w": "Você",
+     "ini": 39.84,
+     "fim": 40.04,
+     "casou": true
+    },
+    {
+     "w": "vem",
+     "ini": 40.04,
+     "fim": 40.3,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 40.3,
+     "fim": 40.44,
+     "casou": true
+    },
+    {
+     "w": "mim",
+     "ini": 40.44,
+     "fim": 40.6,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 40.6,
+     "fim": 40.86,
+     "casou": true
+    },
+    {
+     "w": "espada,",
+     "ini": 40.94,
+     "fim": 41.44,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 41.96,
+     "fim": 42.08,
+     "casou": true
+    },
+    {
+     "w": "lança",
+     "ini": 42.08,
+     "fim": 42.52,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 42.52,
+     "fim": 42.9,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 42.9,
+     "fim": 43.04,
+     "casou": true
+    },
+    {
+     "w": "escudo.",
+     "ini": 43.04,
+     "fim": 43.54,
+     "casou": true
+    },
+    {
+     "w": "Eu",
+     "ini": 44.5,
+     "fim": 44.68,
+     "casou": true
+    },
+    {
+     "w": "vou",
+     "ini": 44.68,
+     "fim": 44.86,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 44.86,
+     "fim": 45.0,
+     "casou": true
+    },
+    {
+     "w": "você",
+     "ini": 45.0,
+     "fim": 45.38,
+     "casou": true
+    },
+    {
+     "w": "em",
+     "ini": 45.38,
+     "fim": 45.54,
+     "casou": true
+    },
+    {
+     "w": "nome",
+     "ini": 45.54,
+     "fim": 45.7,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 45.7,
+     "fim": 45.88,
+     "casou": true
+    },
+    {
+     "w": "Senhor",
+     "ini": 45.88,
+     "fim": 46.18,
+     "casou": true
+    },
+    {
+     "w": "dos",
+     "ini": 46.18,
+     "fim": 46.5,
+     "casou": true
+    },
+    {
+     "w": "Exércitos,",
+     "ini": 46.5,
+     "fim": 47.2,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 47.92,
+     "fim": 48.08,
+     "casou": true
+    },
+    {
+     "w": "Deus",
+     "ini": 48.08,
+     "fim": 48.24,
+     "casou": true
+    },
+    {
+     "w": "dos",
+     "ini": 48.24,
+     "fim": 48.48,
+     "casou": true
+    },
+    {
+     "w": "exércitos",
+     "ini": 48.48,
+     "fim": 49.08,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 49.08,
+     "fim": 49.13,
+     "casou": false
+    },
+    {
+     "w": "Israel,",
+     "ini": 49.08,
+     "fim": 49.56,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 50.14,
+     "fim": 50.26,
+     "casou": true
+    },
+    {
+     "w": "quem",
+     "ini": 50.26,
+     "fim": 50.38,
+     "casou": true
+    },
+    {
+     "w": "você",
+     "ini": 50.38,
+     "fim": 50.68,
+     "casou": true
+    },
+    {
+     "w": "desafiou.",
+     "ini": 50.68,
+     "fim": 51.34,
+     "casou": true
+    },
+    {
+     "w": "Hoje",
+     "ini": 52.06,
+     "fim": 52.74,
+     "casou": true
+    },
+    {
+     "w": "mesmo",
+     "ini": 52.74,
+     "fim": 53.22,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 53.22,
+     "fim": 53.46,
+     "casou": true
+    },
+    {
+     "w": "Senhor",
+     "ini": 53.46,
+     "fim": 53.68,
+     "casou": true
+    },
+    {
+     "w": "entregará",
+     "ini": 53.68,
+     "fim": 54.38,
+     "casou": true
+    },
+    {
+     "w": "você",
+     "ini": 54.38,
+     "fim": 54.78,
+     "casou": true
+    },
+    {
+     "w": "na",
+     "ini": 54.78,
+     "fim": 55.26,
+     "casou": true
+    },
+    {
+     "w": "minha",
+     "ini": 55.26,
+     "fim": 55.46,
+     "casou": true
+    },
+    {
+     "w": "mão.",
+     "ini": 55.46,
+     "fim": 55.8,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 56.66,
+     "fim": 57.16,
+     "casou": true
+    },
+    {
+     "w": "toda",
+     "ini": 57.16,
+     "fim": 57.42,
+     "casou": true
+    },
+    {
+     "w": "esta",
+     "ini": 57.42,
+     "fim": 57.74,
+     "casou": true
+    },
+    {
+     "w": "multidão",
+     "ini": 57.74,
+     "fim": 58.28,
+     "casou": true
+    },
+    {
+     "w": "saberá",
+     "ini": 58.28,
+     "fim": 58.86,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 58.86,
+     "fim": 59.0,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 59.0,
+     "fim": 59.12,
+     "casou": true
+    },
+    {
+     "w": "Senhor",
+     "ini": 59.12,
+     "fim": 59.32,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 59.32,
+     "fim": 59.62,
+     "casou": true
+    },
+    {
+     "w": "salva",
+     "ini": 59.62,
+     "fim": 60.04,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 60.04,
+     "fim": 60.2,
+     "casou": true
+    },
+    {
+     "w": "espada,",
+     "ini": 60.2,
+     "fim": 60.74,
+     "casou": true
+    },
+    {
+     "w": "nem",
+     "ini": 60.98,
+     "fim": 61.22,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 61.22,
+     "fim": 61.4,
+     "casou": true
+    },
+    {
+     "w": "lança.",
+     "ini": 61.4,
+     "fim": 61.84,
+     "casou": true
+    },
+    {
+     "w": "Porque",
+     "ini": 62.86,
+     "fim": 63.54,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 63.54,
+     "fim": 63.72,
+     "casou": true
+    },
+    {
+     "w": "guerra",
+     "ini": 63.72,
+     "fim": 64.02,
+     "casou": true
+    },
+    {
+     "w": "é",
+     "ini": 64.02,
+     "fim": 64.38,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 64.38,
+     "fim": 64.48,
+     "casou": true
+    },
+    {
+     "w": "Senhor.",
+     "ini": 64.48,
+     "fim": 64.74,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 66.58,
+     "fim": 66.88,
+     "casou": true
+    },
+    {
+     "w": "filisteu",
+     "ini": 66.88,
+     "fim": 67.44,
+     "casou": true
+    },
+    {
+     "w": "se",
+     "ini": 67.44,
+     "fim": 67.6,
+     "casou": true
+    },
+    {
+     "w": "levanta,",
+     "ini": 67.6,
+     "fim": 68.34,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 68.34,
+     "fim": 68.62,
+     "casou": true
+    },
+    {
+     "w": "avança.",
+     "ini": 68.62,
+     "fim": 69.1,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 70.96,
+     "fim": 71.86,
+     "casou": true
+    },
+    {
+     "w": "corre.",
+     "ini": 71.86,
+     "fim": 72.3,
+     "casou": true
+    },
+    {
+     "w": "Em",
+     "ini": 72.3,
+     "fim": 73.8,
+     "casou": true
+    },
+    {
+     "w": "direção",
+     "ini": 73.8,
+     "fim": 74.18,
+     "casou": true
+    },
+    {
+     "w": "à",
+     "ini": 74.18,
+     "fim": 74.4,
+     "casou": true
+    },
+    {
+     "w": "linha.",
+     "ini": 74.4,
+     "fim": 74.64,
+     "casou": true
+    },
+    {
+     "w": "Em",
+     "ini": 75.6,
+     "fim": 76.7,
+     "casou": true
+    },
+    {
+     "w": "direção",
+     "ini": 76.7,
+     "fim": 77.32,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 77.32,
+     "fim": 77.76,
+     "casou": true
+    },
+    {
+     "w": "ele.",
+     "ini": 77.76,
+     "fim": 78.02,
+     "casou": true
+    },
+    {
+     "w": "Põe",
+     "ini": 79.56,
+     "fim": 80.46,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 80.46,
+     "fim": 80.56,
+     "casou": true
+    },
+    {
+     "w": "mão",
+     "ini": 80.56,
+     "fim": 80.74,
+     "casou": true
+    },
+    {
+     "w": "na",
+     "ini": 80.74,
+     "fim": 80.94,
+     "casou": true
+    },
+    {
+     "w": "bolsa.",
+     "ini": 80.94,
+     "fim": 81.36,
+     "casou": true
+    },
+    {
+     "w": "Tira",
+     "ini": 82.34,
+     "fim": 83.02,
+     "casou": true
+    },
+    {
+     "w": "uma",
+     "ini": 83.02,
+     "fim": 83.34,
+     "casou": true
+    },
+    {
+     "w": "pedra.",
+     "ini": 83.34,
+     "fim": 83.84,
+     "casou": true
+    },
+    {
+     "w": "Lança",
+     "ini": 86.62,
+     "fim": 87.52,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 87.52,
+     "fim": 87.76,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 87.76,
+     "fim": 87.88,
+     "casou": true
+    },
+    {
+     "w": "funda.",
+     "ini": 87.88,
+     "fim": 88.46,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 88.46,
+     "fim": 91.2,
+     "casou": true
+    },
+    {
+     "w": "fere",
+     "ini": 91.2,
+     "fim": 91.66,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 91.66,
+     "fim": 92.04,
+     "casou": true
+    },
+    {
+     "w": "filisteu",
+     "ini": 92.04,
+     "fim": 92.7,
+     "casou": true
+    },
+    {
+     "w": "na",
+     "ini": 92.7,
+     "fim": 92.86,
+     "casou": true
+    },
+    {
+     "w": "testa.",
+     "ini": 92.86,
+     "fim": 93.48,
+     "casou": true
+    },
+    {
+     "w": "Ele",
+     "ini": 94.88,
+     "fim": 95.08,
+     "casou": true
+    },
+    {
+     "w": "cai",
+     "ini": 95.08,
+     "fim": 95.36,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 95.36,
+     "fim": 95.54,
+     "casou": true
+    },
+    {
+     "w": "bruços,",
+     "ini": 95.54,
+     "fim": 95.94,
+     "casou": true
+    },
+    {
+     "w": "no",
+     "ini": 95.94,
+     "fim": 96.4,
+     "casou": true
+    },
+    {
+     "w": "chão.",
+     "ini": 96.4,
+     "fim": 96.74,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 99.46,
+     "fim": 100.12,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 100.12,
+     "fim": 100.26,
+     "casou": true
+    },
+    {
+     "w": "tinha",
+     "ini": 100.26,
+     "fim": 100.52,
+     "casou": true
+    },
+    {
+     "w": "espada",
+     "ini": 100.52,
+     "fim": 100.98,
+     "casou": true
+    },
+    {
+     "w": "na",
+     "ini": 100.98,
+     "fim": 101.1,
+     "casou": true
+    },
+    {
+     "w": "mão.",
+     "ini": 101.1,
+     "fim": 101.36,
+     "casou": true
+    },
+    {
+     "w": "Então",
+     "ini": 102.14,
+     "fim": 102.6,
+     "casou": true
+    },
+    {
+     "w": "corre",
+     "ini": 102.6,
+     "fim": 102.94,
+     "casou": true
+    },
+    {
+     "w": "até",
+     "ini": 102.94,
+     "fim": 103.1,
+     "casou": true
+    },
+    {
+     "w": "Golias,",
+     "ini": 103.1,
+     "fim": 103.6,
+     "casou": true
+    },
+    {
+     "w": "toma",
+     "ini": 104.16,
+     "fim": 104.54,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 104.54,
+     "fim": 104.72,
+     "casou": true
+    },
+    {
+     "w": "espada",
+     "ini": 104.72,
+     "fim": 104.94,
+     "casou": true
+    },
+    {
+     "w": "dele,",
+     "ini": 104.94,
+     "fim": 105.26,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 105.26,
+     "fim": 105.78,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 105.78,
+     "fim": 105.88,
+     "casou": true
+    },
+    {
+     "w": "mata",
+     "ini": 105.88,
+     "fim": 106.04,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 106.04,
+     "fim": 106.3,
+     "casou": true
+    },
+    {
+     "w": "ela.",
+     "ini": 106.3,
+     "fim": 106.56,
+     "casou": true
+    },
+    {
+     "w": "Quando",
+     "ini": 108.62,
+     "fim": 109.22,
+     "casou": true
+    },
+    {
+     "w": "os",
+     "ini": 109.22,
+     "fim": 109.46,
+     "casou": true
+    },
+    {
+     "w": "filisteus",
+     "ini": 109.46,
+     "fim": 110.08,
+     "casou": true
+    },
+    {
+     "w": "veem",
+     "ini": 110.08,
+     "fim": 110.56,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 110.56,
+     "fim": 110.84,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 110.84,
+     "fim": 110.98,
+     "casou": true
+    },
+    {
+     "w": "seu",
+     "ini": 110.98,
+     "fim": 111.12,
+     "casou": true
+    },
+    {
+     "w": "campeão",
+     "ini": 111.12,
+     "fim": 111.7,
+     "casou": true
+    },
+    {
+     "w": "está",
+     "ini": 111.7,
+     "fim": 111.96,
+     "casou": true
+    },
+    {
+     "w": "morto,",
+     "ini": 111.96,
+     "fim": 112.66,
+     "casou": true
+    },
+    {
+     "w": "fogem.",
+     "ini": 113.18,
+     "fim": 113.72,
+     "casou": true
+    },
+    {
+     "w": "Os",
+     "ini": 114.84,
+     "fim": 115.04,
+     "casou": true
+    },
+    {
+     "w": "homens",
+     "ini": 115.04,
+     "fim": 115.34,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 115.34,
+     "fim": 115.46,
+     "casou": true
+    },
+    {
+     "w": "Israel",
+     "ini": 115.46,
+     "fim": 115.78,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 115.78,
+     "fim": 116.06,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 116.06,
+     "fim": 116.16,
+     "casou": true
+    },
+    {
+     "w": "Judá",
+     "ini": 116.16,
+     "fim": 116.54,
+     "casou": true
+    },
+    {
+     "w": "se",
+     "ini": 116.54,
+     "fim": 116.94,
+     "casou": true
+    },
+    {
+     "w": "levantam,",
+     "ini": 116.94,
+     "fim": 117.5,
+     "casou": true
+    },
+    {
+     "w": "gritam,",
+     "ini": 117.84,
+     "fim": 118.36,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 118.36,
+     "fim": 118.78,
+     "casou": true
+    },
+    {
+     "w": "perseguem",
+     "ini": 118.78,
+     "fim": 119.36,
+     "casou": true
+    },
+    {
+     "w": "os",
+     "ini": 119.36,
+     "fim": 119.54,
+     "casou": true
+    },
+    {
+     "w": "filisteus",
+     "ini": 119.54,
+     "fim": 120.1,
+     "casou": true
+    },
+    {
+     "w": "até",
+     "ini": 120.1,
+     "fim": 120.32,
+     "casou": true
+    },
+    {
+     "w": "as",
+     "ini": 120.32,
+     "fim": 120.54,
+     "casou": true
+    },
+    {
+     "w": "portas",
+     "ini": 120.54,
+     "fim": 120.92,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 120.92,
+     "fim": 121.04,
+     "casou": true
+    },
+    {
+     "w": "Ecrom.",
+     "ini": 121.65,
+     "fim": 122.26,
+     "casou": false
+    },
+    {
+     "w": "Os",
+     "ini": 122.26,
+     "fim": 122.46,
+     "casou": true
+    },
+    {
+     "w": "feridos",
+     "ini": 122.46,
+     "fim": 122.84,
+     "casou": true
+    },
+    {
+     "w": "caem",
+     "ini": 122.84,
+     "fim": 123.22,
+     "casou": true
+    },
+    {
+     "w": "pelo",
+     "ini": 123.22,
+     "fim": 123.44,
+     "casou": true
+    },
+    {
+     "w": "caminho,",
+     "ini": 123.44,
+     "fim": 123.72,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 123.72,
+     "fim": 124.44,
+     "casou": true
+    },
+    {
+     "w": "Saaraim",
+     "ini": 124.44,
+     "fim": 125.06,
+     "casou": true
+    },
+    {
+     "w": "até",
+     "ini": 125.06,
+     "fim": 125.46,
+     "casou": true
+    },
+    {
+     "w": "Gate",
+     "ini": 125.46,
+     "fim": 126.1,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 126.1,
+     "fim": 126.22,
+     "casou": true
+    },
+    {
+     "w": "Ecrom.",
+     "ini": 127.06,
+     "fim": 127.9,
+     "casou": false
+    },
+    {
+     "w": "E",
+     "ini": 127.9,
+     "fim": 128.58,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 128.58,
+     "fim": 128.66,
+     "casou": true
+    },
+    {
+     "w": "voz",
+     "ini": 128.66,
+     "fim": 128.9,
+     "casou": true
+    },
+    {
+     "w": "que,",
+     "ini": 128.9,
+     "fim": 129.16,
+     "casou": true
+    },
+    {
+     "w": "durante",
+     "ini": 129.7,
+     "fim": 129.96,
+     "casou": true
+    },
+    {
+     "w": "quarenta",
+     "ini": 130.14,
+     "fim": 130.32,
+     "casou": false
+    },
+    {
+     "w": "dias,",
+     "ini": 130.32,
+     "fim": 130.86,
+     "casou": true
+    },
+    {
+     "w": "dominou",
+     "ini": 131.32,
+     "fim": 131.68,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 131.68,
+     "fim": 131.82,
+     "casou": true
+    },
+    {
+     "w": "vale,",
+     "ini": 131.82,
+     "fim": 132.08,
+     "casou": true
+    },
+    {
+     "w": "se",
+     "ini": 132.46,
+     "fim": 132.54,
+     "casou": true
+    },
+    {
+     "w": "cala.",
+     "ini": 132.54,
+     "fim": 132.98,
+     "casou": true
+    }
+   ],
+   "frases": [
+    {
+     "texto": "O filisteu avança.",
+     "ini": 0.0,
+     "fim": 1.26
+    },
+    {
+     "texto": "O escudeiro vai à frente dele.",
+     "ini": 2.3,
+     "fim": 4.28
+    },
+    {
+     "texto": "Golias olha, e vê Davi.",
+     "ini": 7.54,
+     "fim": 10.3
+    },
+    {
+     "texto": "E o despreza.",
+     "ini": 10.3,
+     "fim": 12.08
+    },
+    {
+     "texto": "Era jovem, ruivo, de boa aparência.",
+     "ini": 13.12,
+     "fim": 16.16
+    },
+    {
+     "texto": "Ele diz:",
+     "ini": 17.96,
+     "fim": 18.5
+    },
+    {
+     "texto": "sou eu algum cão, para você vir a mim com pau?",
+     "ini": 18.96,
+     "fim": 21.74
+    },
+    {
+     "texto": "E amaldiçoa Davi pelos seus deuses.",
+     "ini": 22.54,
+     "fim": 25.76
+    },
+    {
+     "texto": "Vem cá, diz ele, e darei a tua carne às aves do céu e às feras do campo.",
+     "ini": 26.62,
+     "fim": 31.68
+    },
+    {
+     "texto": "É nesse momento que Davi dá a resposta que explica o resto.",
+     "ini": 33.14,
+     "fim": 38.02
+    },
+    {
+     "texto": "Você vem a mim com espada, com lança e com escudo.",
+     "ini": 39.84,
+     "fim": 43.54
+    },
+    {
+     "texto": "Eu vou a você em nome do Senhor dos Exércitos, o Deus dos exércitos de Israel, a quem você desafiou.",
+     "ini": 44.5,
+     "fim": 51.34
+    },
+    {
+     "texto": "Hoje mesmo o Senhor entregará você na minha mão.",
+     "ini": 52.06,
+     "fim": 55.8
+    },
+    {
+     "texto": "E toda esta multidão saberá que o Senhor não salva com espada, nem com lança.",
+     "ini": 56.66,
+     "fim": 61.84
+    },
+    {
+     "texto": "Porque a guerra é do Senhor.",
+     "ini": 62.86,
+     "fim": 64.74
+    },
+    {
+     "texto": "O filisteu se levanta, e avança.",
+     "ini": 66.58,
+     "fim": 69.1
+    },
+    {
+     "texto": "Davi corre.",
+     "ini": 70.96,
+     "fim": 72.3
+    },
+    {
+     "texto": "Em direção à linha.",
+     "ini": 72.3,
+     "fim": 74.64
+    },
+    {
+     "texto": "Em direção a ele.",
+     "ini": 75.6,
+     "fim": 78.02
+    },
+    {
+     "texto": "Põe a mão na bolsa.",
+     "ini": 79.56,
+     "fim": 81.36
+    },
+    {
+     "texto": "Tira uma pedra.",
+     "ini": 82.34,
+     "fim": 83.84
+    },
+    {
+     "texto": "Lança com a funda.",
+     "ini": 86.62,
+     "fim": 88.46
+    },
+    {
+     "texto": "E fere o filisteu na testa.",
+     "ini": 88.46,
+     "fim": 93.48
+    },
+    {
+     "texto": "Ele cai de bruços, no chão.",
+     "ini": 94.88,
+     "fim": 96.74
+    },
+    {
+     "texto": "Davi não tinha espada na mão.",
+     "ini": 99.46,
+     "fim": 101.36
+    },
+    {
+     "texto": "Então corre até Golias, toma a espada dele, e o mata com ela.",
+     "ini": 102.14,
+     "fim": 106.56
+    },
+    {
+     "texto": "Quando os filisteus veem que o seu campeão está morto, fogem.",
+     "ini": 108.62,
+     "fim": 113.72
+    },
+    {
+     "texto": "Os homens de Israel e de Judá se levantam, gritam, e perseguem os filisteus até as portas de Ecrom.",
+     "ini": 114.84,
+     "fim": 122.26
+    },
+    {
+     "texto": "Os feridos caem pelo caminho, de Saaraim até Gate e Ecrom.",
+     "ini": 122.26,
+     "fim": 127.9
+    },
+    {
+     "texto": "E a voz que, durante quarenta dias, dominou o vale, se cala.",
+     "ini": 127.9,
+     "fim": 132.98
+    }
+   ],
+   "cobertura": 0.984,
+   "palavras_asr": 247
+  },
+  "C7": {
+   "duracao_s": 135.73,
+   "inicio_global_s": 695.08,
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fim": 0.2,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 0.2,
+     "fim": 0.58,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 0.58,
+     "fim": 0.82,
+     "casou": true
+    },
+    {
+     "w": "Primeiro",
+     "ini": 0.82,
+     "fim": 1.16,
+     "casou": true
+    },
+    {
+     "w": "Samuel",
+     "ini": 1.16,
+     "fim": 1.48,
+     "casou": true
+    },
+    {
+     "w": "conta",
+     "ini": 1.48,
+     "fim": 2.0,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 2.0,
+     "fim": 2.24,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 2.24,
+     "fim": 2.32,
+     "casou": true
+    },
+    {
+     "w": "aconteceu.",
+     "ini": 2.32,
+     "fim": 2.88,
+     "casou": true
+    },
+    {
+     "w": "Outros",
+     "ini": 3.66,
+     "fim": 4.82,
+     "casou": true
+    },
+    {
+     "w": "textos",
+     "ini": 4.82,
+     "fim": 5.38,
+     "casou": true
+    },
+    {
+     "w": "ajudam",
+     "ini": 5.38,
+     "fim": 5.92,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 5.92,
+     "fim": 6.06,
+     "casou": true
+    },
+    {
+     "w": "entender.",
+     "ini": 6.06,
+     "fim": 6.46,
+     "casou": true
+    },
+    {
+     "w": "No",
+     "ini": 8.22,
+     "fim": 8.9,
+     "casou": true
+    },
+    {
+     "w": "capítulo",
+     "ini": 8.9,
+     "fim": 9.4,
+     "casou": true
+    },
+    {
+     "w": "anterior,",
+     "ini": 9.4,
+     "fim": 9.82,
+     "casou": true
+    },
+    {
+     "w": "Samuel",
+     "ini": 10.36,
+     "fim": 10.82,
+     "casou": true
+    },
+    {
+     "w": "já",
+     "ini": 10.82,
+     "fim": 11.16,
+     "casou": true
+    },
+    {
+     "w": "tinha",
+     "ini": 11.16,
+     "fim": 11.4,
+     "casou": true
+    },
+    {
+     "w": "ungido",
+     "ini": 11.4,
+     "fim": 11.78,
+     "casou": true
+    },
+    {
+     "w": "Davi,",
+     "ini": 11.78,
+     "fim": 12.24,
+     "casou": true
+    },
+    {
+     "w": "no",
+     "ini": 12.24,
+     "fim": 12.52,
+     "casou": true
+    },
+    {
+     "w": "meio",
+     "ini": 12.52,
+     "fim": 12.74,
+     "casou": true
+    },
+    {
+     "w": "dos",
+     "ini": 12.74,
+     "fim": 12.98,
+     "casou": true
+    },
+    {
+     "w": "irmãos.",
+     "ini": 12.98,
+     "fim": 13.46,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 14.46,
+     "fim": 14.62,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 14.62,
+     "fim": 14.74,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 14.74,
+     "fim": 14.96,
+     "casou": true
+    },
+    {
+     "w": "diz",
+     "ini": 14.96,
+     "fim": 15.36,
+     "casou": true
+    },
+    {
+     "w": "que,",
+     "ini": 15.36,
+     "fim": 16.14,
+     "casou": true
+    },
+    {
+     "w": "daquele",
+     "ini": 16.18,
+     "fim": 16.54,
+     "casou": true
+    },
+    {
+     "w": "dia",
+     "ini": 16.54,
+     "fim": 16.88,
+     "casou": true
+    },
+    {
+     "w": "em",
+     "ini": 16.88,
+     "fim": 17.02,
+     "casou": true
+    },
+    {
+     "w": "diante,",
+     "ini": 17.02,
+     "fim": 17.46,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 18.16,
+     "fim": 18.24,
+     "casou": true
+    },
+    {
+     "w": "Espírito",
+     "ini": 18.24,
+     "fim": 18.78,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 18.78,
+     "fim": 19.02,
+     "casou": true
+    },
+    {
+     "w": "Senhor",
+     "ini": 19.02,
+     "fim": 19.34,
+     "casou": true
+    },
+    {
+     "w": "desceu",
+     "ini": 19.34,
+     "fim": 19.86,
+     "casou": true
+    },
+    {
+     "w": "sobre",
+     "ini": 19.86,
+     "fim": 20.2,
+     "casou": true
+    },
+    {
+     "w": "ele.",
+     "ini": 20.2,
+     "fim": 20.5,
+     "casou": true
+    },
+    {
+     "w": "Isso",
+     "ini": 21.58,
+     "fim": 21.98,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 21.98,
+     "fim": 22.2,
+     "casou": true
+    },
+    {
+     "w": "é",
+     "ini": 22.2,
+     "fim": 22.4,
+     "casou": true
+    },
+    {
+     "w": "dito",
+     "ini": 22.4,
+     "fim": 22.62,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 22.62,
+     "fim": 22.78,
+     "casou": true
+    },
+    {
+     "w": "novo",
+     "ini": 22.78,
+     "fim": 23.1,
+     "casou": true
+    },
+    {
+     "w": "no",
+     "ini": 23.1,
+     "fim": 23.34,
+     "casou": true
+    },
+    {
+     "w": "capítulo",
+     "ini": 23.34,
+     "fim": 23.8,
+     "casou": true
+    },
+    {
+     "w": "dezessete.",
+     "ini": 24.45,
+     "fim": 25.1,
+     "casou": false
+    },
+    {
+     "w": "Muitos",
+     "ini": 25.1,
+     "fim": 25.44,
+     "casou": true
+    },
+    {
+     "w": "leitores",
+     "ini": 25.44,
+     "fim": 25.88,
+     "casou": true
+    },
+    {
+     "w": "ligam",
+     "ini": 25.88,
+     "fim": 26.32,
+     "casou": true
+    },
+    {
+     "w": "as",
+     "ini": 26.32,
+     "fim": 26.48,
+     "casou": true
+    },
+    {
+     "w": "duas",
+     "ini": 26.48,
+     "fim": 26.64,
+     "casou": true
+    },
+    {
+     "w": "cenas.",
+     "ini": 26.64,
+     "fim": 27.08,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 28.04,
+     "fim": 28.4,
+     "casou": true
+    },
+    {
+     "w": "próprio",
+     "ini": 28.4,
+     "fim": 28.8,
+     "casou": true
+    },
+    {
+     "w": "capítulo",
+     "ini": 28.8,
+     "fim": 29.38,
+     "casou": true
+    },
+    {
+     "w": "dezessete",
+     "ini": 29.66,
+     "fim": 29.94,
+     "casou": false
+    },
+    {
+     "w": "não",
+     "ini": 29.94,
+     "fim": 30.4,
+     "casou": true
+    },
+    {
+     "w": "faz",
+     "ini": 30.4,
+     "fim": 30.72,
+     "casou": true
+    },
+    {
+     "w": "essa",
+     "ini": 30.72,
+     "fim": 30.94,
+     "casou": true
+    },
+    {
+     "w": "ligação.",
+     "ini": 30.94,
+     "fim": 31.38,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 32.94,
+     "fim": 33.62,
+     "casou": true
+    },
+    {
+     "w": "Salmo",
+     "ini": 33.62,
+     "fim": 33.96,
+     "casou": true
+    },
+    {
+     "w": "cento",
+     "ini": 34.07,
+     "fim": 34.18,
+     "casou": false
+    },
+    {
+     "w": "e",
+     "ini": 34.18,
+     "fim": 34.29,
+     "casou": false
+    },
+    {
+     "w": "quarenta",
+     "ini": 34.29,
+     "fim": 34.4,
+     "casou": false
+    },
+    {
+     "w": "e",
+     "ini": 34.4,
+     "fim": 34.51,
+     "casou": false
+    },
+    {
+     "w": "quatro",
+     "ini": 34.51,
+     "fim": 34.62,
+     "casou": false
+    },
+    {
+     "w": "começa",
+     "ini": 34.62,
+     "fim": 35.56,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 35.56,
+     "fim": 35.98,
+     "casou": true
+    },
+    {
+     "w": "palavras",
+     "ini": 35.98,
+     "fim": 36.3,
+     "casou": true
+    },
+    {
+     "w": "atribuídas",
+     "ini": 36.3,
+     "fim": 37.0,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 37.0,
+     "fim": 37.14,
+     "casou": true
+    },
+    {
+     "w": "Davi:",
+     "ini": 37.14,
+     "fim": 37.48,
+     "casou": true
+    },
+    {
+     "w": "bendito",
+     "ini": 38.14,
+     "fim": 38.5,
+     "casou": true
+    },
+    {
+     "w": "seja",
+     "ini": 38.5,
+     "fim": 38.7,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 38.7,
+     "fim": 38.86,
+     "casou": true
+    },
+    {
+     "w": "Senhor,",
+     "ini": 38.86,
+     "fim": 39.16,
+     "casou": true
+    },
+    {
+     "w": "minha",
+     "ini": 39.54,
+     "fim": 39.62,
+     "casou": true
+    },
+    {
+     "w": "rocha,",
+     "ini": 39.62,
+     "fim": 40.12,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 40.6,
+     "fim": 40.64,
+     "casou": true
+    },
+    {
+     "w": "ensina",
+     "ini": 40.64,
+     "fim": 40.94,
+     "casou": true
+    },
+    {
+     "w": "as",
+     "ini": 40.94,
+     "fim": 41.08,
+     "casou": true
+    },
+    {
+     "w": "minhas",
+     "ini": 41.08,
+     "fim": 41.28,
+     "casou": true
+    },
+    {
+     "w": "mãos",
+     "ini": 41.28,
+     "fim": 41.64,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 41.64,
+     "fim": 41.8,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 41.8,
+     "fim": 41.92,
+     "casou": true
+    },
+    {
+     "w": "peleja,",
+     "ini": 41.92,
+     "fim": 42.4,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 42.4,
+     "fim": 42.78,
+     "casou": true
+    },
+    {
+     "w": "os",
+     "ini": 42.78,
+     "fim": 42.9,
+     "casou": true
+    },
+    {
+     "w": "meus",
+     "ini": 42.9,
+     "fim": 43.04,
+     "casou": true
+    },
+    {
+     "w": "dedos",
+     "ini": 43.04,
+     "fim": 43.36,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 43.36,
+     "fim": 43.56,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 43.56,
+     "fim": 43.7,
+     "casou": true
+    },
+    {
+     "w": "guerra.",
+     "ini": 43.7,
+     "fim": 43.94,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 54.26,
+     "fim": 54.92,
+     "casou": true
+    },
+    {
+     "w": "salmo",
+     "ini": 54.92,
+     "fim": 55.58,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 55.58,
+     "fim": 55.72,
+     "casou": true
+    },
+    {
+     "w": "fala",
+     "ini": 55.72,
+     "fim": 56.04,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 56.04,
+     "fim": 56.26,
+     "casou": true
+    },
+    {
+     "w": "Golias,",
+     "ini": 56.26,
+     "fim": 56.8,
+     "casou": true
+    },
+    {
+     "w": "mas",
+     "ini": 57.14,
+     "fim": 57.38,
+     "casou": true
+    },
+    {
+     "w": "mostra",
+     "ini": 57.38,
+     "fim": 57.8,
+     "casou": true
+    },
+    {
+     "w": "como",
+     "ini": 57.8,
+     "fim": 58.06,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 58.06,
+     "fim": 58.48,
+     "casou": true
+    },
+    {
+     "w": "entendia",
+     "ini": 58.48,
+     "fim": 59.0,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 59.0,
+     "fim": 59.14,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 59.14,
+     "fim": 59.22,
+     "casou": true
+    },
+    {
+     "w": "sabia",
+     "ini": 59.22,
+     "fim": 59.52,
+     "casou": true
+    },
+    {
+     "w": "fazer:",
+     "ini": 59.52,
+     "fim": 59.96,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 60.44,
+     "fim": 60.52,
+     "casou": true
+    },
+    {
+     "w": "era",
+     "ini": 60.52,
+     "fim": 60.74,
+     "casou": true
+    },
+    {
+     "w": "só",
+     "ini": 60.74,
+     "fim": 60.92,
+     "casou": true
+    },
+    {
+     "w": "dele.",
+     "ini": 60.92,
+     "fim": 61.18,
+     "casou": true
+    },
+    {
+     "w": "Em",
+     "ini": 62.8,
+     "fim": 63.46,
+     "casou": true
+    },
+    {
+     "w": "Hebreus",
+     "ini": 63.46,
+     "fim": 63.9,
+     "casou": true
+    },
+    {
+     "w": "onze,",
+     "ini": 64.31,
+     "fim": 64.72,
+     "casou": false
+    },
+    {
+     "w": "Davi",
+     "ini": 64.72,
+     "fim": 64.94,
+     "casou": true
+    },
+    {
+     "w": "aparece",
+     "ini": 64.94,
+     "fim": 65.3,
+     "casou": true
+    },
+    {
+     "w": "numa",
+     "ini": 65.3,
+     "fim": 65.6,
+     "casou": true
+    },
+    {
+     "w": "lista",
+     "ini": 65.6,
+     "fim": 65.92,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 65.92,
+     "fim": 66.1,
+     "casou": true
+    },
+    {
+     "w": "nomes",
+     "ini": 66.1,
+     "fim": 66.5,
+     "casou": true
+    },
+    {
+     "w": "que,",
+     "ini": 66.5,
+     "fim": 66.68,
+     "casou": true
+    },
+    {
+     "w": "pela",
+     "ini": 67.04,
+     "fim": 67.16,
+     "casou": true
+    },
+    {
+     "w": "fé,",
+     "ini": 67.16,
+     "fim": 67.46,
+     "casou": true
+    },
+    {
+     "w": "venceram",
+     "ini": 67.82,
+     "fim": 68.18,
+     "casou": true
+    },
+    {
+     "w": "reinos.",
+     "ini": 68.18,
+     "fim": 68.62,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 69.36,
+     "fim": 69.72,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 69.72,
+     "fim": 69.92,
+     "casou": true
+    },
+    {
+     "w": "une",
+     "ini": 69.92,
+     "fim": 70.18,
+     "casou": true
+    },
+    {
+     "w": "esses",
+     "ini": 70.18,
+     "fim": 70.48,
+     "casou": true
+    },
+    {
+     "w": "nomes,",
+     "ini": 70.48,
+     "fim": 71.12,
+     "casou": true
+    },
+    {
+     "w": "no",
+     "ini": 71.12,
+     "fim": 71.36,
+     "casou": true
+    },
+    {
+     "w": "texto,",
+     "ini": 71.36,
+     "fim": 71.72,
+     "casou": true
+    },
+    {
+     "w": "é",
+     "ini": 71.72,
+     "fim": 72.12,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 72.12,
+     "fim": 72.28,
+     "casou": true
+    },
+    {
+     "w": "fé,",
+     "ini": 72.28,
+     "fim": 72.46,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 72.82,
+     "fim": 73.0,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 73.0,
+     "fim": 73.14,
+     "casou": true
+    },
+    {
+     "w": "força.",
+     "ini": 73.14,
+     "fim": 73.52,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 74.58,
+     "fim": 74.92,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 74.92,
+     "fim": 75.0,
+     "casou": true
+    },
+    {
+     "w": "mesmo",
+     "ini": 75.0,
+     "fim": 75.28,
+     "casou": true
+    },
+    {
+     "w": "capítulo",
+     "ini": 75.28,
+     "fim": 75.9,
+     "casou": true
+    },
+    {
+     "w": "lista",
+     "ini": 75.9,
+     "fim": 76.34,
+     "casou": true
+    },
+    {
+     "w": "também",
+     "ini": 76.34,
+     "fim": 76.88,
+     "casou": true
+    },
+    {
+     "w": "quem",
+     "ini": 76.88,
+     "fim": 77.24,
+     "casou": true
+    },
+    {
+     "w": "sofreu,",
+     "ini": 77.24,
+     "fim": 77.9,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 77.9,
+     "fim": 78.5,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 78.5,
+     "fim": 78.68,
+     "casou": true
+    },
+    {
+     "w": "viu",
+     "ini": 78.68,
+     "fim": 79.02,
+     "casou": true
+    },
+    {
+     "w": "livramento.",
+     "ini": 79.02,
+     "fim": 79.8,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 82.24,
+     "fim": 82.6,
+     "casou": true
+    },
+    {
+     "w": "agora,",
+     "ini": 82.6,
+     "fim": 82.96,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 83.54,
+     "fim": 83.66,
+     "casou": true
+    },
+    {
+     "w": "segunda",
+     "ini": 83.66,
+     "fim": 84.02,
+     "casou": true
+    },
+    {
+     "w": "promessa.",
+     "ini": 84.02,
+     "fim": 84.72,
+     "casou": true
+    },
+    {
+     "w": "Em",
+     "ini": 85.6,
+     "fim": 85.82,
+     "casou": true
+    },
+    {
+     "w": "Segundo",
+     "ini": 85.82,
+     "fim": 86.16,
+     "casou": true
+    },
+    {
+     "w": "Samuel",
+     "ini": 86.16,
+     "fim": 86.52,
+     "casou": true
+    },
+    {
+     "w": "vinte",
+     "ini": 86.93,
+     "fim": 87.34,
+     "casou": false
+    },
+    {
+     "w": "e",
+     "ini": 87.34,
+     "fim": 87.75,
+     "casou": false
+    },
+    {
+     "w": "um,",
+     "ini": 87.75,
+     "fim": 88.16,
+     "casou": false
+    },
+    {
+     "w": "o",
+     "ini": 88.16,
+     "fim": 88.24,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 88.24,
+     "fim": 88.46,
+     "casou": true
+    },
+    {
+     "w": "diz",
+     "ini": 88.46,
+     "fim": 88.8,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 88.8,
+     "fim": 89.12,
+     "casou": true
+    },
+    {
+     "w": "Elanã,",
+     "ini": 89.12,
+     "fim": 89.62,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 90.02,
+     "fim": 90.22,
+     "casou": true
+    },
+    {
+     "w": "Belém,",
+     "ini": 90.22,
+     "fim": 90.64,
+     "casou": true
+    },
+    {
+     "w": "matou",
+     "ini": 90.64,
+     "fim": 91.46,
+     "casou": true
+    },
+    {
+     "w": "Golias,",
+     "ini": 91.46,
+     "fim": 92.12,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 92.12,
+     "fim": 92.36,
+     "casou": true
+    },
+    {
+     "w": "Gate.",
+     "ini": 92.36,
+     "fim": 92.94,
+     "casou": true
+    },
+    {
+     "w": "Já",
+     "ini": 93.24,
+     "fim": 93.54,
+     "casou": true
+    },
+    {
+     "w": "Primeira",
+     "ini": 93.6,
+     "fim": 93.82,
+     "casou": true
+    },
+    {
+     "w": "Crônicas",
+     "ini": 93.82,
+     "fim": 94.4,
+     "casou": true
+    },
+    {
+     "w": "vinte",
+     "ini": 95.1,
+     "fim": 95.8,
+     "casou": false
+    },
+    {
+     "w": "diz",
+     "ini": 95.8,
+     "fim": 96.22,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 96.22,
+     "fim": 96.42,
+     "casou": true
+    },
+    {
+     "w": "Elanã",
+     "ini": 96.42,
+     "fim": 96.88,
+     "casou": true
+    },
+    {
+     "w": "matou",
+     "ini": 96.88,
+     "fim": 97.48,
+     "casou": true
+    },
+    {
+     "w": "Lami,",
+     "ini": 97.48,
+     "fim": 97.8,
+     "casou": true
+    },
+    {
+     "w": "irmão",
+     "ini": 98.12,
+     "fim": 98.38,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 98.38,
+     "fim": 98.5,
+     "casou": true
+    },
+    {
+     "w": "Golias.",
+     "ini": 98.5,
+     "fim": 99.08,
+     "casou": true
+    },
+    {
+     "w": "Estudiosos",
+     "ini": 99.92,
+     "fim": 100.76,
+     "casou": true
+    },
+    {
+     "w": "propõem",
+     "ini": 100.76,
+     "fim": 101.46,
+     "casou": true
+    },
+    {
+     "w": "explicações",
+     "ini": 101.46,
+     "fim": 102.1,
+     "casou": true
+    },
+    {
+     "w": "diferentes,",
+     "ini": 102.1,
+     "fim": 102.56,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 102.56,
+     "fim": 103.48,
+     "casou": true
+    },
+    {
+     "w": "nenhuma",
+     "ini": 103.48,
+     "fim": 103.84,
+     "casou": true
+    },
+    {
+     "w": "é",
+     "ini": 103.84,
+     "fim": 104.14,
+     "casou": true
+    },
+    {
+     "w": "consenso.",
+     "ini": 104.14,
+     "fim": 104.86,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 105.76,
+     "fim": 105.88,
+     "casou": true
+    },
+    {
+     "w": "texto,",
+     "ini": 105.88,
+     "fim": 106.3,
+     "casou": true
+    },
+    {
+     "w": "por",
+     "ini": 106.9,
+     "fim": 107.16,
+     "casou": true
+    },
+    {
+     "w": "si,",
+     "ini": 107.16,
+     "fim": 107.46,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 107.88,
+     "fim": 108.0,
+     "casou": true
+    },
+    {
+     "w": "resolve.",
+     "ini": 108.0,
+     "fim": 108.5,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 109.2,
+     "fim": 109.56,
+     "casou": true
+    },
+    {
+     "w": "eu",
+     "ini": 109.56,
+     "fim": 109.66,
+     "casou": true
+    },
+    {
+     "w": "prefiro",
+     "ini": 109.66,
+     "fim": 110.06,
+     "casou": true
+    },
+    {
+     "w": "te",
+     "ini": 110.06,
+     "fim": 110.22,
+     "casou": true
+    },
+    {
+     "w": "dizer",
+     "ini": 110.22,
+     "fim": 110.48,
+     "casou": true
+    },
+    {
+     "w": "isso",
+     "ini": 110.48,
+     "fim": 110.9,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 110.9,
+     "fim": 111.38,
+     "casou": true
+    },
+    {
+     "w": "fingir",
+     "ini": 111.38,
+     "fim": 111.86,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 111.86,
+     "fim": 112.0,
+     "casou": true
+    },
+    {
+     "w": "resolve.",
+     "ini": 112.0,
+     "fim": 112.5,
+     "casou": true
+    },
+    {
+     "w": "Uma",
+     "ini": 114.06,
+     "fim": 114.48,
+     "casou": true
+    },
+    {
+     "w": "última",
+     "ini": 114.48,
+     "fim": 114.9,
+     "casou": true
+    },
+    {
+     "w": "coisa.",
+     "ini": 114.9,
+     "fim": 115.34,
+     "casou": true
+    },
+    {
+     "w": "O",
+     "ini": 116.58,
+     "fim": 116.98,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 116.98,
+     "fim": 117.38,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 117.38,
+     "fim": 117.9,
+     "casou": true
+    },
+    {
+     "w": "promete",
+     "ini": 117.9,
+     "fim": 118.4,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 118.4,
+     "fim": 118.5,
+     "casou": true
+    },
+    {
+     "w": "todo",
+     "ini": 118.5,
+     "fim": 118.7,
+     "casou": true
+    },
+    {
+     "w": "gigante",
+     "ini": 118.7,
+     "fim": 119.14,
+     "casou": true
+    },
+    {
+     "w": "cai.",
+     "ini": 119.14,
+     "fim": 119.44,
+     "casou": true
+    },
+    {
+     "w": "Ele",
+     "ini": 120.64,
+     "fim": 120.98,
+     "casou": true
+    },
+    {
+     "w": "conta",
+     "ini": 120.98,
+     "fim": 121.46,
+     "casou": true
+    },
+    {
+     "w": "que,",
+     "ini": 121.46,
+     "fim": 121.74,
+     "casou": true
+    },
+    {
+     "w": "naquele",
+     "ini": 122.22,
+     "fim": 122.62,
+     "casou": true
+    },
+    {
+     "w": "dia,",
+     "ini": 122.62,
+     "fim": 123.04,
+     "casou": true
+    },
+    {
+     "w": "em",
+     "ini": 123.26,
+     "fim": 123.42,
+     "casou": true
+    },
+    {
+     "w": "nome",
+     "ini": 123.42,
+     "fim": 123.62,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 123.62,
+     "fim": 123.8,
+     "casou": true
+    },
+    {
+     "w": "Senhor,",
+     "ini": 123.8,
+     "fim": 124.12,
+     "casou": true
+    },
+    {
+     "w": "naquele",
+     "ini": 124.72,
+     "fim": 125.0,
+     "casou": true
+    },
+    {
+     "w": "vale,",
+     "ini": 125.0,
+     "fim": 125.4,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 125.76,
+     "fim": 126.08,
+     "casou": true
+    },
+    {
+     "w": "venceu.",
+     "ini": 126.08,
+     "fim": 126.7,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 127.32,
+     "fim": 127.56,
+     "casou": true
+    },
+    {
+     "w": "diz",
+     "ini": 127.56,
+     "fim": 127.82,
+     "casou": true
+    },
+    {
+     "w": "por",
+     "ini": 127.82,
+     "fim": 128.12,
+     "casou": true
+    },
+    {
+     "w": "quê,",
+     "ini": 128.12,
+     "fim": 128.36,
+     "casou": true
+    },
+    {
+     "w": "nas",
+     "ini": 128.8,
+     "fim": 129.06,
+     "casou": true
+    },
+    {
+     "w": "palavras",
+     "ini": 129.06,
+     "fim": 129.56,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 129.56,
+     "fim": 129.84,
+     "casou": true
+    },
+    {
+     "w": "próprio",
+     "ini": 129.84,
+     "fim": 130.14,
+     "casou": true
+    },
+    {
+     "w": "Davi:",
+     "ini": 130.14,
+     "fim": 130.9,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 131.96,
+     "fim": 132.28,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 132.28,
+     "fim": 132.46,
+     "casou": true
+    },
+    {
+     "w": "toda",
+     "ini": 132.46,
+     "fim": 132.72,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 132.72,
+     "fim": 132.98,
+     "casou": true
+    },
+    {
+     "w": "terra",
+     "ini": 132.98,
+     "fim": 133.12,
+     "casou": true
+    },
+    {
+     "w": "saiba",
+     "ini": 133.12,
+     "fim": 133.62,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 133.62,
+     "fim": 133.8,
+     "casou": true
+    },
+    {
+     "w": "há",
+     "ini": 133.85,
+     "fim": 133.9,
+     "casou": false
+    },
+    {
+     "w": "Deus",
+     "ini": 133.9,
+     "fim": 134.16,
+     "casou": true
+    },
+    {
+     "w": "em",
+     "ini": 134.16,
+     "fim": 134.34,
+     "casou": true
+    },
+    {
+     "w": "Israel.",
+     "ini": 134.34,
+     "fim": 134.64,
+     "casou": true
+    }
+   ],
+   "frases": [
+    {
+     "texto": "O texto de Primeiro Samuel conta o que aconteceu.",
+     "ini": 0.0,
+     "fim": 2.88
+    },
+    {
+     "texto": "Outros textos ajudam a entender.",
+     "ini": 3.66,
+     "fim": 6.46
+    },
+    {
+     "texto": "No capítulo anterior, Samuel já tinha ungido Davi, no meio dos irmãos.",
+     "ini": 8.22,
+     "fim": 13.46
+    },
+    {
+     "texto": "E o texto diz que, daquele dia em diante, o Espírito do Senhor desceu sobre ele.",
+     "ini": 14.46,
+     "fim": 20.5
+    },
+    {
+     "texto": "Isso não é dito de novo no capítulo dezessete.",
+     "ini": 21.58,
+     "fim": 25.1
+    },
+    {
+     "texto": "Muitos leitores ligam as duas cenas.",
+     "ini": 25.1,
+     "fim": 27.08
+    },
+    {
+     "texto": "O próprio capítulo dezessete não faz essa ligação.",
+     "ini": 28.04,
+     "fim": 31.38
+    },
+    {
+     "texto": "O Salmo cento e quarenta e quatro começa com palavras atribuídas a Davi:",
+     "ini": 32.94,
+     "fim": 37.48
+    },
+    {
+     "texto": "bendito seja o Senhor, minha rocha, que ensina as minhas mãos para a peleja, e os meus dedos para a guerra.",
+     "ini": 38.14,
+     "fim": 43.94
+    },
+    {
+     "texto": "O salmo não fala de Golias, mas mostra como Davi entendia o que sabia fazer:",
+     "ini": 54.26,
+     "fim": 59.96
+    },
+    {
+     "texto": "não era só dele.",
+     "ini": 60.44,
+     "fim": 61.18
+    },
+    {
+     "texto": "Em Hebreus onze, Davi aparece numa lista de nomes que, pela fé, venceram reinos.",
+     "ini": 62.8,
+     "fim": 68.62
+    },
+    {
+     "texto": "O que une esses nomes, no texto, é a fé, não a força.",
+     "ini": 69.36,
+     "fim": 73.52
+    },
+    {
+     "texto": "E o mesmo capítulo lista também quem sofreu, e não viu livramento.",
+     "ini": 74.58,
+     "fim": 79.8
+    },
+    {
+     "texto": "E agora, a segunda promessa.",
+     "ini": 82.24,
+     "fim": 84.72
+    },
+    {
+     "texto": "Em Segundo Samuel vinte e um, o texto diz que Elanã, de Belém, matou Golias, de Gate.",
+     "ini": 85.6,
+     "fim": 92.94
+    },
+    {
+     "texto": "Já Primeira Crônicas vinte diz que Elanã matou Lami, irmão de Golias.",
+     "ini": 93.24,
+     "fim": 99.08
+    },
+    {
+     "texto": "Estudiosos propõem explicações diferentes, e nenhuma é consenso.",
+     "ini": 99.92,
+     "fim": 104.86
+    },
+    {
+     "texto": "O texto, por si, não resolve.",
+     "ini": 105.76,
+     "fim": 108.5
+    },
+    {
+     "texto": "E eu prefiro te dizer isso a fingir que resolve.",
+     "ini": 109.2,
+     "fim": 112.5
+    },
+    {
+     "texto": "Uma última coisa.",
+     "ini": 114.06,
+     "fim": 115.34
+    },
+    {
+     "texto": "O texto não promete que todo gigante cai.",
+     "ini": 116.58,
+     "fim": 119.44
+    },
+    {
+     "texto": "Ele conta que, naquele dia, em nome do Senhor, naquele vale, Davi venceu.",
+     "ini": 120.64,
+     "fim": 126.7
+    },
+    {
+     "texto": "E diz por quê, nas palavras do próprio Davi:",
+     "ini": 127.32,
+     "fim": 130.9
+    },
+    {
+     "texto": "para que toda a terra saiba que há Deus em Israel.",
+     "ini": 131.96,
+     "fim": 134.64
+    }
+   ],
+   "cobertura": 0.95,
+   "palavras_asr": 255
+  },
+  "C8": {
+   "duracao_s": 22.91,
+   "inicio_global_s": 830.81,
+   "palavras": [
+    {
+     "w": "O",
+     "ini": 0.0,
+     "fim": 0.22,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 0.22,
+     "fim": 0.52,
+     "casou": true
+    },
+    {
+     "w": "situa",
+     "ini": 0.52,
+     "fim": 1.04,
+     "casou": true
+    },
+    {
+     "w": "tudo",
+     "ini": 1.04,
+     "fim": 1.28,
+     "casou": true
+    },
+    {
+     "w": "em",
+     "ini": 1.28,
+     "fim": 1.5,
+     "casou": true
+    },
+    {
+     "w": "lugares",
+     "ini": 1.5,
+     "fim": 1.88,
+     "casou": true
+    },
+    {
+     "w": "com",
+     "ini": 1.88,
+     "fim": 2.2,
+     "casou": true
+    },
+    {
+     "w": "nome:",
+     "ini": 2.3,
+     "fim": 2.6,
+     "casou": true
+    },
+    {
+     "w": "Socó,",
+     "ini": 2.9,
+     "fim": 3.36,
+     "casou": true
+    },
+    {
+     "w": "Azeca,",
+     "ini": 3.78,
+     "fim": 4.36,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 4.82,
+     "fim": 4.9,
+     "casou": true
+    },
+    {
+     "w": "vale",
+     "ini": 4.9,
+     "fim": 5.18,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 5.18,
+     "fim": 5.42,
+     "casou": true
+    },
+    {
+     "w": "Elá,",
+     "ini": 5.42,
+     "fim": 5.78,
+     "casou": true
+    },
+    {
+     "w": "em",
+     "ini": 6.12,
+     "fim": 6.22,
+     "casou": true
+    },
+    {
+     "w": "Judá,",
+     "ini": 6.22,
+     "fim": 6.72,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 7.02,
+     "fim": 7.06,
+     "casou": true
+    },
+    {
+     "w": "sudoeste",
+     "ini": 7.28,
+     "fim": 7.7,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 7.7,
+     "fim": 7.96,
+     "casou": true
+    },
+    {
+     "w": "Jerusalém.",
+     "ini": 7.96,
+     "fim": 8.62,
+     "casou": true
+    },
+    {
+     "w": "A",
+     "ini": 9.8,
+     "fim": 9.94,
+     "casou": true
+    },
+    {
+     "w": "região",
+     "ini": 9.94,
+     "fim": 10.34,
+     "casou": true
+    },
+    {
+     "w": "é",
+     "ini": 10.34,
+     "fim": 10.56,
+     "casou": true
+    },
+    {
+     "w": "conhecida,",
+     "ini": 10.56,
+     "fim": 11.2,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 11.2,
+     "fim": 11.92,
+     "casou": true
+    },
+    {
+     "w": "hoje",
+     "ini": 11.92,
+     "fim": 12.2,
+     "casou": true
+    },
+    {
+     "w": "se",
+     "ini": 12.2,
+     "fim": 12.42,
+     "casou": true
+    },
+    {
+     "w": "visita.",
+     "ini": 12.42,
+     "fim": 13.0,
+     "casou": true
+    },
+    {
+     "w": "Mas",
+     "ini": 13.96,
+     "fim": 14.24,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 14.24,
+     "fim": 14.36,
+     "casou": true
+    },
+    {
+     "w": "ponto",
+     "ini": 14.36,
+     "fim": 14.5,
+     "casou": true
+    },
+    {
+     "w": "exato",
+     "ini": 14.5,
+     "fim": 15.0,
+     "casou": true
+    },
+    {
+     "w": "do",
+     "ini": 15.0,
+     "fim": 15.18,
+     "casou": true
+    },
+    {
+     "w": "encontro,",
+     "ini": 15.18,
+     "fim": 15.72,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 16.46,
+     "fim": 16.56,
+     "casou": true
+    },
+    {
+     "w": "texto",
+     "ini": 16.56,
+     "fim": 16.8,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 16.8,
+     "fim": 17.06,
+     "casou": true
+    },
+    {
+     "w": "marca.",
+     "ini": 17.06,
+     "fim": 17.44,
+     "casou": true
+    },
+    {
+     "w": "Prefiro",
+     "ini": 18.44,
+     "fim": 19.0,
+     "casou": true
+    },
+    {
+     "w": "te",
+     "ini": 19.0,
+     "fim": 19.16,
+     "casou": true
+    },
+    {
+     "w": "dizer",
+     "ini": 19.16,
+     "fim": 19.42,
+     "casou": true
+    },
+    {
+     "w": "isso",
+     "ini": 19.42,
+     "fim": 19.82,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 19.82,
+     "fim": 20.02,
+     "casou": true
+    },
+    {
+     "w": "vender",
+     "ini": 20.02,
+     "fim": 20.3,
+     "casou": true
+    },
+    {
+     "w": "uma",
+     "ini": 20.3,
+     "fim": 20.52,
+     "casou": true
+    },
+    {
+     "w": "certeza.",
+     "ini": 20.52,
+     "fim": 20.92,
+     "casou": true
+    }
+   ],
+   "frases": [
+    {
+     "texto": "O texto situa tudo em lugares com nome:",
+     "ini": 0.0,
+     "fim": 2.6
+    },
+    {
+     "texto": "Socó, Azeca, o vale de Elá, em Judá, a sudoeste de Jerusalém.",
+     "ini": 2.9,
+     "fim": 8.62
+    },
+    {
+     "texto": "A região é conhecida, e hoje se visita.",
+     "ini": 9.8,
+     "fim": 13.0
+    },
+    {
+     "texto": "Mas o ponto exato do encontro, o texto não marca.",
+     "ini": 13.96,
+     "fim": 17.44
+    },
+    {
+     "texto": "Prefiro te dizer isso a vender uma certeza.",
+     "ini": 18.44,
+     "fim": 20.92
+    }
+   ],
+   "cobertura": 1.0,
+   "palavras_asr": 48
+  },
+  "C9": {
+   "duracao_s": 46.35,
+   "inicio_global_s": 853.72,
+   "palavras": [
+    {
+     "w": "Volte",
+     "ini": 0.0,
+     "fim": 0.46,
+     "casou": true
+    },
+    {
+     "w": "à",
+     "ini": 0.46,
+     "fim": 0.64,
+     "casou": true
+    },
+    {
+     "w": "primeira",
+     "ini": 0.64,
+     "fim": 0.92,
+     "casou": true
+    },
+    {
+     "w": "cena.",
+     "ini": 0.92,
+     "fim": 1.38,
+     "casou": true
+    },
+    {
+     "w": "Quarenta",
+     "ini": 3.56,
+     "fim": 4.2,
+     "casou": true
+    },
+    {
+     "w": "dias",
+     "ini": 4.2,
+     "fim": 4.5,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 4.5,
+     "fim": 4.72,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 4.72,
+     "fim": 4.84,
+     "casou": true
+    },
+    {
+     "w": "grito,",
+     "ini": 4.84,
+     "fim": 5.24,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 5.68,
+     "fim": 5.9,
+     "casou": true
+    },
+    {
+     "w": "manhã",
+     "ini": 5.9,
+     "fim": 6.32,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 6.32,
+     "fim": 6.56,
+     "casou": true
+    },
+    {
+     "w": "de",
+     "ini": 6.56,
+     "fim": 6.68,
+     "casou": true
+    },
+    {
+     "w": "tarde.",
+     "ini": 6.68,
+     "fim": 7.12,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 8.14,
+     "fim": 8.4,
+     "casou": true
+    },
+    {
+     "w": "um",
+     "ini": 8.4,
+     "fim": 8.52,
+     "casou": true
+    },
+    {
+     "w": "exército",
+     "ini": 8.52,
+     "fim": 9.02,
+     "casou": true
+    },
+    {
+     "w": "inteiro",
+     "ini": 9.02,
+     "fim": 9.5,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 9.5,
+     "fim": 9.78,
+     "casou": true
+    },
+    {
+     "w": "ouvia,",
+     "ini": 9.78,
+     "fim": 10.22,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 10.22,
+     "fim": 10.8,
+     "casou": true
+    },
+    {
+     "w": "se",
+     "ini": 10.8,
+     "fim": 10.9,
+     "casou": true
+    },
+    {
+     "w": "calava.",
+     "ini": 10.9,
+     "fim": 11.4,
+     "casou": true
+    },
+    {
+     "w": "Davi",
+     "ini": 13.32,
+     "fim": 13.84,
+     "casou": true
+    },
+    {
+     "w": "não",
+     "ini": 13.84,
+     "fim": 14.42,
+     "casou": true
+    },
+    {
+     "w": "era",
+     "ini": 14.42,
+     "fim": 14.68,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 14.68,
+     "fim": 14.78,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 14.78,
+     "fim": 14.86,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 14.86,
+     "fim": 15.0,
+     "casou": true
+    },
+    {
+     "w": "vale",
+     "ini": 15.0,
+     "fim": 15.18,
+     "casou": true
+    },
+    {
+     "w": "esperava.",
+     "ini": 15.18,
+     "fim": 15.8,
+     "casou": true
+    },
+    {
+     "w": "Era",
+     "ini": 16.88,
+     "fim": 17.34,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 17.34,
+     "fim": 17.54,
+     "casou": true
+    },
+    {
+     "w": "que,",
+     "ini": 17.54,
+     "fim": 17.72,
+     "casou": true
+    },
+    {
+     "w": "ao",
+     "ini": 18.16,
+     "fim": 18.32,
+     "casou": true
+    },
+    {
+     "w": "ouvir",
+     "ini": 18.32,
+     "fim": 18.64,
+     "casou": true
+    },
+    {
+     "w": "aquele",
+     "ini": 18.64,
+     "fim": 18.82,
+     "casou": true
+    },
+    {
+     "w": "homem,",
+     "ini": 18.82,
+     "fim": 19.22,
+     "casou": true
+    },
+    {
+     "w": "viu",
+     "ini": 19.74,
+     "fim": 19.88,
+     "casou": true
+    },
+    {
+     "w": "nele",
+     "ini": 19.88,
+     "fim": 20.22,
+     "casou": true
+    },
+    {
+     "w": "uma",
+     "ini": 20.22,
+     "fim": 20.4,
+     "casou": true
+    },
+    {
+     "w": "afronta",
+     "ini": 20.4,
+     "fim": 20.88,
+     "casou": true
+    },
+    {
+     "w": "ao",
+     "ini": 20.88,
+     "fim": 20.98,
+     "casou": true
+    },
+    {
+     "w": "Deus",
+     "ini": 20.98,
+     "fim": 21.08,
+     "casou": true
+    },
+    {
+     "w": "vivo.",
+     "ini": 21.08,
+     "fim": 21.46,
+     "casou": true
+    },
+    {
+     "w": "Agora",
+     "ini": 23.62,
+     "fim": 24.26,
+     "casou": true
+    },
+    {
+     "w": "uma",
+     "ini": 24.26,
+     "fim": 24.56,
+     "casou": true
+    },
+    {
+     "w": "pergunta,",
+     "ini": 24.56,
+     "fim": 24.98,
+     "casou": true
+    },
+    {
+     "w": "e",
+     "ini": 25.82,
+     "fim": 25.94,
+     "casou": true
+    },
+    {
+     "w": "ela",
+     "ini": 25.94,
+     "fim": 26.08,
+     "casou": true
+    },
+    {
+     "w": "é",
+     "ini": 26.08,
+     "fim": 26.22,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 26.22,
+     "fim": 26.36,
+     "casou": true
+    },
+    {
+     "w": "você:",
+     "ini": 26.36,
+     "fim": 26.76,
+     "casou": true
+    },
+    {
+     "w": "qual",
+     "ini": 27.22,
+     "fim": 27.4,
+     "casou": true
+    },
+    {
+     "w": "é",
+     "ini": 27.4,
+     "fim": 27.6,
+     "casou": true
+    },
+    {
+     "w": "a",
+     "ini": 27.6,
+     "fim": 27.68,
+     "casou": true
+    },
+    {
+     "w": "voz",
+     "ini": 27.68,
+     "fim": 28.06,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 28.06,
+     "fim": 28.46,
+     "casou": true
+    },
+    {
+     "w": "mais",
+     "ini": 28.46,
+     "fim": 28.62,
+     "casou": true
+    },
+    {
+     "w": "tem",
+     "ini": 28.62,
+     "fim": 28.84,
+     "casou": true
+    },
+    {
+     "w": "falado",
+     "ini": 28.84,
+     "fim": 29.3,
+     "casou": true
+    },
+    {
+     "w": "alto",
+     "ini": 29.3,
+     "fim": 29.68,
+     "casou": true
+    },
+    {
+     "w": "na",
+     "ini": 29.68,
+     "fim": 29.86,
+     "casou": true
+    },
+    {
+     "w": "sua",
+     "ini": 29.86,
+     "fim": 30.06,
+     "casou": true
+    },
+    {
+     "w": "vida,",
+     "ini": 30.06,
+     "fim": 30.38,
+     "casou": true
+    },
+    {
+     "w": "ultimamente?",
+     "ini": 30.38,
+     "fim": 31.16,
+     "casou": true
+    },
+    {
+     "w": "E",
+     "ini": 32.22,
+     "fim": 32.62,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 32.62,
+     "fim": 32.72,
+     "casou": true
+    },
+    {
+     "w": "que",
+     "ini": 32.72,
+     "fim": 32.86,
+     "casou": true
+    },
+    {
+     "w": "você",
+     "ini": 32.86,
+     "fim": 33.12,
+     "casou": true
+    },
+    {
+     "w": "tem",
+     "ini": 33.12,
+     "fim": 33.4,
+     "casou": true
+    },
+    {
+     "w": "respondido?",
+     "ini": 33.4,
+     "fim": 34.06,
+     "casou": true
+    },
+    {
+     "w": "Se",
+     "ini": 35.3,
+     "fim": 35.56,
+     "casou": true
+    },
+    {
+     "w": "quiser,",
+     "ini": 35.56,
+     "fim": 36.0,
+     "casou": true
+    },
+    {
+     "w": "conte",
+     "ini": 36.68,
+     "fim": 36.84,
+     "casou": true
+    },
+    {
+     "w": "nos",
+     "ini": 36.84,
+     "fim": 37.08,
+     "casou": true
+    },
+    {
+     "w": "comentários.",
+     "ini": 37.08,
+     "fim": 37.72,
+     "casou": true
+    },
+    {
+     "w": "Inscreva-se",
+     "ini": 40.62,
+     "fim": 41.26,
+     "casou": true
+    },
+    {
+     "w": "no",
+     "ini": 41.42,
+     "fim": 41.58,
+     "casou": true
+    },
+    {
+     "w": "canal",
+     "ini": 41.58,
+     "fim": 41.98,
+     "casou": true
+    },
+    {
+     "w": "para",
+     "ini": 41.98,
+     "fim": 42.3,
+     "casou": true
+    },
+    {
+     "w": "o",
+     "ini": 42.3,
+     "fim": 42.46,
+     "casou": true
+    },
+    {
+     "w": "próximo",
+     "ini": 42.46,
+     "fim": 42.7,
+     "casou": true
+    },
+    {
+     "w": "episódio.",
+     "ini": 42.7,
+     "fim": 43.34,
+     "casou": true
+    }
+   ],
+   "frases": [
+    {
+     "texto": "Volte à primeira cena.",
+     "ini": 0.0,
+     "fim": 1.38
+    },
+    {
+     "texto": "Quarenta dias de um grito, de manhã e de tarde.",
+     "ini": 3.56,
+     "fim": 7.12
+    },
+    {
+     "texto": "E um exército inteiro que ouvia, e se calava.",
+     "ini": 8.14,
+     "fim": 11.4
+    },
+    {
+     "texto": "Davi não era o que o vale esperava.",
+     "ini": 13.32,
+     "fim": 15.8
+    },
+    {
+     "texto": "Era o que, ao ouvir aquele homem, viu nele uma afronta ao Deus vivo.",
+     "ini": 16.88,
+     "fim": 21.46
+    },
+    {
+     "texto": "Agora uma pergunta, e ela é para você:",
+     "ini": 23.62,
+     "fim": 26.76
+    },
+    {
+     "texto": "qual é a voz que mais tem falado alto na sua vida, ultimamente?",
+     "ini": 27.22,
+     "fim": 31.16
+    },
+    {
+     "texto": "E o que você tem respondido?",
+     "ini": 32.22,
+     "fim": 34.06
+    },
+    {
+     "texto": "Se quiser, conte nos comentários.",
+     "ini": 35.3,
+     "fim": 37.72
+    },
+    {
+     "texto": "Inscreva-se no canal para o próximo episódio.",
+     "ini": 40.62,
+     "fim": 43.34
+    }
+   ],
+   "cobertura": 1.0,
+   "palavras_asr": 85
+  }
+ },
+ "cobertura_total": 0.98,
+ "duracao_total_s": 900.07
+}
