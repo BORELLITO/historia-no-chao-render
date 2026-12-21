@@ -26,7 +26,7 @@ jobs:
       - name: Publica na branch ep02-obras e consome gatilho
         run: |
           git config user.name "hnc-ep02"; git config user.email "hnc-ep02@users.noreply.github.com"
-          mkdir /tmp/pub && cp -r /tmp/obras/. /tmp/pub/
+          mkdir /tmp/pub; (git fetch -q origin ep02-obras && git archive FETCH_HEAD | tar -x -C /tmp/pub) || true; cp -r /tmp/obras/. /tmp/pub/
           git checkout -q --orphan ep02-obras; git rm -rfq . ; cp -r /tmp/pub/. .
           git add -A; git commit -q -m "HNC EP02: obras baixadas (curadoria, nao aprovadas)"; git push -q -f origin ep02-obras
           git checkout -q -f main 2>/dev/null || git checkout -q -f ${{ github.sha }}
