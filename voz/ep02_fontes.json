@@ -137,22 +137,12 @@
    "ref": "1923.414"
   },
   "TISSOT-265": {
-   "fonte": "busca",
-   "ref": "Saul armour David painting",
-   "pos": 0,
-   "min_px": 1080000
-  },
-  "LAVAL-BNF-LAT920-157V": {
-   "fonte": "busca",
-   "ref": "David Goliath manuscript illumination",
-   "pos": 0,
-   "min_px": 1080000
+   "fonte": "commons",
+   "ref": "Tissot Drawing 265 Saul puts his armour upon David 1 Samuel 17 38 for Brunoff 253 Saül revêt David de ses armes.jpg"
   },
   "MEJANES-MS22-P161": {
-   "fonte": "busca",
-   "ref": "David Goliath manuscript illumination",
-   "pos": 1,
-   "min_px": 1080000
+   "fonte": "commons",
+   "ref": "Bibliothèque Méjanes - MS 22 - p161 - David décapitant Goliath.jpg"
   },
   "FRANCKEN-1579-DAVI-GOLIAS": {
    "fonte": "busca",
@@ -167,10 +157,8 @@
    "min_px": 1080000
   },
   "RIJKS-PK-1889-P-10-ARMADURA": {
-   "fonte": "busca",
-   "ref": "Saul and David armour print",
-   "pos": 1,
-   "min_px": 1080000
+   "fonte": "commons",
+   "ref": "The history of David 05 David receiving and refusing Saul 's armour PK-1889-P-10, PK-PT-296.tiff"
   },
   "FETTI-NM159249-DAVI": {
    "fonte": "busca",
