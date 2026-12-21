@@ -1,0 +1,29 @@
+name: HNC EP02 alinhamento voz x roteiro
+# faster-whisper small (CPU, gratis): alinha palavra a palavra o texto falado do EP02 e grava voz/ep02/alinhamento.json. Sem gasto, nada publicado.
+on:
+  push:
+    branches: ["main"]
+    paths: ["run/ep02_align.json"]
+permissions:
+  contents: write
+concurrency:
+  group: hnc-ep02-align
+  cancel-in-progress: false
+jobs:
+  align:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: python -m pip install --disable-pip-version-check -q faster-whisper
+      - name: Alinha
+        run: |
+          python voz/align_ep02.py | tee /tmp/align.log
+          git config user.name "hnc-ep02"; git config user.email "hnc-ep02@users.noreply.github.com"
+          git add voz/ep02/alinhamento.json; git rm -q run/ep02_align.json
+          git commit -q -m "HNC EP02: alinhamento voz x roteiro (gatilho consumido)"
+          for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
