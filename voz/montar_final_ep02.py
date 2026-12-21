@@ -14,7 +14,7 @@ def dur(p):
 for b in ORDER: assert (D / f"blk-{b}/video_mudo.mp4").exists() and (D / f"blk-{b}/stem.wav").exists(), f"bloco ausente {b}"
 tf = [Q / f"MUS-MK-{s}.mp3" for s in TRACKS]
 for t in tf: assert t.exists(), f"trilha ausente {t.name}"
-ec = tmp / "ec_raw.mp4"; subprocess.run([sys.executable, "-I", str(R / "hnc/endcard.py"), str(ec), "final"], check=True, cwd=R)
+ec = tmp / "ec_raw.mp4"; subprocess.run([sys.executable, "-I", str(R / "hnc/endcard.py"), str(ec), "final", "", "0", "Texto base: 1 Samuel 17", "HISTÓRIA NO CHÃO · Davi e Golias"], check=True, cwd=R)
 EC = 14.0
 run(["-i", str(ec), "-an", "-vf", "fps=30,scale=1920:1080,format=yuv420p", "-c:v", "libx264", "-crf", "20", "-preset", "fast", str(tmp / "ec.mp4")])
 f = [f"anoisesrc=color=brown:r=44100:a=0.5:d={EC},highpass=f=70,lowpass=f=700,tremolo=f=0.17:d=0.35,aformat=channel_layouts=stereo,volume=0.12[w]",
