@@ -1,0 +1,72 @@
+[
+ {
+  "slug": "classical-10",
+  "licenca_ok": true,
+  "mp3": [
+   "https://assets.mixkit.co/music/717/717.mp3"
+  ],
+  "arquivo": "hnc/quarentena/MUS-MK-classical-10.mp3",
+  "bytes": 6788792,
+  "sha256": "5d5a7e6f92cb1c3a8367b0ed84733472c3e1e8dc04fd6b879fb7638e4c47dca2"
+ },
+ {
+  "slug": "classical-4",
+  "licenca_ok": true,
+  "mp3": [
+   "https://assets.mixkit.co/music/711/711.mp3"
+  ],
+  "arquivo": "hnc/quarentena/MUS-MK-classical-4.mp3",
+  "bytes": 6060707,
+  "sha256": "ee56ec98f9028f3b88e81170a4b4f9a2ac3e9eec6315f1fdabe1f8f811e1bc0a"
+ },
+ {
+  "slug": "classical-vibes-4",
+  "licenca_ok": true,
+  "mp3": [
+   "https://assets.mixkit.co/music/684/684.mp3"
+  ],
+  "arquivo": "hnc/quarentena/MUS-MK-classical-vibes-4.mp3",
+  "bytes": 4390542,
+  "sha256": "45f5275e91f05dfa5bd8b7451955596566ef02419570b8888dda2ef20a401515"
+ },
+ {
+  "slug": "possible-dreams",
+  "licenca_ok": true,
+  "mp3": [
+   "https://assets.mixkit.co/music/599/599.mp3"
+  ],
+  "arquivo": "hnc/quarentena/MUS-MK-possible-dreams.mp3",
+  "bytes": 5100237,
+  "sha256": "ee6d055c20cccda716b6b63a154ef0dc825195b7061dc439abb8a623973f4798"
+ },
+ {
+  "slug": "classical-vibes-3",
+  "licenca_ok": true,
+  "mp3": [
+   "https://assets.mixkit.co/music/683/683.mp3"
+  ],
+  "arquivo": "hnc/quarentena/MUS-MK-classical-vibes-3.mp3",
+  "bytes": 3995988,
+  "sha256": "6a7f6cf25f5e99cb8ecabf2cb0f89d716ab5eb139e2fa34e2700adf37d5c3bba"
+ },
+ {
+  "slug": "classical-3",
+  "licenca_ok": true,
+  "mp3": [
+   "https://assets.mixkit.co/music/710/710.mp3"
+  ],
+  "arquivo": "hnc/quarentena/MUS-MK-classical-3.mp3",
+  "bytes": 3458493,
+  "sha256": "fb670beed901759a2b7dc3f9e1d6f72e110c6a7cd301240673462b8e843256e2"
+ },
+ {
+  "slug": "classical-6",
+  "licenca_ok": true,
+  "mp3": [
+   "https://assets.mixkit.co/music/713/713.mp3"
+  ],
+  "arquivo": "hnc/quarentena/MUS-MK-classical-6.mp3",
+  "bytes": 3516171,
+  "sha256": "bab06e33401d9db7d750c932cd08901331ee374338245bb83d1aecfa7fa9a2c8"
+ }
+]
