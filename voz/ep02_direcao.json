@@ -1,0 +1,935 @@
+{
+ "placas": {
+  "MATSON-22878-ELA-COLORIDA": {
+   "box": [
+    0.04,
+    0.05,
+    0.96,
+    0.92
+   ],
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "mov": "pan_lr"
+  },
+  "CLE-1923.414-PENCZ-SAUL": {
+   "box": [
+    0.16,
+    0.1,
+    0.78,
+    0.9
+   ],
+   "foco": [
+    0.76,
+    0.38
+   ],
+   "mov": "push"
+  },
+  "FIG-148-COMIDA": {
+   "box": [
+    0.155,
+    0.14,
+    0.74,
+    0.8
+   ],
+   "foco": [
+    0.45,
+    0.5
+   ],
+   "mov": "push"
+  },
+  "DORE-071A": {
+   "box": [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ],
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "mov": "push"
+  },
+  "ARTBIBLE-PASTOR__a1": {
+   "box": [
+    0.03,
+    0.22,
+    0.96,
+    0.97
+   ],
+   "foco": [
+    0.36,
+    0.27
+   ],
+   "mov": "push"
+  },
+  "RIJKS-OB-22308": {
+   "box": [
+    0.08,
+    0.05,
+    0.95,
+    0.9
+   ],
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "mov": "push"
+  },
+  "MORGAN-M638-FOL27R": {
+   "box": [
+    0.12,
+    0.1,
+    0.86,
+    0.77
+   ],
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "mov": "pan"
+  },
+  "TISSOT-264": {
+   "box": [
+    0.16,
+    0.12,
+    0.8,
+    0.8
+   ],
+   "foco": [
+    0.5,
+    0.35
+   ],
+   "mov": "push"
+  },
+  "CAPACETE-NAMA-15153": {
+   "box": [
+    0.12,
+    0.02,
+    0.88,
+    0.98
+   ],
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "mov": "pan"
+  },
+  "REMBRANDT-ETCHING": {
+   "box": [
+    0.05,
+    0.03,
+    0.98,
+    0.93
+   ],
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "mov": "push"
+  },
+  "LUYKEN-47824": {
+   "box": [
+    0.05,
+    0.04,
+    0.96,
+    0.95
+   ],
+   "foco": [
+    0.6,
+    0.4
+   ],
+   "mov": "push"
+  },
+  "XILO-DAVI-GOLIAS-TENDAS__a1": {
+   "box": [
+    0.04,
+    0.05,
+    0.96,
+    0.95
+   ],
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "mov": "pan_lr"
+  },
+  "TISSOT-266": {
+   "box": [
+    0.17,
+    0.09,
+    0.88,
+    0.91
+   ],
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "mov": "pan"
+  },
+  "MORGAN-M638-FOL25V": {
+   "box": [
+    0.15,
+    0.1,
+    0.89,
+    0.76
+   ],
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "mov": "pan"
+  },
+  "MORGAN-M638-FOL26R": {
+   "box": [
+    0.13,
+    0.1,
+    0.85,
+    0.76
+   ],
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "mov": "push"
+  },
+  "NGA-39354-HIRSCHVOGEL-JESSE": {
+   "box": [
+    0.02,
+    0.03,
+    0.98,
+    0.78
+   ],
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "mov": "push"
+  },
+  "SCHNORR-089": {
+   "box": [
+    0,
+    0,
+    0.98,
+    0.99
+   ],
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "mov": "push"
+  },
+  "MORGAN-M638-FOL27V": {
+   "box": [
+    0.145,
+    0.1,
+    0.88,
+    0.77
+   ],
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "mov": "pan"
+  },
+  "W-V0007104": {
+   "box": [
+    0.03,
+    0.3,
+    0.97,
+    0.88
+   ],
+   "foco": [
+    0.45,
+    0.4
+   ],
+   "mov": "push"
+  },
+  "RIJKS-OB-17832": {
+   "box": [
+    0.05,
+    0.04,
+    0.95,
+    0.9
+   ],
+   "foco": [
+    0.3,
+    0.55
+   ],
+   "mov": "pan_lr"
+  },
+  "MORGAN-M638-FOL26V": {
+   "box": [
+    0.14,
+    0.09,
+    0.9,
+    0.77
+   ],
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "mov": "pan"
+  },
+  "FIG-147-SAUL-DAVI": {
+   "box": [
+    0.14,
+    0.14,
+    0.74,
+    0.8
+   ],
+   "foco": [
+    0.4,
+    0.45
+   ],
+   "mov": "pull"
+  },
+  "NGA-54338-HEEMSKERCK-SAUL": {
+   "box": [
+    0.02,
+    0.02,
+    0.98,
+    0.9
+   ],
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "mov": "push"
+  },
+  "MORGAN-M638-FOL28R": {
+   "box": [
+    0.09,
+    0.09,
+    0.9,
+    0.77
+   ],
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "mov": "pan"
+  },
+  "RIJKS-OB-16176-LEAO-URSO": {
+   "box": [
+    0.01,
+    0.01,
+    0.99,
+    0.99
+   ],
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "mov": "pan_lr"
+  },
+  "SCHNORR-134": {
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "mov": "pan_lr"
+  },
+  "RIJKS-PK-1889-P-10-ARMADURA": {
+   "box": [
+    0.0,
+    0.07,
+    1.0,
+    0.89
+   ],
+   "foco": [
+    0.55,
+    0.42
+   ],
+   "mov": "push"
+  },
+  "NGA-54339-HEEMSKERCK-ARMA": {
+   "box": [
+    0.02,
+    0.03,
+    0.98,
+    0.9
+   ],
+   "foco": [
+    0.52,
+    0.29
+   ],
+   "mov": "push"
+  },
+  "ARTBIBLE-DAVI-RIACHO": {
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": [
+    0.42,
+    0.4
+   ],
+   "mov": "push"
+  },
+  "LACHISH-FUNDEIROS": {
+   "box": [
+    0.0,
+    0.03,
+    0.9,
+    0.62
+   ],
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "mov": "pan_lr",
+   "fx": {
+    "grade": {
+     "sat": 0.5,
+     "warm": 1.0,
+     "contrast": 1.5
+    }
+   }
+  },
+  "FUGEL": {
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": [
+    0.35,
+    0.4
+   ],
+   "mov": "push"
+  },
+  "NGA-54340-HEEMSKERCK-CAO": {
+   "box": [
+    0.02,
+    0.02,
+    0.98,
+    0.9
+   ],
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "mov": "push"
+  },
+  "RIJKS-1934-235": {
+   "box": [
+    0.13,
+    0.12,
+    0.84,
+    0.8
+   ],
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "mov": "push"
+  },
+  "MORGAN-M638-FOL28V": {
+   "box": [
+    0.14,
+    0.09,
+    0.9,
+    0.77
+   ],
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "mov": "pan"
+  },
+  "MET-DP880859": {
+   "box": [
+    0.04,
+    0.04,
+    0.96,
+    0.96
+   ],
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "mov": "pan_lr"
+  },
+  "TISSOT-268": {
+   "box": [
+    0.09,
+    0.14,
+    0.82,
+    0.84
+   ],
+   "foco": [
+    0.6,
+    0.35
+   ],
+   "mov": "push"
+  },
+  "MORGAN-M638-FOL29V": {
+   "box": [
+    0.15,
+    0.09,
+    0.96,
+    0.77
+   ],
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "mov": "pan"
+  },
+  "HOECKE": {
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": [
+    0.35,
+    0.45
+   ],
+   "mov": "push"
+  },
+  "FIG-146-UNCAO": {
+   "box": [
+    0.12,
+    0.12,
+    0.71,
+    0.8
+   ],
+   "foco": [
+    0.5,
+    0.45
+   ],
+   "mov": "push"
+  },
+  "SCHNORR-136": {
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "mov": "pan_lr"
+  },
+  "SCHNORR-135": {
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": [
+    0.4,
+    0.6
+   ],
+   "mov": "push"
+  },
+  "FRANCKEN-1579-DAVI-GOLIAS": {
+   "box": [
+    0.03,
+    0.03,
+    0.97,
+    0.88
+   ],
+   "foco": [
+    0.4,
+    0.35
+   ],
+   "mov": "push"
+  },
+  "MEJANES-MS22-P161": {
+   "box": [
+    0.16,
+    0.02,
+    0.84,
+    0.98
+   ],
+   "foco": [
+    0.57,
+    0.2
+   ],
+   "mov": "push"
+  },
+  "SCHNORR-091": {
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": [
+    0.5,
+    0.4
+   ],
+   "mov": "pull"
+  },
+  "QEIYAFA-FOTO": {
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "mov": "push"
+  },
+  "MORGAN-M638-FOL24V": {
+   "box": [
+    0.02,
+    0.1,
+    0.96,
+    0.76
+   ],
+   "foco": [
+    0.5,
+    0.2
+   ],
+   "mov": "pan"
+  },
+  "FETTI-NM159249-DAVI": {
+   "box": [
+    0.03,
+    0.02,
+    0.97,
+    0.98
+   ],
+   "foco": [
+    0.55,
+    0.27
+   ],
+   "mov": "push"
+  },
+  "ISRAELS": {
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": [
+    0.75,
+    0.55
+   ],
+   "mov": "pan_rl"
+  }
+ },
+ "cenas": {
+  "1": [
+   {
+    "obra": "MATSON-22878-ELA-COLORIDA",
+    "ate": 5,
+    "in": "mist"
+   },
+   {
+    "obra": "CLE-1923.414-PENCZ-SAUL",
+    "ate": 6,
+    "in": "dissolve"
+   },
+   {
+    "obra": "FIG-148-COMIDA",
+    "ate": 11,
+    "in": "flare"
+   }
+  ],
+  "2": [
+   {
+    "obra": "DORE-071A",
+    "ate": 3,
+    "in": "dissolve"
+   },
+   {
+    "obra": "ARTBIBLE-PASTOR__a1",
+    "ate": 5,
+    "in": "flare"
+   },
+   {
+    "obra": "RIJKS-OB-22308",
+    "ate": 7,
+    "in": "dissolve"
+   }
+  ],
+  "3": [
+   {
+    "obra": "MORGAN-M638-FOL27R",
+    "ate": 5,
+    "in": "flare"
+   },
+   {
+    "obra": "TISSOT-264",
+    "ate": 8,
+    "in": "dissolve",
+    "a": [
+     0.44,
+     0.12,
+     0.95
+    ],
+    "b": [
+     0.55,
+     0.62,
+     0.95
+    ]
+   },
+   {
+    "obra": "CAPACETE-NAMA-15153",
+    "ate": 12,
+    "in": "mist"
+   },
+   {
+    "obra": "REMBRANDT-ETCHING",
+    "ate": 16,
+    "in": "dissolve"
+   },
+   {
+    "obra": "LUYKEN-47824",
+    "ate": 20,
+    "in": "mist"
+   },
+   {
+    "obra": "XILO-DAVI-GOLIAS-TENDAS__a1",
+    "ate": 27,
+    "in": "dissolve"
+   },
+   {
+    "obra": "TISSOT-266",
+    "ate": 34,
+    "in": "flare",
+    "a": [
+     0.54,
+     0.12,
+     0.95
+    ],
+    "b": [
+     0.3,
+     0.62,
+     0.95
+    ]
+   }
+  ],
+  "4": [
+   {
+    "obra": "MORGAN-M638-FOL25V",
+    "ate": 4,
+    "in": "dissolve"
+   },
+   {
+    "obra": "MORGAN-M638-FOL26R",
+    "ate": 7,
+    "in": "mist"
+   },
+   {
+    "obra": "NGA-39354-HIRSCHVOGEL-JESSE",
+    "ate": 11,
+    "in": "dissolve"
+   },
+   {
+    "obra": "SCHNORR-089",
+    "ate": 13,
+    "in": "mist"
+   },
+   {
+    "obra": "MORGAN-M638-FOL27V",
+    "ate": 17,
+    "in": "dissolve"
+   },
+   {
+    "obra": "W-V0007104",
+    "ate": 20,
+    "in": "flare",
+    "a": [
+     0.5,
+     0.18,
+     0.95
+    ],
+    "b": [
+     0.56,
+     0.14,
+     0.7
+    ]
+   },
+   {
+    "obra": "RIJKS-OB-17832",
+    "ate": 24,
+    "in": "dissolve",
+    "a": [
+     0.25,
+     0.6,
+     0.6
+    ],
+    "b": [
+     0.6,
+     0.62,
+     0.5
+    ]
+   },
+   {
+    "obra": "MORGAN-M638-FOL26V",
+    "ate": 29,
+    "in": "mist"
+   },
+   {
+    "obra": "FIG-147-SAUL-DAVI",
+    "ate": 34,
+    "in": "dissolve"
+   }
+  ],
+  "5": [
+   {
+    "obra": "NGA-54338-HEEMSKERCK-SAUL",
+    "ate": 2,
+    "in": "mist"
+   },
+   {
+    "obra": "MORGAN-M638-FOL28R",
+    "ate": 9,
+    "in": "dissolve"
+   },
+   {
+    "obra": "RIJKS-OB-16176-LEAO-URSO",
+    "ate": 14,
+    "in": "mist"
+   },
+   {
+    "obra": "SCHNORR-134",
+    "ate": 21,
+    "in": "dissolve"
+   },
+   {
+    "obra": "RIJKS-PK-1889-P-10-ARMADURA",
+    "ate": 26,
+    "in": "flare"
+   },
+   {
+    "obra": "NGA-54339-HEEMSKERCK-ARMA",
+    "ate": 33,
+    "in": "dissolve"
+   },
+   {
+    "obra": "ARTBIBLE-DAVI-RIACHO",
+    "ate": 36,
+    "in": "mist"
+   },
+   {
+    "obra": "LACHISH-FUNDEIROS",
+    "ate": 40,
+    "in": "dissolve"
+   }
+  ],
+  "6": [
+   {
+    "obra": "FUGEL",
+    "ate": 5,
+    "in": "dissolve"
+   },
+   {
+    "obra": "NGA-54340-HEEMSKERCK-CAO",
+    "ate": 9,
+    "in": "mist"
+   },
+   {
+    "obra": "RIJKS-1934-235",
+    "ate": 12,
+    "in": "dissolve"
+   },
+   {
+    "obra": "MORGAN-M638-FOL28V",
+    "ate": 19,
+    "in": "flare"
+   },
+   {
+    "obra": "MET-DP880859",
+    "ate": 23,
+    "in": "dissolve"
+   },
+   {
+    "obra": "TISSOT-268",
+    "ate": 26,
+    "in": "mist"
+   },
+   {
+    "obra": "MORGAN-M638-FOL29V",
+    "ate": 30,
+    "in": "dissolve"
+   }
+  ],
+  "7": [
+   {
+    "obra": "HOECKE",
+    "ate": 2,
+    "in": "mist"
+   },
+   {
+    "obra": "FIG-146-UNCAO",
+    "ate": 7,
+    "in": "dissolve"
+   },
+   {
+    "obra": "SCHNORR-136",
+    "ate": 9,
+    "in": "flare"
+   },
+   {
+    "obra": "SCHNORR-135",
+    "ate": 14,
+    "in": "dissolve"
+   },
+   {
+    "obra": "FRANCKEN-1579-DAVI-GOLIAS",
+    "ate": 17,
+    "in": "mist"
+   },
+   {
+    "obra": "MEJANES-MS22-P161",
+    "ate": 20,
+    "in": "dissolve"
+   },
+   {
+    "obra": "SCHNORR-091",
+    "ate": 25,
+    "in": "mist"
+   }
+  ],
+  "8": [
+   {
+    "obra": "QEIYAFA-FOTO",
+    "ate": 5,
+    "in": "dissolve"
+   }
+  ],
+  "9": [
+   {
+    "obra": "MORGAN-M638-FOL24V",
+    "ate": 3,
+    "in": "flare"
+   },
+   {
+    "obra": "FETTI-NM159249-DAVI",
+    "ate": 5,
+    "in": "dissolve"
+   },
+   {
+    "obra": "ISRAELS",
+    "ate": 10,
+    "in": "mist"
+   }
+  ]
+ }
+}
