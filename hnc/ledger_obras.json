@@ -34,5 +34,37 @@
   "licenca": "CC0",
   "px": "3400x2405",
   "url": "https://openaccess-cdn.clevelandart.org/1927.140/1927.140_print.jpg"
+ },
+ {
+  "id": "MORGAN-M638-FOL27V",
+  "licenca": "Public domain | pd",
+  "px": "1933x2500",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Maciejowski_Bible_-_Morgan_Library_%26_Museum_MS_M.638%2C_fol._27v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "sha256": "0d4ea319b50d445b",
+  "credito": "The Morgan Library & Museum, MS M.638, via Wikimedia Commons (dominio publico)"
+ },
+ {
+  "id": "MORGAN-M638-FOL27R",
+  "licenca": "Public domain | pd",
+  "px": "1926x2500",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Maciejowski_Bible_-_Morgan_Library_%26_Museum_MS_M.638%2C_fol._27r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "sha256": "99e3e9ded47a03b7",
+  "credito": "The Morgan Library & Museum, MS M.638, via Wikimedia Commons (dominio publico)"
+ },
+ {
+  "id": "MORGAN-M638-FOL26R",
+  "licenca": "Public domain | pd",
+  "px": "1930x2500",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Maciejowski_Bible_-_Morgan_Library_%26_Museum_MS_M.638%2C_fol._26r.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "sha256": "267af122f9069ca4",
+  "credito": "The Morgan Library & Museum, MS M.638, via Wikimedia Commons (dominio publico)"
+ },
+ {
+  "id": "MORGAN-M638-FOL25V",
+  "licenca": "Public domain | pd",
+  "px": "1911x2500",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Maciejowski_Bible_-_Morgan_Library_%26_Museum_MS_M.638%2C_fol._25v.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "sha256": "908196df9724216b",
+  "credito": "The Morgan Library & Museum, MS M.638, via Wikimedia Commons (dominio publico)"
  }
 ]

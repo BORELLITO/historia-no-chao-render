@@ -1328,5 +1328,185 @@
   "versiculo": "1Sm 31",
   "status": "DESCARTADA",
   "obs": "Figuer: suicidio de Saul (1Sm 31)"
+ },
+ {
+  "id": "MORGAN-M638-FOL27V",
+  "grupo": "MORGAN-M638-27V",
+  "tipo": "iluminura colorida",
+  "licenca": "PD (Morgan Library & Museum via Commons)",
+  "cena": 1,
+  "versiculo": "1Sm 17:16-30",
+  "status": "UTILIZAVEL",
+  "obs": "Davi chega ao acampamento com a comida; Golias desafia diante de Israel. Morgan Library & Museum MS M.638 (Bíblia Maciejowski/Morgan), via Wikimedia Commons; PD; página inteira = 1 imagem (4 quadros nunca viram imagens separadas); rostos visíveis, sem nudez; vista em tamanho real 21/12"
+ },
+ {
+  "id": "MORGAN-M638-FOL27R",
+  "grupo": "MORGAN-M638-27R",
+  "tipo": "iluminura colorida",
+  "licenca": "PD (Morgan Library & Museum via Commons)",
+  "cena": 3,
+  "versiculo": "1Sm 17:1-10; 17:15-20",
+  "status": "UTILIZAVEL",
+  "obs": "Saul e o exercito; Golias armado com escudeiro; Jesse manda Davi; Davi deixa o rebanho. Morgan Library & Museum MS M.638 (Bíblia Maciejowski/Morgan), via Wikimedia Commons; PD; página inteira = 1 imagem (4 quadros nunca viram imagens separadas); rostos visíveis, sem nudez; vista em tamanho real 21/12"
+ },
+ {
+  "id": "MORGAN-M638-FOL26R",
+  "grupo": "MORGAN-M638-26R",
+  "tipo": "iluminura colorida",
+  "licenca": "PD (Morgan Library & Museum via Commons)",
+  "cena": 4,
+  "versiculo": "1Sm 16:1-23",
+  "status": "UTILIZAVEL",
+  "obs": "Jesse e os filhos; unção de Davi; Saul e Davi com harpa. Morgan Library & Museum MS M.638 (Bíblia Maciejowski/Morgan), via Wikimedia Commons; PD; página inteira = 1 imagem (4 quadros nunca viram imagens separadas); rostos visíveis, sem nudez; vista em tamanho real 21/12"
+ },
+ {
+  "id": "MORGAN-M638-FOL25V",
+  "grupo": "MORGAN-M638-25V",
+  "tipo": "iluminura colorida",
+  "licenca": "PD (Morgan Library & Museum via Commons)",
+  "cena": 4,
+  "versiculo": "1Sm 16:1-12",
+  "status": "UTILIZAVEL",
+  "obs": "Samuel em Belem, Jesse apresenta os filhos, Davi pastor com harpa. Morgan Library & Museum MS M.638 (Bíblia Maciejowski/Morgan), via Wikimedia Commons; PD; página inteira = 1 imagem (4 quadros nunca viram imagens separadas); rostos visíveis, sem nudez; vista em tamanho real 21/12"
+ },
+ {
+  "id": "MORGAN-M638-FOL26V",
+  "grupo": "MORGAN-M638-26V",
+  "tipo": "iluminura colorida",
+  "licenca": "PD (Morgan Library & Museum via Commons)",
+  "cena": null,
+  "versiculo": "1Sm 16-18",
+  "status": "RESERVA",
+  "obs": "Candidata rodada 16 vista so em miniatura (folha 21/12); NAO VERIFICADA em tamanho real; mesma Biblia Morgan, usar so se faltar arte (28R/28V/29R: Davi/Saul/duelo, cenas 5-6)"
+ },
+ {
+  "id": "MORGAN-M638-FOL28R",
+  "grupo": "MORGAN-M638-28R",
+  "tipo": "iluminura colorida",
+  "licenca": "PD (Morgan Library & Museum via Commons)",
+  "cena": null,
+  "versiculo": "1Sm 16-18",
+  "status": "RESERVA",
+  "obs": "Candidata rodada 16 vista so em miniatura (folha 21/12); NAO VERIFICADA em tamanho real; mesma Biblia Morgan, usar so se faltar arte (28R/28V/29R: Davi/Saul/duelo, cenas 5-6)"
+ },
+ {
+  "id": "MORGAN-M638-FOL28V",
+  "grupo": "MORGAN-M638-28V",
+  "tipo": "iluminura colorida",
+  "licenca": "PD (Morgan Library & Museum via Commons)",
+  "cena": null,
+  "versiculo": "1Sm 16-18",
+  "status": "RESERVA",
+  "obs": "Candidata rodada 16 vista so em miniatura (folha 21/12); NAO VERIFICADA em tamanho real; mesma Biblia Morgan, usar so se faltar arte (28R/28V/29R: Davi/Saul/duelo, cenas 5-6)"
+ },
+ {
+  "id": "MORGAN-M638-FOL29R",
+  "grupo": "MORGAN-M638-29R",
+  "tipo": "iluminura colorida",
+  "licenca": "PD (Morgan Library & Museum via Commons)",
+  "cena": null,
+  "versiculo": "1Sm 16-18",
+  "status": "RESERVA",
+  "obs": "Candidata rodada 16 vista so em miniatura (folha 21/12); NAO VERIFICADA em tamanho real; mesma Biblia Morgan, usar so se faltar arte (28R/28V/29R: Davi/Saul/duelo, cenas 5-6)"
+ },
+ {
+  "id": "MORGAN-M638-FOL29V",
+  "grupo": "MORGAN-M638-29V",
+  "tipo": "iluminura colorida",
+  "licenca": "PD (Morgan Library & Museum via Commons)",
+  "cena": null,
+  "versiculo": "1Sm 16-18",
+  "status": "RESERVA",
+  "obs": "Candidata rodada 16 vista so em miniatura (folha 21/12); NAO VERIFICADA em tamanho real; mesma Biblia Morgan, usar so se faltar arte (28R/28V/29R: Davi/Saul/duelo, cenas 5-6)"
+ },
+ {
+  "id": "MORGAN-M638-FOL24V",
+  "grupo": "MORGAN-M638-24V",
+  "tipo": "iluminura colorida",
+  "licenca": "PD (Morgan Library & Museum via Commons)",
+  "cena": null,
+  "versiculo": "1Sm 16-18",
+  "status": "RESERVA",
+  "obs": "Candidata rodada 16 vista so em miniatura (folha 21/12); NAO VERIFICADA em tamanho real; mesma Biblia Morgan, usar so se faltar arte (28R/28V/29R: Davi/Saul/duelo, cenas 5-6)"
+ },
+ {
+  "id": "MORGAN-M638-FOL25R",
+  "grupo": "MORGAN-M638-25R",
+  "tipo": "iluminura colorida",
+  "licenca": "PD (Morgan Library & Museum via Commons)",
+  "cena": null,
+  "versiculo": "1Sm 16-18",
+  "status": "RESERVA",
+  "obs": "Candidata rodada 16 vista so em miniatura (folha 21/12); NAO VERIFICADA em tamanho real; mesma Biblia Morgan, usar so se faltar arte (28R/28V/29R: Davi/Saul/duelo, cenas 5-6)"
+ },
+ {
+  "id": "ELAH-JARVIS-04674",
+  "grupo": "ELAH-JARVIS-04674",
+  "tipo": "foto",
+  "licenca": "CC BY-SA 2.0",
+  "cena": null,
+  "versiculo": "1Sm 17:1-2",
+  "status": "RESERVA_PRECISA_OK_DONO",
+  "obs": "Vale de Ela, foto colorida limpa (Dennis Jarvis, Commons); CC BY-SA exige credito e pode exigir compartilhamento igual: so com ok do dono"
+ },
+ {
+  "id": "ELAH-RUINA-GALPAO",
+  "grupo": "ELAH-RUINA-GALPAO",
+  "tipo": "-",
+  "licenca": "-",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTADA",
+  "obs": "Rodada 16 (21/12): galpao em ruina, moderno"
+ },
+ {
+  "id": "ELAH-VALE-ARMAZENS",
+  "grupo": "ELAH-VALE-ARMAZENS",
+  "tipo": "-",
+  "licenca": "-",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTADA",
+  "obs": "Rodada 16 (21/12): vale com armazens modernos"
+ },
+ {
+  "id": "ELAH-FLORES-EMEK",
+  "grupo": "ELAH-FLORES-EMEK",
+  "tipo": "-",
+  "licenca": "-",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTADA",
+  "obs": "Rodada 16 (21/12): so flores, nao e vale"
+ },
+ {
+  "id": "RIJKS-HEHAB-AMINADAB",
+  "grupo": "RIJKS-HEHAB-AMINADAB",
+  "tipo": "-",
+  "licenca": "-",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTADA",
+  "obs": "Rodada 16 (21/12): figuras genealogicas, identificacao incerta (nao sao filhos de Jesse)"
+ },
+ {
+  "id": "ZB-ZURICH-CAVALEIRO-INICIAL",
+  "grupo": "ZB-ZURICH-CAVALEIRO-INICIAL",
+  "tipo": "-",
+  "licenca": "-",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTADA",
+  "obs": "Rodada 16 (21/12): cavaleiro isolado sem identificacao, com tabela de cor na imagem"
+ },
+ {
+  "id": "LAND-BOOK-P291",
+  "grupo": "LAND-BOOK-P291",
+  "tipo": "-",
+  "licenca": "-",
+  "cena": null,
+  "versiculo": "-",
+  "status": "DESCARTADA",
+  "obs": "Rodada 16 (21/12): gravura P&B pequena (regra do dono: sem P&B)"
  }
 ]
