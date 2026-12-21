@@ -26,4 +26,5 @@ jobs:
           git config user.name "hnc-ep02"; git config user.email "hnc-ep02@users.noreply.github.com"
           git add voz/ep02/alinhamento.json; git rm -q run/ep02_align.json
           git commit -q -m "HNC EP02: alinhamento voz x roteiro (gatilho consumido)"
+          git status --short | head -5; git stash -u -q || true
           for i in 1 2 3 4; do git pull -q --rebase origin main && git push -q origin HEAD:main && break; sleep 5; done
