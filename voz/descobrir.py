@@ -10,7 +10,8 @@ def api(**p):
     return {}
 for q in QS:
     print("\n### ", q["q"]); time.sleep(10)
-    r = api(action="query", generator="search", gsrnamespace=6, gsrsearch=q["q"], gsrlimit=q.get("n", 12), prop="imageinfo", iiprop="url|size|mime|extmetadata", iiextmetadatafilter="LicenseShortName|Artist|ObjectName|ImageDescription")
+    GEN = dict(generator="categorymembers", gcmtitle=q["q"], gcmtype="file", gcmlimit=q.get("n", 12)) if q["q"].startswith("Category:") else dict(generator="search", gsrnamespace=6, gsrsearch=q["q"], gsrlimit=q.get("n", 12))
+    r = api(action="query", **GEN, prop="imageinfo", iiprop="url|size|mime|extmetadata", iiextmetadatafilter="LicenseShortName|Artist|ObjectName|ImageDescription")
     for p in sorted((r.get("query", {}).get("pages", {})).values(), key=lambda x: x.get("index", 0)):
         ii = (p.get("imageinfo") or [{}])[0]; m = ii.get("extmetadata", {})
         import re as _re; print(f"{p['title']}|{ii.get('mime')}|{ii.get('width')}x{ii.get('height')}|{m.get('LicenseShortName',{}).get('value')}|{str(m.get('Artist',{}).get('value'))[:30]}|DESC:{_re.sub('<[^>]+>','',str(m.get('ImageDescription',{}).get('value')))[:140]}")
