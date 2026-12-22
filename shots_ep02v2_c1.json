@@ -1,0 +1,849 @@
+{
+ "fps": 30,
+ "w": 1920,
+ "h": 1080,
+ "overlap_s": 1.0,
+ "preview_fps": 60,
+ "caption_style": "v4",
+ "karaoke": false,
+ "cap_px": 120,
+ "cap_chars": 42,
+ "cap_bottom": 230,
+ "plates": {
+  "MATSON-22878-ELA-COLORIDA": {
+   "box": [
+    0.04,
+    0.05,
+    0.96,
+    0.92
+   ],
+   "sepia": false
+  },
+  "AZEKA-FOTO": {
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "sepia": false
+  },
+  "ELA-FOTO": {
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "sepia": false
+  },
+  "CLE-1923.414-PENCZ-SAUL": {
+   "box": [
+    0.16,
+    0.1,
+    0.78,
+    0.9
+   ],
+   "sepia": false
+  },
+  "FIG-148-COMIDA": {
+   "box": [
+    0.155,
+    0.14,
+    0.74,
+    0.8
+   ],
+   "sepia": false
+  },
+  "GATH-FOTO": {
+   "box": [
+    0.06,
+    0.06,
+    0.57,
+    0.9
+   ],
+   "sepia": false
+  }
+ },
+ "shots": [
+  {
+   "dur": 7.281000000000001,
+   "cap": "Durante quarenta dias, duas vezes por dia, um homem gritou de um lado do vale.",
+   "kara": [
+    [
+     0.0,
+     0.42
+    ],
+    [
+     0.59,
+     0.76
+    ],
+    [
+     0.76,
+     1.24
+    ],
+    [
+     1.64,
+     1.84
+    ],
+    [
+     1.84,
+     2.2
+    ],
+    [
+     2.2,
+     2.46
+    ],
+    [
+     2.46,
+     2.76
+    ],
+    [
+     3.44,
+     3.6
+    ],
+    [
+     3.6,
+     3.8
+    ],
+    [
+     3.8,
+     4.26
+    ],
+    [
+     4.26,
+     4.4
+    ],
+    [
+     4.4,
+     4.52
+    ],
+    [
+     4.52,
+     4.68
+    ],
+    [
+     4.68,
+     4.84
+    ],
+    [
+     4.84,
+     5.12
+    ]
+   ],
+   "cap_pos": "bottom",
+   "in": "dissolve",
+   "src": "MATSON-22878-ELA-COLORIDA",
+   "a": [
+    0.39,
+    0.55,
+    0.78
+   ],
+   "b": [
+    0.61,
+    0.55,
+    0.78
+   ],
+   "fx": {
+    "parallax": 90,
+    "bloom": 0.45,
+    "haze": 0.05,
+    "grade": {
+     "sat": 0.62,
+     "warm": 1.0,
+     "contrast": 1.14
+    },
+    "tone": {
+     "sh": [
+      0.07,
+      0.1,
+      0.17
+     ],
+     "hi": [
+      1.0,
+      0.86,
+      0.62
+     ],
+     "m": 0.42
+    }
+   },
+   "credit": [
+    "Vale de Elá · 1 Samuel 17:1",
+    "Coleção Matson · Library of Congress"
+   ],
+   "credit_t0": 0.6,
+   "credit_d": 5.0,
+   "counter": {
+    "from": 1,
+    "to": 40,
+    "t0": 0.6,
+    "t1": 6.2,
+    "label": "dias",
+    "x": 0.955,
+    "y": 0.16
+   }
+  },
+  {
+   "dur": 5.821000000000001,
+   "cap": "De manhã. E de tarde.",
+   "kara": [
+    [
+     1.0,
+     1.24
+    ],
+    [
+     1.24,
+     1.68
+    ],
+    [
+     2.44,
+     3.06
+    ],
+    [
+     3.06,
+     3.12
+    ],
+    [
+     3.12,
+     3.52
+    ]
+   ],
+   "cap_pos": "bottom",
+   "in": "mist",
+   "src": "AZEKA-FOTO",
+   "a": [
+    0.5,
+    0.5175,
+    0.98
+   ],
+   "b": [
+    0.5,
+    0.55,
+    0.72
+   ],
+   "fx": {
+    "parallax": 90,
+    "bloom": 0.5,
+    "haze": 0.07,
+    "grade": {
+     "sat": 0.55,
+     "warm": 0.0,
+     "contrast": 1.12
+    },
+    "tone": {
+     "sh": [
+      0.05,
+      0.09,
+      0.17
+     ],
+     "hi": [
+      0.95,
+      0.9,
+      0.85
+     ],
+     "m": 0.38
+    },
+    "dof": 0.8,
+    "focus": [
+     0.2,
+     0.7
+    ],
+    "grade_to": {
+     "sat": 0.72,
+     "warm": 2.0,
+     "contrast": 1.18
+    },
+    "tone_to": {
+     "sh": [
+      0.1,
+      0.07,
+      0.04
+     ],
+     "hi": [
+      1.0,
+      0.82,
+      0.52
+     ],
+     "m": 0.5
+    }
+   },
+   "credit": [
+    "Azeca, no vale de Elá",
+    "Foto: Wikimedia Commons · CC0"
+   ],
+   "credit_t0": 1.6,
+   "credit_d": 5.0
+  },
+  {
+   "dur": 10.661,
+   "cap": "Do outro lado, um exército inteiro ouvia. E ninguém respondia.",
+   "kara": [
+    [
+     1.0,
+     1.2
+    ],
+    [
+     1.2,
+     1.52
+    ],
+    [
+     1.52,
+     1.94
+    ],
+    [
+     2.58,
+     2.68
+    ],
+    [
+     2.68,
+     3.22
+    ],
+    [
+     3.22,
+     3.7
+    ],
+    [
+     3.7,
+     4.24
+    ],
+    [
+     4.24,
+     5.68
+    ],
+    [
+     5.68,
+     5.98
+    ],
+    [
+     5.98,
+     6.86
+    ]
+   ],
+   "cap_pos": "bottom",
+   "in": "dissolve",
+   "src": "ELA-FOTO",
+   "a": [
+    0.5,
+    0.5,
+    0.7
+   ],
+   "b": [
+    0.5,
+    0.5,
+    0.98
+   ],
+   "fx": {
+    "parallax": 90,
+    "bloom": 0.35,
+    "haze": 0.08,
+    "grade": {
+     "sat": 0.42,
+     "warm": -0.3,
+     "contrast": 1.18
+    },
+    "tone": {
+     "sh": [
+      0.05,
+      0.08,
+      0.14
+     ],
+     "hi": [
+      0.9,
+      0.88,
+      0.84
+     ],
+     "m": 0.5
+    },
+    "dof": 0.9,
+    "focus": [
+     0.2,
+     0.75
+    ]
+   },
+   "credit": [
+    "O vale de Elá hoje",
+    "Foto: Davidbena · CC0"
+   ],
+   "credit_t0": 1.6,
+   "credit_d": 5.0,
+   "amb": "crowd"
+  },
+  {
+   "dur": 10.981,
+   "cap": "O texto diz que o rei e todo o Israel, ao ouvirem aquelas palavras, ficaram abalados, e com muito medo.",
+   "kara": [
+    [
+     1.0,
+     1.76
+    ],
+    [
+     1.76,
+     2.06
+    ],
+    [
+     2.06,
+     2.44
+    ],
+    [
+     2.44,
+     2.68
+    ],
+    [
+     2.68,
+     2.8
+    ],
+    [
+     2.8,
+     3.2
+    ],
+    [
+     3.2,
+     3.42
+    ],
+    [
+     3.42,
+     3.64
+    ],
+    [
+     3.64,
+     3.84
+    ],
+    [
+     3.84,
+     4.2
+    ],
+    [
+     4.82,
+     4.98
+    ],
+    [
+     4.98,
+     5.44
+    ],
+    [
+     5.44,
+     5.76
+    ],
+    [
+     5.76,
+     6.22
+    ],
+    [
+     6.7,
+     7.12
+    ],
+    [
+     7.12,
+     7.68
+    ],
+    [
+     7.68,
+     8.16
+    ],
+    [
+     8.16,
+     8.34
+    ],
+    [
+     8.34,
+     8.62
+    ],
+    [
+     8.62,
+     9.0
+    ]
+   ],
+   "cap_pos": "bottom",
+   "in": "dissolve",
+   "src": "CLE-1923.414-PENCZ-SAUL",
+   "a": [
+    0.5,
+    0.458,
+    1.0
+   ],
+   "b": [
+    0.58,
+    0.38,
+    0.84
+   ],
+   "fx": {
+    "parallax": 90,
+    "bloom": 0.45,
+    "haze": 0.05,
+    "grade": {
+     "sat": 0.62,
+     "warm": 1.0,
+     "contrast": 1.14
+    },
+    "tone": {
+     "sh": [
+      0.07,
+      0.1,
+      0.17
+     ],
+     "hi": [
+      1.0,
+      0.86,
+      0.62
+     ],
+     "m": 0.42
+    }
+   },
+   "credit": [
+    "Georg Pencz",
+    "Cleveland Museum of Art · acervo aberto"
+   ],
+   "credit_t0": 1.6,
+   "credit_d": 5.0
+  },
+  {
+   "dur": 12.761,
+   "cap": "Até que chegou alguém que não estava ali para lutar. Estava ali para entregar comida. O nome dele era Davi.",
+   "kara": [
+    [
+     1.0,
+     1.72
+    ],
+    [
+     1.72,
+     1.94
+    ],
+    [
+     1.94,
+     2.22
+    ],
+    [
+     2.22,
+     2.72
+    ],
+    [
+     2.72,
+     3.32
+    ],
+    [
+     3.32,
+     3.46
+    ],
+    [
+     3.46,
+     3.78
+    ],
+    [
+     3.78,
+     4.04
+    ],
+    [
+     4.04,
+     4.24
+    ],
+    [
+     4.24,
+     4.64
+    ],
+    [
+     5.52,
+     6.0
+    ],
+    [
+     6.0,
+     6.34
+    ],
+    [
+     6.34,
+     6.92
+    ],
+    [
+     6.92,
+     7.32
+    ],
+    [
+     7.32,
+     7.7
+    ],
+    [
+     9.76,
+     10.04
+    ],
+    [
+     10.04,
+     10.28
+    ],
+    [
+     10.28,
+     10.64
+    ],
+    [
+     10.64,
+     11.06
+    ],
+    [
+     11.06,
+     11.54
+    ]
+   ],
+   "cap_pos": "bottom",
+   "in": "dissolve",
+   "src": "FIG-148-COMIDA",
+   "a": [
+    0.4825,
+    0.5,
+    0.96
+   ],
+   "b": [
+    0.45,
+    0.5,
+    0.7
+   ],
+   "fx": {
+    "parallax": 90,
+    "bloom": 0.45,
+    "haze": 0.05,
+    "grade": {
+     "sat": 0.62,
+     "warm": 1.0,
+     "contrast": 1.14
+    },
+    "tone": {
+     "sh": [
+      0.07,
+      0.1,
+      0.17
+     ],
+     "hi": [
+      1.0,
+      0.86,
+      0.62
+     ],
+     "m": 0.42
+    }
+   },
+   "credit": [
+    "Den Grooten Figuer-Bibel",
+    "Rijksmuseum · acervo aberto"
+   ],
+   "credit_t0": 1.6,
+   "credit_d": 5.0,
+   "texts": [
+    {
+     "t": "DAVI",
+     "size": 150,
+     "font": "serif",
+     "y": 0.4,
+     "track": 0.14,
+     "c": "gold",
+     "t0": 11.06,
+     "t1": 14.26
+    }
+   ]
+  },
+  {
+   "dur": 4.861000000000001,
+   "cap": "O do homem que gritava, Golias.",
+   "kara": [
+    [
+     1.0,
+     1.18
+    ],
+    [
+     1.18,
+     1.26
+    ],
+    [
+     1.26,
+     1.54
+    ],
+    [
+     1.54,
+     1.72
+    ],
+    [
+     1.72,
+     2.3
+    ],
+    [
+     2.94,
+     3.6
+    ]
+   ],
+   "cap_pos": "bottom",
+   "in": "flare",
+   "src": "GATH-FOTO",
+   "a": [
+    0.49,
+    0.5,
+    0.98
+   ],
+   "b": [
+    0.45,
+    0.5,
+    0.7
+   ],
+   "fx": {
+    "parallax": 90,
+    "bloom": 0.4,
+    "haze": 0.05,
+    "grade": {
+     "sat": 0.5,
+     "warm": 1.4,
+     "contrast": 1.25
+    },
+    "tone": {
+     "sh": [
+      0.09,
+      0.06,
+      0.04
+     ],
+     "hi": [
+      1.0,
+      0.8,
+      0.5
+     ],
+     "m": 0.5
+    },
+    "dof": 0.6,
+    "focus": [
+     0.25,
+     0.7
+    ]
+   },
+   "credit": [
+    "Tel es-Safi · identificado com Gate",
+    "Mapa do sítio · Wikimedia Commons · CC0"
+   ],
+   "credit_t0": 1.6,
+   "credit_d": 5.0,
+   "texts": [
+    {
+     "t": "GOLIAS",
+     "t0": 1.8,
+     "size": 150,
+     "font": "serif",
+     "y": 0.4,
+     "track": 0.14,
+     "c": "gold",
+     "t1": 5.0
+    }
+   ]
+  },
+  {
+   "dur": 6.4910000000000005,
+   "cap": "Para entender o que acontece nesse vale, vamos seguir o texto na ordem em que ele aparece.",
+   "kara": [
+    [
+     0.0,
+     0.38
+    ],
+    [
+     0.38,
+     0.82
+    ],
+    [
+     0.82,
+     1.06
+    ],
+    [
+     1.06,
+     1.12
+    ],
+    [
+     1.12,
+     1.64
+    ],
+    [
+     1.64,
+     1.96
+    ],
+    [
+     1.96,
+     2.4
+    ],
+    [
+     3.24,
+     3.32
+    ],
+    [
+     3.32,
+     3.66
+    ],
+    [
+     3.66,
+     3.9
+    ],
+    [
+     3.9,
+     4.1
+    ],
+    [
+     4.1,
+     4.36
+    ],
+    [
+     4.36,
+     4.86
+    ],
+    [
+     4.86,
+     5.1
+    ],
+    [
+     5.1,
+     5.26
+    ],
+    [
+     5.26,
+     5.36
+    ],
+    [
+     5.36,
+     5.72
+    ]
+   ],
+   "cap_pos": "bottom",
+   "in": "dip",
+   "kind": "card",
+   "items": [
+    {
+     "t": "HISTÓRIA NO CHÃO",
+     "size": 32,
+     "font": "sans",
+     "y": 0.36,
+     "c": "gold",
+     "track": 0.32,
+     "t0": 0.6
+    },
+    {
+     "t": "Davi e Golias",
+     "size": 150,
+     "font": "serif",
+     "y": 0.5,
+     "t0": 1.4
+    },
+    {
+     "t": "1 Samuel 17",
+     "size": 40,
+     "font": "serifr",
+     "y": 0.66,
+     "c": "gold",
+     "t0": 2.4
+    }
+   ],
+   "rule": {
+    "y": 0.585,
+    "w": 0.24,
+    "t0": 2.0
+   },
+   "bg": {
+    "top": [
+     0.11,
+     0.08,
+     0.055
+    ],
+    "bot": [
+     0.03,
+     0.025,
+     0.02
+    ]
+   }
+  }
+ ]
+}
