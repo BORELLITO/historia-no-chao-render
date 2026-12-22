@@ -1,0 +1,569 @@
+{
+ "placas": {
+  "MATSON-22878-ELA-COLORIDA": {
+   "box": [
+    0.04,
+    0.05,
+    0.96,
+    0.92
+   ],
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "mov": "pan_lr",
+   "cred": [
+    "Vale de Elá · 1 Samuel 17:1",
+    "Coleção Matson · Library of Congress"
+   ]
+  },
+  "CLE-1923.414-PENCZ-SAUL": {
+   "box": [
+    0.16,
+    0.1,
+    0.78,
+    0.9
+   ],
+   "foco": [
+    0.76,
+    0.38
+   ],
+   "mov": "push",
+   "cred": [
+    "Georg Pencz",
+    "Cleveland Museum of Art · acervo aberto"
+   ]
+  },
+  "FIG-148-COMIDA": {
+   "box": [
+    0.155,
+    0.14,
+    0.74,
+    0.8
+   ],
+   "foco": [
+    0.45,
+    0.5
+   ],
+   "mov": "push",
+   "cred": [
+    "Den Grooten Figuer-Bibel",
+    "Rijksmuseum · acervo aberto"
+   ]
+  },
+  "ARTBIBLE-PASTOR__a1": {
+   "box": [
+    0.03,
+    0.22,
+    0.96,
+    0.97
+   ],
+   "foco": [
+    0.36,
+    0.27
+   ],
+   "mov": "push",
+   "cred": [
+    "The Art Bible, 1896",
+    "Ilustração · domínio público"
+   ],
+   "sepia": false
+  },
+  "AZEKA-FOTO": {
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "mov": "push",
+   "wf": [
+    0.98,
+    0.72
+   ],
+   "cred": [
+    "Azeca, no vale de Elá",
+    "Foto: Wikimedia Commons · CC0"
+   ],
+   "fx": {
+    "dof": 0.8,
+    "focus": [
+     0.2,
+     0.7
+    ],
+    "bloom": 0.5,
+    "haze": 0.07,
+    "grade": {
+     "sat": 0.55,
+     "warm": 0.0,
+     "contrast": 1.12
+    },
+    "grade_to": {
+     "sat": 0.72,
+     "warm": 2.0,
+     "contrast": 1.18
+    },
+    "tone": {
+     "sh": [
+      0.05,
+      0.09,
+      0.17
+     ],
+     "hi": [
+      0.95,
+      0.9,
+      0.85
+     ],
+     "m": 0.38
+    },
+    "tone_to": {
+     "sh": [
+      0.1,
+      0.07,
+      0.04
+     ],
+     "hi": [
+      1.0,
+      0.82,
+      0.52
+     ],
+     "m": 0.5
+    }
+   }
+  },
+  "ELA-FOTO": {
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": [
+    0.5,
+    0.5
+   ],
+   "mov": "pull",
+   "wf": [
+    0.98,
+    0.7
+   ],
+   "cred": [
+    "O vale de Elá hoje",
+    "Foto: Davidbena · CC0"
+   ],
+   "fx": {
+    "dof": 0.9,
+    "focus": [
+     0.2,
+     0.75
+    ],
+    "bloom": 0.35,
+    "haze": 0.08,
+    "grade": {
+     "sat": 0.42,
+     "warm": -0.3,
+     "contrast": 1.18
+    },
+    "tone": {
+     "sh": [
+      0.05,
+      0.08,
+      0.14
+     ],
+     "hi": [
+      0.9,
+      0.88,
+      0.84
+     ],
+     "m": 0.5
+    }
+   }
+  },
+  "GATH-FOTO": {
+   "box": [
+    0.06,
+    0.06,
+    0.57,
+    0.9
+   ],
+   "foco": [
+    0.45,
+    0.5
+   ],
+   "mov": "push",
+   "wf": [
+    0.98,
+    0.7
+   ],
+   "cred": [
+    "Tel es-Safi · identificado com Gate",
+    "Mapa do sítio · Wikimedia Commons · CC0"
+   ],
+   "fx": {
+    "dof": 0.6,
+    "focus": [
+     0.25,
+     0.7
+    ],
+    "bloom": 0.4,
+    "grade": {
+     "sat": 0.5,
+     "warm": 1.4,
+     "contrast": 1.25
+    },
+    "tone": {
+     "sh": [
+      0.09,
+      0.06,
+      0.04
+     ],
+     "hi": [
+      1.0,
+      0.8,
+      0.5
+     ],
+     "m": 0.5
+    }
+   }
+  },
+  "CLE-DAVI-ESCULT": {
+   "box": [
+    0.05,
+    0.02,
+    0.95,
+    0.98
+   ],
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "mov": "push",
+   "wf": [
+    0.95,
+    0.62
+   ],
+   "cred": [
+    "Davi vitorioso sobre Golias",
+    "Escultura italiana · Cleveland Museum of Art"
+   ]
+  },
+  "ARTBIBLE-PASTOR__a2": {
+   "box": [
+    0.14,
+    0.08,
+    0.86,
+    0.9
+   ],
+   "foco": [
+    0.45,
+    0.45
+   ],
+   "mov": "push",
+   "cred": [
+    "The Art Bible, 1896",
+    "Ilustração · domínio público"
+   ],
+   "sepia": true
+  },
+  "ALEPPO-DEUT": {
+   "box": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "foco": [
+    0.5,
+    0.3
+   ],
+   "mov": "pan",
+   "wf": [
+    0,
+    0.9
+   ],
+   "cred": [
+    "Códice de Alepo",
+    "Bíblia hebraica, séc. X · domínio público"
+   ],
+   "fx": {
+    "grade": {
+     "sat": 0.8,
+     "warm": 0.6,
+     "contrast": 1.1
+    }
+   }
+  }
+ },
+ "cenas": {
+  "1": [
+   {
+    "obra": "MATSON-22878-ELA-COLORIDA",
+    "ate": 1,
+    "counter": {
+     "from": 1,
+     "to": 40,
+     "t0": 0.6,
+     "t1": 6.2,
+     "label": "dias",
+     "x": 0.955,
+     "y": 0.16
+    }
+   },
+   {
+    "obra": "AZEKA-FOTO",
+    "ate": 3,
+    "in": "mist"
+   },
+   {
+    "obra": "ELA-FOTO",
+    "ate": 5,
+    "in": "dissolve",
+    "amb": "crowd"
+   },
+   {
+    "obra": "CLE-1923.414-PENCZ-SAUL",
+    "ate": 6,
+    "in": "dissolve",
+    "wf": [
+     1.0,
+     0.84
+    ]
+   },
+   {
+    "obra": "FIG-148-COMIDA",
+    "ate": 9,
+    "in": "dissolve",
+    "texts": [
+     {
+      "t": "DAVI",
+      "at": "Davi",
+      "dur": 3.2,
+      "size": 150,
+      "font": "serif",
+      "y": 0.4,
+      "track": 0.14,
+      "c": "gold"
+     }
+    ]
+   },
+   {
+    "obra": "GATH-FOTO",
+    "ate": 10,
+    "in": "flare",
+    "texts": [
+     {
+      "t": "GOLIAS",
+      "t0": 0.8,
+      "dur": 3.2,
+      "size": 150,
+      "font": "serif",
+      "y": 0.4,
+      "track": 0.14,
+      "c": "gold"
+     }
+    ]
+   },
+   {
+    "ate": 11,
+    "in": "dip",
+    "card": {
+     "bg": {
+      "top": [
+       0.11,
+       0.08,
+       0.055
+      ],
+      "bot": [
+       0.03,
+       0.025,
+       0.02
+      ]
+     },
+     "items": [
+      {
+       "t": "HISTÓRIA NO CHÃO",
+       "size": 32,
+       "font": "sans",
+       "y": 0.36,
+       "c": "gold",
+       "track": 0.32,
+       "t0": 0.6
+      },
+      {
+       "t": "Davi e Golias",
+       "size": 150,
+       "font": "serif",
+       "y": 0.5,
+       "t0": 1.4
+      },
+      {
+       "t": "1 Samuel 17",
+       "size": 40,
+       "font": "serifr",
+       "y": 0.66,
+       "c": "gold",
+       "t0": 2.4
+      }
+     ],
+     "rule": {
+      "y": 0.585,
+      "w": 0.24,
+      "t0": 2.0
+     }
+    }
+   }
+  ],
+  "2": [
+   {
+    "obra": "CLE-DAVI-ESCULT",
+    "ate": 2,
+    "in": "dissolve"
+   },
+   {
+    "obra": "ARTBIBLE-PASTOR__a2",
+    "ate": 3,
+    "in": "dissolve"
+   },
+   {
+    "obra": "ARTBIBLE-PASTOR__a1",
+    "ate": 4,
+    "in": "dissolve"
+   },
+   {
+    "ate": 5,
+    "in": "dip",
+    "card": {
+     "bg": {
+      "top": [
+       0.11,
+       0.08,
+       0.055
+      ],
+      "bot": [
+       0.03,
+       0.025,
+       0.02
+      ]
+     },
+     "items": [
+      {
+       "t": "NO CAMINHO",
+       "size": 30,
+       "font": "sans",
+       "y": 0.22,
+       "c": "gold",
+       "track": 0.32,
+       "t0": 0.5
+      },
+      {
+       "t": "um rapaz que ninguém levou a sério",
+       "size": 58,
+       "font": "serif",
+       "y": 0.4,
+       "at": "rapaz"
+      },
+      {
+       "t": "uma armadura que não serviu",
+       "size": 58,
+       "font": "serif",
+       "y": 0.54,
+       "at": "armadura"
+      },
+      {
+       "t": "uma frase que explica a batalha",
+       "size": 58,
+       "font": "serif",
+       "y": 0.68,
+       "at": "frase"
+      }
+     ],
+     "rule": {
+      "y": 0.29,
+      "w": 0.18,
+      "t0": 0.8
+     }
+    }
+   },
+   {
+    "obra": "ALEPPO-DEUT",
+    "ate": 6,
+    "in": "dissolve",
+    "texts": [
+     {
+      "t": "1 Samuel 17",
+      "at": "dois",
+      "dur": 6,
+      "size": 64,
+      "font": "serif",
+      "x": 0.24,
+      "y": 0.3,
+      "c": "gold"
+     },
+     {
+      "t": "2 Samuel 21",
+      "at": "textos",
+      "dur": 5,
+      "size": 64,
+      "font": "serif",
+      "x": 0.76,
+      "y": 0.3,
+      "c": "gold"
+     }
+    ]
+   },
+   {
+    "ate": 7,
+    "in": "dip",
+    "card": {
+     "bg": {
+      "top": [
+       0.11,
+       0.08,
+       0.055
+      ],
+      "bot": [
+       0.03,
+       0.025,
+       0.02
+      ]
+     },
+     "items": [
+      {
+       "t": "CAPÍTULO I",
+       "size": 30,
+       "font": "sans",
+       "y": 0.38,
+       "c": "gold",
+       "track": 0.32,
+       "t0": 0.4
+      },
+      {
+       "t": "O Vale",
+       "size": 150,
+       "font": "serif",
+       "y": 0.52,
+       "t0": 0.9
+      },
+      {
+       "t": "1 Samuel 17:1–3",
+       "size": 38,
+       "font": "serifr",
+       "y": 0.67,
+       "c": "gold",
+       "t0": 1.6
+      }
+     ],
+     "rule": {
+      "y": 0.605,
+      "w": 0.2,
+      "t0": 1.3
+     }
+    }
+   }
+  ]
+ }
+}

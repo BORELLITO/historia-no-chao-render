@@ -119,6 +119,89 @@ def rays(hi, cx, cy, n=10, k=0.035):
     for j in range(1, n + 1):
         M = cv2.getRotationMatrix2D((cx / ds, cy / ds), 0, 1 + k * j / n * 3); acc += cv2.warpAffine(hs, M, (w // ds, h // ds), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_CONSTANT) * (1 - j / (n + 1))
     return cv2.resize(acc / n, (w, h), interpolation=cv2.INTER_LINEAR)
+
+# ---------- CAMADA PREMIUM (v2): textos, creditos, contador, cartoes ----------
+def _pf(kind, px):
+    fs = {"sans": [os.path.join(_HD, "fonts", "AtkinsonHyperlegibleNext-Bold.ttf")],
+          "serif": ["/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"],
+          "serifr": ["/usr/share/fonts/truetype/liberation/LiberationSerif-Regular.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSerif.ttf"]}[kind] + ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"]
+    for f in fs:
+        if os.path.exists(f): return ImageFont.truetype(f, max(8, int(px)))
+    return ImageFont.load_default()
+_TM = {}
+GOLD = np.array([.93, .80, .52], np.float32); IVORY = np.array([.97, .95, .90], np.float32)
+def tmask(t, size, font="sans", x=0.5, y=0.5, anchor="c", track=0.0, shadow=True):
+    key = (t, size, font, x, y, anchor, track)
+    if key in _TM: return _TM[key]
+    px = size * SC; ft = _pf(font, px * 2); big = Image.new("L", (W * 2, H * 2), 0); d = ImageDraw.Draw(big)
+    if track:
+        ws = [d.textlength(ch, font=ft) + track * px * 2 for ch in t]; tw = sum(ws) - track * px * 2
+    else: tw = d.textlength(t, font=ft)
+    x0 = (x * W * 2 - tw / 2) if anchor == "c" else (x * W * 2 if anchor == "l" else x * W * 2 - tw); yy = y * H * 2 - px * 2 * 0.5
+    if track:
+        cx_ = x0
+        for ch, w_ in zip(t, ws): d.text((cx_, yy), ch, font=ft, fill=255); cx_ += w_
+    else: d.text((x0, yy), t, font=ft, fill=255)
+    f_ = lambda m: np.asarray(m.resize((W, H), Image.LANCZOS)).astype(np.float32)[..., None] / 255
+    fill = f_(big); sh = None
+    if shadow:
+        sh = np.clip(f_(big.filter(ImageFilter.MaxFilter(max(3, int(7 * SC) | 1))).filter(ImageFilter.GaussianBlur(7 * SC))) * 1.5, 0, 1)
+    ys, xs = np.nonzero(fill[..., 0] > 0.004) if shadow is False else np.nonzero(sh[..., 0] > 0.004)
+    bb = (max(0, ys.min() - 2), min(H, ys.max() + 3), max(0, xs.min() - 2), min(W, xs.max() + 3)) if len(ys) else (0, 1, 0, 1)
+    r = (bb, fill[bb[0]:bb[1], bb[2]:bb[3]], None if sh is None else sh[bb[0]:bb[1], bb[2]:bb[3]]); _TM[key] = r; return r
+def paste_t(a, m, col, al):
+    if al <= 0.003: return a
+    (y0, y1, x0, x1), fill, sh = m; reg = a[y0:y1, x0:x1]
+    if sh is not None: reg = reg * (1 - sh * (0.72 * al))
+    a[y0:y1, x0:x1] = reg * (1 - fill * al) + col * fill * al; return a
+def fade_al(t, t0, t1, fi=0.6, fo=0.6): return sstep((t - t0) / fi) * sstep((t1 - t) / fo)
+def prem_layer(s, i, a):
+    t = i / FPS
+    for sp in s.get("texts", []):
+        al = fade_al(t, sp["t0"], sp["t1"], sp.get("fi", 0.7), sp.get("fo", 0.6))
+        if al > 0.003:
+            col = GOLD if sp.get("c") == "gold" else IVORY
+            drift = 0.0 if not sp.get("drift") else sp["drift"] * (t - sp["t0"]) / max(0.1, sp["t1"] - sp["t0"])
+            m = tmask(sp["t"], sp.get("size", 60), sp.get("font", "sans"), sp.get("x", 0.5), sp.get("y", 0.5) + drift, sp.get("anchor", "c"), sp.get("track", 0.0))
+            a = paste_t(a, m, col, al)
+    cr = s.get("credit")
+    if cr:
+        t0 = s.get("credit_t0", 1.0); t1 = min(s["dur"] - 0.6, t0 + s.get("credit_d", 5.0)); al = fade_al(t, t0, t1, 0.8, 0.8)
+        if al > 0.003 and t1 > t0:
+            a = paste_t(a, tmask(cr[0].upper(), 25, "sans", 0.045, 0.062, "l", 0.06), GOLD, al)
+            if len(cr) > 1: a = paste_t(a, tmask(cr[1], 31, "serifr", 0.045, 0.098, "l"), IVORY, al * 0.95)
+    ct = s.get("counter")
+    if ct:
+        al = fade_al(t, ct["t0"], ct["t1"], 0.6, 0.8)
+        if al > 0.003:
+            v = int(round(ct["from"] + (ct["to"] - ct["from"]) * sstep((t - ct["t0"]) / max(0.1, ct["t1"] - ct["t0"] - 0.6))))
+            a = paste_t(a, tmask(str(v), ct.get("size", 150), "serif", ct.get("x", 0.86), ct.get("y", 0.80), "r"), GOLD, al)
+            a = paste_t(a, tmask(ct["label"].upper(), 30, "sans", ct.get("x", 0.86), ct.get("y", 0.80) + 0.085, "r", 0.08), IVORY, al * 0.9)
+    return a
+_CB = {}
+def card_frame(s, i, F):
+    t = i / FPS; bg = s.get("bg", {}); top = np.array(bg.get("top", [.10, .075, .05]), np.float32); bot = np.array(bg.get("bot", [.035, .028, .022]), np.float32)
+    k = id(s)
+    if k not in _CB:
+        yv = np.linspace(0, 1, H, dtype=np.float32)[:, None, None]; base = top * (1 - yv) + bot * yv; base = np.broadcast_to(base, (H, W, 3)).copy()
+        nz = cv2.GaussianBlur(rng.standard_normal((H // 4, W // 4)).astype(np.float32), (0, 0), 6); nz = cv2.resize(nz, (W, H)) * 0.012
+        _CB[k] = np.clip(base + nz[..., None], 0, 1)
+    a = _CB[k].copy(); pulse = 1 + 0.04 * np.sin(t * 1.3)
+    a = a * np.float32(pulse)
+    for sp in s.get("items", []):
+        al = fade_al(t, sp.get("t0", 0.4), s["dur"] + 5, sp.get("fi", 1.0), 1.0) * min(1.0, sstep((s["dur"] - t) / 0.7))
+        if al > 0.003:
+            col = GOLD if sp.get("c") == "gold" else IVORY
+            m = tmask(sp["t"], sp.get("size", 80), sp.get("font", "serif"), sp.get("x", 0.5), sp.get("y", 0.5) - 0.012 * (1 - sstep((t - sp.get("t0", 0.4)) / 1.6)), sp.get("anchor", "c"), sp.get("track", 0.0), shadow=False)
+            a = paste_t(a, m, col, al)
+    rl = s.get("rule")
+    if rl:
+        g = sstep((t - rl.get("t0", 0.6)) / 1.4); wd = int(W * rl.get("w", 0.22) * g); yy = int(H * rl.get("y", 0.5)); xx = int(W * 0.5 - wd / 2)
+        if wd > 2: a[yy:yy + max(1, int(2 * SC)), xx:xx + wd] = a[yy:yy + max(1, int(2 * SC)), xx:xx + wd] * 0.2 + GOLD * 0.8 * min(1.0, sstep((s["dur"] - t) / 0.7))
+    L = s["_dust"].layer(i, 0) * np.float32(0.45); a = a + cv2.transform(cv2.merge([L * 0, L, L * 0]).astype(np.float32), MCOL) * 0.7
+    lum = cv2.cvtColor(np.ascontiguousarray(a, dtype=np.float32), GRAY); gn = rng.standard_normal((H, W), dtype=np.float32)
+    return np.clip(a * VIG + (gn * np.float32(0.018) * (np.float32(1.2) - lum))[..., None], 0, 1)
+
 class Prep:
     """tratamento da gravura inteira, feito 1x por plano."""
     def __init__(s, sh):
@@ -126,14 +209,16 @@ class Prep:
         base = np.asarray(im).astype(np.float32) * np.float32(1 / 255); gr = fx.get("grade", {}); sat = gr.get("sat", 0.72); warm = gr.get("warm", 1.0); con = gr.get("contrast", 0.92)
         dof = fx.get("dof", 0.0); f0, f1 = fx.get("focus", [0.35, 0.65]); bl = fx.get("bloom", 0.5); ry = fx.get("rays", 0.0)
         focs = ([f0, f1] if abs(f1 - f0) > 0.05 else [(f0 + f1) / 2]) if dof else [None]; s.imgs = []
-        for foc in focs:
-            a = base
+        gto = fx.get("grade_to"); tnto = fx.get("tone_to", fx.get("tone"))
+        variants = [(foc, gr, fx.get("tone")) for foc in focs]
+        if gto: variants = [(focs[0], gr, fx.get("tone")), (focs[0], gto, tnto)]
+        for foc, gr_, tn in variants:
+            sat = gr_.get("sat", 0.72); warm = gr_.get("warm", 1.0); con = gr_.get("contrast", 0.92); a = base
             if foc is not None:
                 dist = np.abs(dm - foc)[..., None]; b1 = blur(a, 2.2 * dof * SC * k); b2 = blur(a, 5.5 * dof * SC * k)
                 w1 = np.clip((dist - 0.12) / 0.18, 0, 1); w2 = np.clip((dist - 0.30) / 0.25, 0, 1); a = a * (1 - w1) + b1 * w1; a = a * (1 - w2) + b2 * w2
             else: a = a.copy()
             g = cv2.cvtColor(a, GRAY)[..., None]; a = g + (a - g) * sat; a = np.clip((a - 0.5) * con + 0.5 + 0.02, 0, 1); a[..., 0] *= 1.0 + 0.06 * warm; a[..., 2] *= 1.0 - 0.10 * warm
-            tn = fx.get("tone")
             if tn:
                 lm = np.clip(cv2.cvtColor(np.ascontiguousarray(a, dtype=np.float32), GRAY), 0, 1)[..., None]; lm = lm * lm * (3 - 2 * lm)
                 S_ = np.array(tn["sh"], np.float32); H_ = np.array(tn["hi"], np.float32); a = a * (1 - tn["m"]) + (S_ + (H_ - S_) * lm) * tn["m"]
@@ -145,8 +230,8 @@ class Prep:
         s.dm = Image.fromarray(dm, mode="F"); s.sec = round(time.time() - t, 1); print(f"prep {sh['src']} em {s.sec}s", flush=True)
 shots = cfg["shots"]
 for s in shots:
-    s["_black"] = s.get("kind") == "black"
-    if not s["_black"]: assert min(s["a"][2], s["b"][2]) >= 0.55, f"janela estreita demais em {s['src']}"
+    s["_black"] = s.get("kind") == "black"; s["_card"] = s.get("kind") == "card"
+    if not s["_black"] and not s["_card"]: assert min(s["a"][2], s["b"][2]) >= 0.55, f"janela estreita demais em {s['src']}"
     if CAPV3 and not s["_black"]:
         s["_tx"] = s["_ol"] = s["_T"] = None; s["_band"] = 0; s["_K1"] = 1.0; s["_C1"] = 0; s["_dust"] = Dust(); s["_emb"] = Embers(); continue
     tx, ol, wl = cap_masks(s.get("cap", ""), s.get("ref"), center=("mid_low" if s.get("cap_pos") == "mid_low" else bool(s["_black"] or s.get("cap_pos") == "center"))); s["_tx"], s["_ol"] = tx, ol
@@ -163,6 +248,7 @@ MCOL = np.array([[1.0, .95, 1.0], [.88, .78, .55], [.66, .5, .2]], np.float32)
 def render(s, i, F, pr):
     if s["_black"]:
         al = cap_al(i, F); return np.clip((kcol(s, i) if s["_T"] is not None else COL * s["_tx"]) * al, 0, 1)
+    if s.get("_card"): return card_frame(s, i, F)
     t = i / (F - 1); e = 0.85 * t + 0.15 * sstep(t); fx = s.get("fx", {}); im = pr.imgs[0]
     cx, cy, wf = [s["a"][k] + (s["b"][k] - s["a"][k]) * e for k in range(3)]
     hh = fx.get("handheld", 0.0012); ph = s["_dust"].ph[1]
@@ -194,7 +280,9 @@ def render(s, i, F, pr):
             a = a * (1 - 0.55 * fld) + fld * 0.06 * WARMC
     if fx.get("fire"): a = a * np.float32(1 + 0.03 * np.sin(i * 0.8) + 0.02 * rng.normal())
     a = np.ascontiguousarray(a, dtype=np.float32); lum = cv2.cvtColor(a, GRAY); gn = rng.standard_normal((H, W), dtype=np.float32)
-    a = a * VIG + (gn * np.float32(0.016) * (np.float32(1.15) - lum))[..., None]
+    flk = 1.0 + fx.get("flicker", 0.012) * (np.sin(i * 0.61 + ph * 3) * 0.6 + np.sin(i * 1.7 + ph) * 0.4)
+    a = a * VIG * np.float32(flk) + (gn * np.float32(fx.get("grain", 0.020)) * (np.float32(1.15) - lum))[..., None]
+    a = prem_layer(s, i, a)
     if CAPV3: return np.clip(a, 0, 1)
     al = cap_al(i, F)
     if al >= 1: a = a * s["_K1"] + kcol(s, i)
@@ -258,7 +346,7 @@ for g in range(total):
     for si, s in enumerate(shots):
         F = int(s["dur"] * FPS); i = g - starts[si]
         if not 0 <= i < F: continue
-        if si not in PR: PR[si] = None if s["_black"] else Prep(s)
+        if si not in PR: PR[si] = None if (s["_black"] or s.get("_card")) else Prep(s)
         fr = render(s, i, F, PR[si]); ov = s["_ov"]; m = 1.0 if (ov == 0 or i >= ov) else sstep(i / ov)
         fd = 1.0
         if s.get("in") == "dip": fd = min(fd, sstep(i / (0.4 * FPS)))
