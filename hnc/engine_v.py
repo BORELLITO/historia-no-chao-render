@@ -26,7 +26,7 @@ def depth_for(im):
     d = cv2.GaussianBlur(d, (0, 0), max(2, im.width / 350)); return d.astype(np.float32), src
 P = {}; D = {}
 for k, v in cfg["plates"].items():
-    im = Image.open(f"hnc/quarentena/{k}.jpg").convert("RGB"); b = v["box"]
+    im = Image.open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "quarentena", f"{k}.jpg")).convert("RGB"); b = v["box"]
     if b == "auto":
         sm = np.asarray(im.resize((800, int(800 * im.height / im.width)))).astype(np.float32); e = max(2, int(sm.shape[0] * .02))
         edge = np.concatenate([sm[:e].reshape(-1, 3), sm[-e:].reshape(-1, 3), sm[:, :e].reshape(-1, 3), sm[:, -e:].reshape(-1, 3)]); bg = np.median(edge, axis=0)
@@ -364,5 +364,5 @@ print(f"PERF modo={'previa' if PREVIEW else 'final'} {W}x{H} {FPS}fps quadros={t
 ks = sorted(stills); sh_ = Image.new("RGB", (960, 270 * ((len(ks) + 1) // 2)))
 for n, k in enumerate(ks): sh_.paste(stills[k], ((n % 2) * 480, (n // 2) * 270))
 SHEET = OUT + ".sheet.jpg"; sh_.save(SHEET, quality=82)
-for tag, f in ((TAG + "LOOK", SHEET), (TAG + "MP4", OUT)):
+for tag, f in (() if os.environ.get("ENG_NOB64", "1") == "1" else ((TAG + "LOOK", SHEET), (TAG + "MP4", OUT))):
     b64 = base64.b64encode(open(f, "rb").read()).decode(); print(f"{tag}B64START"); [print(b64[i:i + 4000]) for i in range(0, len(b64), 4000)]; print(f"{tag}B64END", len(b64))

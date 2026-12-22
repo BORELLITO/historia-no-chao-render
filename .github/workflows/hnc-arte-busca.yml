@@ -16,7 +16,7 @@ jobs:
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
       - run: python -m pip install --disable-pip-version-check -q pillow
-      - run: set -o pipefail; python3 voz/arte_busca.py run/arte_q.json /tmp/sheets 2>&1 | tail -80
+      - run: set -o pipefail; python3 -u voz/arte_busca.py run/arte_q.json /tmp/sheets 2>&1 | tail -120
       - name: Publica folhas e consome gatilho
         run: |
           git config user.name "shorts-arte"; git config user.email "shorts-arte@users.noreply.github.com"

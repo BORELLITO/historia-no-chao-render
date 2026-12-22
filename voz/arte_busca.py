@@ -8,7 +8,7 @@ Q = json.load(open(sys.argv[1])); OUT = Path(sys.argv[2]); OUT.mkdir(parents=Tru
 def get(u, binary=False, tries=3):
     for k in range(tries):
         try:
-            r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=45).read()
+            r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=30).read()
             return r if binary else json.loads(r)
         except Exception as e:
             print("erro", u[:90], repr(e)[:80]); time.sleep(4)
@@ -35,8 +35,9 @@ def commons(q, n):
 F = {"cleveland": cleveland, "aic": aic, "commons": commons}
 try: FT = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 15)
 except Exception: FT = ImageFont.load_default()
-allc = {}
+allc = {}; T0 = time.time()
 for qi, q in enumerate(Q["queries"]):
+    if time.time() - T0 > 1500: print("orcamento de tempo esgotado em", q["q"]); break
     tag = q["tag"]; cands = []
     for s in q.get("sources", Q.get("sources", ["cleveland", "aic"])):
         try: cands += list(F[s](q["q"], q.get("n", 10)))
@@ -44,8 +45,10 @@ for qi, q in enumerate(Q["queries"]):
         time.sleep(0.6)
     cands = [c for c in cands if c.get("thumb")][:q.get("max", 24)]
     tiles = []
-    for k, c in enumerate(cands):
-        b = get(c["thumb"], True)
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(8) as ex: bs = list(ex.map(lambda c: get(c["thumb"], True, 2), cands))
+    for k, (c, b) in enumerate(zip(cands, bs)):
+        if not b: continue
         try: im = Image.open(io.BytesIO(b)).convert("RGB")
         except Exception: continue
         c["k"] = f"{tag}-{k:02d}"; im.thumbnail((300, 300)); t = Image.new("RGB", (310, 345), (24, 22, 20)); t.paste(im, ((310 - im.width) // 2, 4))
@@ -55,5 +58,5 @@ for qi, q in enumerate(Q["queries"]):
         cols = 5; rows = (len(tiles) + cols - 1) // cols; sh = Image.new("RGB", (cols * 310, rows * 345), (12, 12, 12))
         for i, t in enumerate(tiles): sh.paste(t, ((i % cols) * 310, (i // cols) * 345))
         sh.save(OUT / f"{tag}.jpg", quality=78)
-    print("consulta", q["q"], "->", len(tiles), flush=True)
+    print("consulta", q["q"], "->", len(tiles), round(time.time() - T0), "s", flush=True)
 json.dump(allc, open(OUT / "cand.json", "w"), ensure_ascii=False, indent=1)
