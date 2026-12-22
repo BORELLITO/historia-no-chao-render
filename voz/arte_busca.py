@@ -32,7 +32,16 @@ def commons(q, n):
         ii = (p.get("imageinfo") or [{}])[0]; lic = ii.get("extmetadata", {}).get("LicenseShortName", {}).get("value", "")
         if not (lic.startswith("CC0") or lic.lower().startswith("public domain")) or not str(ii.get("mime", "")).startswith("image/jpeg"): continue
         yield {"src": "commons", "id": p["title"].replace("File:", ""), "title": p["title"].replace("File:", "")[:80], "artist": re.sub("<[^>]+>", "", ii.get("extmetadata", {}).get("Artist", {}).get("value", ""))[:40], "date": "", "lic": lic, "thumb": ii.get("thumburl"), "full": ii.get("url"), "w": ii.get("width"), "h": ii.get("height")}
-F = {"cleveland": cleveland, "aic": aic, "commons": commons}
+def wellcome(q, n):
+    j = get("https://api.wellcomecollection.org/catalogue/v2/images?" + urllib.parse.urlencode({"query": q, "pageSize": n, "locations.license": "pdm,cc-0"}))
+    for r in (j or {}).get("results", []):
+        loc = next((l for l in (r.get("locations") or []) if "iiif" in str(l.get("url", ""))), None)
+        if not loc: continue
+        lid = (loc.get("license") or {}).get("id", ""); base = loc["url"].replace("/info.json", "")
+        if lid not in ("pdm", "cc-0"): continue
+        src = r.get("source") or {}
+        yield {"src": "wellcome", "id": r["id"], "title": src.get("title"), "artist": "", "date": "", "lic": "CC0" if lid == "cc-0" else "Public Domain Mark", "thumb": base + "/full/!400,400/0/default.jpg", "full": base + "/full/!2400,2400/0/default.jpg", "w": None, "h": None}
+F = {"cleveland": cleveland, "aic": aic, "commons": commons, "wellcome": wellcome}
 try: FT = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 15)
 except Exception: FT = ImageFont.load_default()
 allc = {}; T0 = time.time()
