@@ -19,7 +19,7 @@ jobs:
       - run: python -m pip install --disable-pip-version-check -q pillow
       - id: t
         run: |
-          F=$(git diff-tree --no-commit-id --name-only -r --diff-filter=AM HEAD | grep '^run/arte_busca_.*\.json$' | head -1)
+          F=$(git diff-tree --root --no-commit-id --name-only -r --diff-filter=AM HEAD | grep '^run/arte_busca_.*\.json$' | head -1)
           echo "f=$F" >> "$GITHUB_OUTPUT"
           python3 -c "import json;j=json.load(open('$F'));print('q='+j['q']);print('branch='+j['branch'])" >> "$GITHUB_OUTPUT"
       - run: set -o pipefail; python3 -u voz/arte_busca.py "${{ steps.t.outputs.q }}" /tmp/sheets 2>&1 | tail -120
