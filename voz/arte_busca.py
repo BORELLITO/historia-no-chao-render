@@ -1,0 +1,59 @@
+"""Busca de obras de dominio publico/CC0 para os Shorts (leitura): Cleveland Open Access (CC0), Art Institute of Chicago (CC0) e Wikimedia Commons (so PD/CC0).
+Uso: python voz/arte_busca.py run/arte_q.json OUTDIR   -> folhas de contato (uma por consulta) + cand.json com fonte, titulo, autor, licenca, url do arquivo grande."""
+import json, sys, time, io, re, urllib.parse, urllib.request
+from pathlib import Path
+from PIL import Image, ImageDraw, ImageFont
+UA = "VerboNoChaoShorts/0.1 (+https://github.com/BORELLITO/historia-no-chao-render; busca pontual de obras livres)"
+Q = json.load(open(sys.argv[1])); OUT = Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True)
+def get(u, binary=False, tries=3):
+    for k in range(tries):
+        try:
+            r = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": UA}), timeout=45).read()
+            return r if binary else json.loads(r)
+        except Exception as e:
+            print("erro", u[:90], repr(e)[:80]); time.sleep(4)
+    return None
+def cleveland(q, n):
+    j = get("https://openaccess-api.clevelandart.org/api/artworks/?" + urllib.parse.urlencode({"q": q, "has_image": 1, "cc0": 1, "limit": n}))
+    for a in (j or {}).get("data", []):
+        im = (a.get("images") or {}).get("web") or {}
+        if not im.get("url"): continue
+        big = ((a.get("images") or {}).get("print") or im)
+        yield {"src": "cleveland", "id": str(a.get("accession_number")), "title": a.get("title"), "artist": ", ".join(c.get("description", "") for c in (a.get("creators") or []))[:60], "date": a.get("creation_date"), "lic": "CC0", "thumb": im["url"], "full": big.get("url") or im["url"], "w": big.get("width") or im.get("width"), "h": big.get("height") or im.get("height")}
+def aic(q, n):
+    j = get("https://api.artic.edu/api/v1/artworks/search?" + urllib.parse.urlencode({"q": q, "query[term][is_public_domain]": "true", "fields": "id,title,artist_display,date_display,image_id,thumbnail,medium_display", "limit": n}))
+    for a in (j or {}).get("data", []):
+        if not a.get("image_id"): continue
+        th = a.get("thumbnail") or {}
+        yield {"src": "aic", "id": str(a["id"]), "title": a.get("title"), "artist": (a.get("artist_display") or "").split("\n")[0][:60], "date": a.get("date_display"), "lic": "CC0 (public domain)", "thumb": f"https://www.artic.edu/iiif/2/{a['image_id']}/full/400,/0/default.jpg", "full": f"https://www.artic.edu/iiif/2/{a['image_id']}/full/1686,/0/default.jpg", "w": th.get("width"), "h": th.get("height")}
+def commons(q, n):
+    j = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrsearch": q, "gsrlimit": n, "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 400, "iiextmetadatafilter": "LicenseShortName|Artist"}))
+    for p in sorted(((j or {}).get("query", {}).get("pages", {})).values(), key=lambda x: x.get("index", 0)):
+        ii = (p.get("imageinfo") or [{}])[0]; lic = ii.get("extmetadata", {}).get("LicenseShortName", {}).get("value", "")
+        if not (lic.startswith("CC0") or lic.lower().startswith("public domain")) or not str(ii.get("mime", "")).startswith("image/jpeg"): continue
+        yield {"src": "commons", "id": p["title"].replace("File:", ""), "title": p["title"].replace("File:", "")[:80], "artist": re.sub("<[^>]+>", "", ii.get("extmetadata", {}).get("Artist", {}).get("value", ""))[:40], "date": "", "lic": lic, "thumb": ii.get("thumburl"), "full": ii.get("url"), "w": ii.get("width"), "h": ii.get("height")}
+F = {"cleveland": cleveland, "aic": aic, "commons": commons}
+try: FT = ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", 15)
+except Exception: FT = ImageFont.load_default()
+allc = {}
+for qi, q in enumerate(Q["queries"]):
+    tag = q["tag"]; cands = []
+    for s in q.get("sources", Q.get("sources", ["cleveland", "aic"])):
+        try: cands += list(F[s](q["q"], q.get("n", 10)))
+        except Exception as e: print("falha", s, q["q"], repr(e)[:80])
+        time.sleep(0.6)
+    cands = [c for c in cands if c.get("thumb")][:q.get("max", 24)]
+    tiles = []
+    for k, c in enumerate(cands):
+        b = get(c["thumb"], True)
+        try: im = Image.open(io.BytesIO(b)).convert("RGB")
+        except Exception: continue
+        c["k"] = f"{tag}-{k:02d}"; im.thumbnail((300, 300)); t = Image.new("RGB", (310, 345), (24, 22, 20)); t.paste(im, ((310 - im.width) // 2, 4))
+        d = ImageDraw.Draw(t); d.text((6, 306), f"{c['k']} {c['src'][:3]} {c.get('w')}x{c.get('h')}", fill=(240, 200, 120), font=FT); d.text((6, 324), (c["title"] or "")[:40], fill=(230, 230, 230), font=FT); tiles.append(t)
+    allc[tag] = cands
+    if tiles:
+        cols = 5; rows = (len(tiles) + cols - 1) // cols; sh = Image.new("RGB", (cols * 310, rows * 345), (12, 12, 12))
+        for i, t in enumerate(tiles): sh.paste(t, ((i % cols) * 310, (i // cols) * 345))
+        sh.save(OUT / f"{tag}.jpg", quality=78)
+    print("consulta", q["q"], "->", len(tiles), flush=True)
+json.dump(allc, open(OUT / "cand.json", "w"), ensure_ascii=False, indent=1)
