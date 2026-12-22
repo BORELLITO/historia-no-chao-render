@@ -27,7 +27,11 @@ def aic(q, n):
         th = a.get("thumbnail") or {}
         yield {"src": "aic", "id": str(a["id"]), "title": a.get("title"), "artist": (a.get("artist_display") or "").split("\n")[0][:60], "date": a.get("date_display"), "lic": "CC0 (public domain)", "thumb": f"https://www.artic.edu/iiif/2/{a['image_id']}/full/400,/0/default.jpg", "full": f"https://www.artic.edu/iiif/2/{a['image_id']}/full/1686,/0/default.jpg", "w": th.get("width"), "h": th.get("height")}
 def commons(q, n):
-    j = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrsearch": q, "gsrlimit": n, "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 400, "iiextmetadatafilter": "LicenseShortName|Artist"}))
+    for _k in range(7):
+        j = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrsearch": q, "gsrlimit": n, "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 400, "iiextmetadatafilter": "LicenseShortName|Artist"}))
+        if not (j and "error" in j): break
+        print("DEBUG commons erro, retry", _k, str(j)[:100], flush=True); time.sleep(12 * (_k + 1))
+    time.sleep(3)
     pgs = ((j or {}).get("query", {}).get("pages", {})); print("DEBUG commons", repr(q), "paginas", len(pgs), "resp_keys", list((j or {}).keys()), str(j)[:200] if not pgs else "", flush=True)
     from collections import Counter
     print("DEBUG lic", dict(Counter((((p.get("imageinfo") or [{}])[0].get("extmetadata") or {}).get("LicenseShortName") or {}).get("value", "?") + "|" + str((p.get("imageinfo") or [{}])[0].get("mime")) for p in pgs.values())), flush=True)
