@@ -226,6 +226,7 @@ class Prep:
             if ry:
                 hi2 = np.clip(cv2.cvtColor(np.ascontiguousarray(a, dtype=np.float32), GRAY) - 0.78, 0, 1).astype(np.float32); ys, xs = np.nonzero(hi2[::4, ::4] > 0.05)
                 if len(xs) > 50: a = a + rays(cv2.GaussianBlur(hi2, (0, 0), 6 * k), float(xs.mean() * 4), float(ys.mean() * 4))[..., None] * ry * WARMC
+            a = a * np.float32(fx.get("dim", 1.0))
             s.imgs.append(Image.fromarray((np.clip(a, 0, 1) * 255 + 0.5).astype(np.uint8)))
         s.dm = Image.fromarray(dm, mode="F"); s.sec = round(time.time() - t, 1); print(f"prep {sh['src']} em {s.sec}s", flush=True)
 shots = cfg["shots"]

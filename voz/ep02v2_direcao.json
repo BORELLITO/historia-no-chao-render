@@ -294,8 +294,31 @@
      "sat": 0.8,
      "warm": 0.6,
      "contrast": 1.1
-    }
+    },
+    "dim": 0.42
    }
+  },
+  "SCHNORR-092": {
+   "box": [
+    0.0,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "foco": [
+    0.5,
+    0.55
+   ],
+   "mov": "push",
+   "wf": [
+    0.98,
+    0.78
+   ],
+   "sepia": true,
+   "cred": [
+    "Julius Schnorr von Carolsfeld",
+    "Die Bibel in Bildern, 1860 · domínio público"
+   ]
   }
  },
  "cenas": {
@@ -419,7 +442,7 @@
   ],
   "2": [
    {
-    "obra": "CLE-DAVI-ESCULT",
+    "obra": "SCHNORR-092",
     "ate": 2,
     "in": "dissolve"
    },
@@ -497,20 +520,20 @@
       "t": "1 Samuel 17",
       "at": "dois",
       "dur": 6,
-      "size": 64,
+      "size": 78,
       "font": "serif",
-      "x": 0.24,
-      "y": 0.3,
+      "x": 0.27,
+      "y": 0.46,
       "c": "gold"
      },
      {
       "t": "2 Samuel 21",
       "at": "textos",
       "dur": 5,
-      "size": 64,
+      "size": 78,
       "font": "serif",
-      "x": 0.76,
-      "y": 0.3,
+      "x": 0.73,
+      "y": 0.46,
       "c": "gold"
      }
     ]
