@@ -28,9 +28,13 @@ def aic(q, n):
         yield {"src": "aic", "id": str(a["id"]), "title": a.get("title"), "artist": (a.get("artist_display") or "").split("\n")[0][:60], "date": a.get("date_display"), "lic": "CC0 (public domain)", "thumb": f"https://www.artic.edu/iiif/2/{a['image_id']}/full/400,/0/default.jpg", "full": f"https://www.artic.edu/iiif/2/{a['image_id']}/full/1686,/0/default.jpg", "w": th.get("width"), "h": th.get("height")}
 def commons(q, n):
     j = get("https://commons.wikimedia.org/w/api.php?" + urllib.parse.urlencode({"action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrsearch": q, "gsrlimit": n, "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 400, "iiextmetadatafilter": "LicenseShortName|Artist"}))
-    for p in sorted(((j or {}).get("query", {}).get("pages", {})).values(), key=lambda x: x.get("index", 0)):
+    pgs = ((j or {}).get("query", {}).get("pages", {})); print("DEBUG commons", repr(q), "paginas", len(pgs), "resp_keys", list((j or {}).keys()), str(j)[:200] if not pgs else "", flush=True)
+    from collections import Counter
+    print("DEBUG lic", dict(Counter((((p.get("imageinfo") or [{}])[0].get("extmetadata") or {}).get("LicenseShortName") or {}).get("value", "?") + "|" + str((p.get("imageinfo") or [{}])[0].get("mime")) for p in pgs.values())), flush=True)
+    for p in sorted(pgs.values(), key=lambda x: x.get("index", 0)):
         ii = (p.get("imageinfo") or [{}])[0]; lic = ii.get("extmetadata", {}).get("LicenseShortName", {}).get("value", "")
-        if not (lic.startswith("CC0") or lic.lower().startswith("public domain")) or not str(ii.get("mime", "")).startswith("image/jpeg"): continue
+        ll = lic.lower()
+        if not (ll.startswith("cc0") or ll.startswith("public domain") or ll.startswith("pd") or ll.startswith("cc-zero") or "public domain" in ll) or not str(ii.get("mime", "")).startswith("image/jpeg"): continue
         yield {"src": "commons", "id": p["title"].replace("File:", ""), "title": p["title"].replace("File:", "")[:80], "artist": re.sub("<[^>]+>", "", ii.get("extmetadata", {}).get("Artist", {}).get("value", ""))[:40], "date": "", "lic": lic, "thumb": ii.get("thumburl"), "full": ii.get("url"), "w": ii.get("width"), "h": ii.get("height")}
 def wellcome(q, n):
     j = get("https://api.wellcomecollection.org/catalogue/v2/images?" + urllib.parse.urlencode({"query": q, "pageSize": n, "locations.license": "pdm,cc-0"}))
