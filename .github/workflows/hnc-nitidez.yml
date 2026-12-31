@@ -1,0 +1,25 @@
+name: HNC nitidez de obra pequena (gratuito, publico)
+# Amplia 4x obra de dominio publico de baixa resolucao com Real-ESRGAN (BSD-3), em CPU. Entrada: run/nitidez.json. Grava so no ramo orfao ep02-nitidez. NAO publica.
+on:
+  push:
+    branches: ["main"]
+    paths: ["run/nitidez.json"]
+permissions:
+  contents: write
+jobs:
+  amplia:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: |
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu
+          pip install -q spandrel opencv-python-headless numpy
+          curl -sSfL -o /tmp/m.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.1.0/RealESRGAN_x4plus.pth
+          git fetch -q --depth 1 origin ep02-obras; mkdir -p /tmp/in /tmp/out
+          python3 voz/nitidez.py
+          git config user.name vnc-bot; git config user.email vnc-bot@users.noreply.github.com
+          git checkout -q --orphan ep02-nitidez; git rm -rfq .; mkdir nitidez; cp /tmp/out/* nitidez/; git add -f nitidez; git commit -qm "obras ampliadas (teste)"; git push -qf origin ep02-nitidez
