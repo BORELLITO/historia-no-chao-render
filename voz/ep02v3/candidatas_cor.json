@@ -1,394 +1,168 @@
 [
 {
-"fonte": "busca",
-"ref": "David the Shepherd Elizabeth Jane Gardner",
-"min_px": 800000,
-"pos": 0,
+"fonte": "commons",
+"ref": "David the Shepherd, Elizabeth Jane Gardner.jpg",
 "cena": "A",
-"titulo": "David the Shepherd Elizabeth Jane Gardner"
+"titulo": "Gardner"
 },
 {
 "fonte": "busca",
-"ref": "Schindler David Goliath",
-"min_px": 600000,
+"ref": "Castagno David shield National Gallery Washington",
+"min_px": 500000,
 "pos": 0,
 "cena": "A",
-"titulo": "Schindler David Goliath"
+"titulo": "Castagno David shield National Gallery Washington"
 },
 {
 "fonte": "busca",
-"ref": "Schindler David Goliath",
-"min_px": 600000,
+"ref": "Castagno David shield National Gallery Washington",
+"min_px": 500000,
 "pos": 1,
 "cena": "A",
-"titulo": "Schindler David Goliath"
+"titulo": "Castagno David shield National Gallery Washington"
 },
 {
 "fonte": "busca",
-"ref": "Castagno Youthful David",
-"min_px": 600000,
+"ref": "Youthful David Castagno",
+"min_px": 500000,
 "pos": 0,
 "cena": "A",
-"titulo": "Castagno Youthful David"
+"titulo": "Youthful David Castagno"
 },
 {
 "fonte": "busca",
-"ref": "Repin David Goliath",
-"min_px": 400000,
-"pos": 0,
-"cena": "A",
-"titulo": "Repin David Goliath"
-},
-{
-"fonte": "busca",
-"ref": "Dyce David wilderness",
-"min_px": 400000,
-"pos": 0,
-"cena": "A",
-"titulo": "Dyce David wilderness"
-},
-{
-"fonte": "busca",
-"ref": "Rembrandt Saul David",
-"min_px": 2000000,
-"pos": 0,
-"cena": "A",
-"titulo": "Rembrandt Saul David"
-},
-{
-"fonte": "busca",
-"ref": "Josephson David Saul",
-"min_px": 800000,
-"pos": 0,
-"cena": "A",
-"titulo": "Josephson David Saul"
-},
-{
-"fonte": "busca",
-"ref": "Forabosco David",
-"min_px": 800000,
-"pos": 0,
-"cena": "A",
-"titulo": "Forabosco David"
-},
-{
-"fonte": "busca",
-"ref": "Tintoretto Young Man as David",
-"min_px": 800000,
-"pos": 0,
-"cena": "A",
-"titulo": "Tintoretto Young Man as David"
-},
-{
-"fonte": "busca",
-"ref": "David Goliath painting",
-"min_px": 2000000,
-"pos": 0,
-"cena": "A",
-"titulo": "David Goliath painting"
-},
-{
-"fonte": "busca",
-"ref": "David Goliath painting",
-"min_px": 2000000,
+"ref": "Youthful David Castagno",
+"min_px": 500000,
 "pos": 1,
 "cena": "A",
-"titulo": "David Goliath painting"
+"titulo": "Youthful David Castagno"
 },
 {
 "fonte": "busca",
-"ref": "David Goliath painting",
-"min_px": 2000000,
-"pos": 2,
-"cena": "A",
-"titulo": "David Goliath painting"
-},
-{
-"fonte": "busca",
-"ref": "David Goliath painting",
-"min_px": 2000000,
-"pos": 3,
-"cena": "A",
-"titulo": "David Goliath painting"
-},
-{
-"fonte": "busca",
-"ref": "David Goliath painting",
-"min_px": 2000000,
-"pos": 4,
-"cena": "A",
-"titulo": "David Goliath painting"
-},
-{
-"fonte": "busca",
-"ref": "David Goliath painting",
-"min_px": 2000000,
-"pos": 5,
-"cena": "A",
-"titulo": "David Goliath painting"
-},
-{
-"fonte": "busca",
-"ref": "David Goliath painting",
-"min_px": 2000000,
-"pos": 6,
-"cena": "A",
-"titulo": "David Goliath painting"
-},
-{
-"fonte": "busca",
-"ref": "David Goliath painting",
-"min_px": 2000000,
-"pos": 7,
-"cena": "A",
-"titulo": "David Goliath painting"
-},
-{
-"fonte": "busca",
-"ref": "David Goliath painting",
-"min_px": 2000000,
-"pos": 8,
-"cena": "A",
-"titulo": "David Goliath painting"
-},
-{
-"fonte": "busca",
-"ref": "David et Goliath peinture",
-"min_px": 1000000,
+"ref": "Repin David",
+"min_px": 500000,
 "pos": 0,
 "cena": "A",
-"titulo": "David et Goliath peinture"
+"titulo": "Repin David"
 },
 {
 "fonte": "busca",
-"ref": "David et Goliath peinture",
-"min_px": 1000000,
+"ref": "Repin David",
+"min_px": 500000,
 "pos": 1,
 "cena": "A",
-"titulo": "David et Goliath peinture"
+"titulo": "Repin David"
 },
 {
 "fonte": "busca",
-"ref": "David et Goliath peinture",
-"min_px": 1000000,
-"pos": 2,
-"cena": "A",
-"titulo": "David et Goliath peinture"
-},
-{
-"fonte": "busca",
-"ref": "Davide e Golia dipinto",
-"min_px": 1000000,
+"ref": "Dyce David",
+"min_px": 500000,
 "pos": 0,
 "cena": "A",
-"titulo": "Davide e Golia dipinto"
+"titulo": "Dyce David"
 },
 {
 "fonte": "busca",
-"ref": "Davide e Golia dipinto",
-"min_px": 1000000,
+"ref": "Dyce David",
+"min_px": 500000,
 "pos": 1,
 "cena": "A",
-"titulo": "Davide e Golia dipinto"
+"titulo": "Dyce David"
 },
 {
 "fonte": "busca",
-"ref": "Davide e Golia dipinto",
-"min_px": 1000000,
-"pos": 2,
-"cena": "A",
-"titulo": "Davide e Golia dipinto"
-},
-{
-"fonte": "busca",
-"ref": "Goliath armour painting giant",
-"min_px": 1000000,
+"ref": "sling David Goliath stone painting",
+"min_px": 500000,
 "pos": 0,
 "cena": "A",
-"titulo": "Goliath armour painting giant"
+"titulo": "sling David Goliath stone painting"
 },
 {
 "fonte": "busca",
-"ref": "Goliath armour painting giant",
-"min_px": 1000000,
+"ref": "sling David Goliath stone painting",
+"min_px": 500000,
 "pos": 1,
 "cena": "A",
-"titulo": "Goliath armour painting giant"
+"titulo": "sling David Goliath stone painting"
 },
 {
 "fonte": "busca",
-"ref": "shepherd flock evening painting",
-"min_px": 3000000,
+"ref": "Michelangelo David Goliath Sistine",
+"min_px": 500000,
 "pos": 0,
 "cena": "A",
-"titulo": "shepherd flock evening painting"
+"titulo": "Michelangelo David Goliath Sistine"
 },
 {
 "fonte": "busca",
-"ref": "shepherd flock evening painting",
-"min_px": 3000000,
+"ref": "Michelangelo David Goliath Sistine",
+"min_px": 500000,
 "pos": 1,
 "cena": "A",
-"titulo": "shepherd flock evening painting"
+"titulo": "Michelangelo David Goliath Sistine"
 },
 {
 "fonte": "busca",
-"ref": "shepherd flock evening painting",
-"min_px": 3000000,
-"pos": 2,
-"cena": "A",
-"titulo": "shepherd flock evening painting"
-},
-{
-"fonte": "busca",
-"ref": "shepherd flock evening painting",
-"min_px": 3000000,
-"pos": 3,
-"cena": "A",
-"titulo": "shepherd flock evening painting"
-},
-{
-"fonte": "busca",
-"ref": "shepherd boy painting",
-"min_px": 3000000,
+"ref": "Sistine Chapel David and Goliath pendentive",
+"min_px": 500000,
 "pos": 0,
 "cena": "A",
-"titulo": "shepherd boy painting"
+"titulo": "Sistine Chapel David and Goliath pendentive"
 },
 {
 "fonte": "busca",
-"ref": "shepherd boy painting",
-"min_px": 3000000,
+"ref": "Sistine Chapel David and Goliath pendentive",
+"min_px": 500000,
 "pos": 1,
 "cena": "A",
-"titulo": "shepherd boy painting"
+"titulo": "Sistine Chapel David and Goliath pendentive"
 },
 {
 "fonte": "busca",
-"ref": "shepherd boy painting",
-"min_px": 3000000,
-"pos": 2,
-"cena": "A",
-"titulo": "shepherd boy painting"
-},
-{
-"fonte": "busca",
-"ref": "biblical army battle painting Israelites Philistines",
-"min_px": 2000000,
+"ref": "Goliath giant painting 19th century",
+"min_px": 500000,
 "pos": 0,
 "cena": "A",
-"titulo": "biblical army battle painting Israelites Philistines"
+"titulo": "Goliath giant painting 19th century"
 },
 {
 "fonte": "busca",
-"ref": "biblical army battle painting Israelites Philistines",
-"min_px": 2000000,
+"ref": "Goliath giant painting 19th century",
+"min_px": 500000,
 "pos": 1,
 "cena": "A",
-"titulo": "biblical army battle painting Israelites Philistines"
+"titulo": "Goliath giant painting 19th century"
 },
 {
 "fonte": "busca",
-"ref": "biblical army battle painting Israelites Philistines",
-"min_px": 2000000,
-"pos": 2,
-"cena": "A",
-"titulo": "biblical army battle painting Israelites Philistines"
-},
-{
-"fonte": "busca",
-"ref": "Tissot Old Testament army Israel",
-"min_px": 400000,
+"ref": "Saul army valley painting",
+"min_px": 500000,
 "pos": 0,
 "cena": "A",
-"titulo": "Tissot Old Testament army Israel"
+"titulo": "Saul army valley painting"
 },
 {
 "fonte": "busca",
-"ref": "Tissot Old Testament army Israel",
-"min_px": 400000,
+"ref": "Saul army valley painting",
+"min_px": 500000,
 "pos": 1,
 "cena": "A",
-"titulo": "Tissot Old Testament army Israel"
+"titulo": "Saul army valley painting"
 },
 {
 "fonte": "busca",
-"ref": "Tissot Old Testament army Israel",
-"min_px": 400000,
-"pos": 2,
-"cena": "A",
-"titulo": "Tissot Old Testament army Israel"
-},
-{
-"fonte": "busca",
-"ref": "Bronze Corinthian helmet",
-"min_px": 3000000,
+"ref": "Osmar Schindler",
+"min_px": 500000,
 "pos": 0,
 "cena": "A",
-"titulo": "Bronze Corinthian helmet"
+"titulo": "Osmar Schindler"
 },
 {
 "fonte": "busca",
-"ref": "Bronze Corinthian helmet",
-"min_px": 3000000,
+"ref": "Osmar Schindler",
+"min_px": 500000,
 "pos": 1,
 "cena": "A",
-"titulo": "Bronze Corinthian helmet"
-},
-{
-"fonte": "busca",
-"ref": "Bronze Corinthian helmet",
-"min_px": 3000000,
-"pos": 2,
-"cena": "A",
-"titulo": "Bronze Corinthian helmet"
-},
-{
-"fonte": "busca",
-"ref": "ancient bronze spearhead",
-"min_px": 2000000,
-"pos": 0,
-"cena": "A",
-"titulo": "ancient bronze spearhead"
-},
-{
-"fonte": "busca",
-"ref": "ancient bronze spearhead",
-"min_px": 2000000,
-"pos": 1,
-"cena": "A",
-"titulo": "ancient bronze spearhead"
-},
-{
-"fonte": "busca",
-"ref": "Valley of Elah",
-"min_px": 2000000,
-"pos": 0,
-"cena": "A",
-"titulo": "Valley of Elah"
-},
-{
-"fonte": "busca",
-"ref": "Valley of Elah",
-"min_px": 2000000,
-"pos": 1,
-"cena": "A",
-"titulo": "Valley of Elah"
-},
-{
-"fonte": "busca",
-"ref": "Valley of Elah",
-"min_px": 2000000,
-"pos": 2,
-"cena": "A",
-"titulo": "Valley of Elah"
-},
-{
-"fonte": "busca",
-"ref": "Valley of Elah",
-"min_px": 2000000,
-"pos": 3,
-"cena": "A",
-"titulo": "Valley of Elah"
+"titulo": "Osmar Schindler"
 }
 ]
