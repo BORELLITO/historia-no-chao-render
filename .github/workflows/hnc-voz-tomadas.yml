@@ -1,0 +1,54 @@
+name: HNC voz aberta em tomadas (gratuita, publico)
+# Entrada: run/voz_tomadas.json {"roteiro":"voz/ep02v3/abertura.json","ramo":"voz-ep02v3-abertura","nonce":""}. Chatterbox em CPU, sem chave, sem cota, sem gasto. Grava so no ramo orfao indicado. NAO publica.
+on:
+  push:
+    branches: ["main"]
+    paths: ["run/voz_tomadas.json"]
+permissions:
+  contents: write
+concurrency:
+  group: hnc-voz-tomadas
+  cancel-in-progress: false
+jobs:
+  tomadas:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {r: A, ex: "0.45", cfg: "0.30"}
+          - {r: B, ex: "0.60", cfg: "0.30"}
+          - {r: C, ex: "0.75", cfg: "0.25"}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Referencia aprovada e modelo
+        run: |
+          git fetch -q --depth 1 https://github.com/BORELLITO/verbo-no-chao-privado gemini-teste && git show FETCH_HEAD:out/ref_cronista.wav > /tmp/ref.wav
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts faster-whisper soundfile
+      - run: python3 voz/narrar_tomadas.py "$(python3 -c "import json;print(json.load(open('run/voz_tomadas.json'))['roteiro'])")" /tmp/ref.wav saida ${{ matrix.ex }} ${{ matrix.cfg }} ${{ matrix.r }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: voz-${{ matrix.r }}
+          path: saida
+          retention-days: 7
+  grava:
+    needs: tomadas
+    if: always()
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: voz-*
+          merge-multiple: true
+          path: /tmp/tomadas
+      - run: |
+          ls /tmp/tomadas/*.wav
+          R=$(python3 -c "import json,re;r=json.load(open('run/voz_tomadas.json'))['ramo'];assert re.fullmatch(r'voz-[a-z0-9-]+',r);print(r)")
+          git config user.name vnc-bot; git config user.email vnc-bot@users.noreply.github.com
+          git checkout -q --orphan "$R"; git rm -rfq .; mkdir tomadas; cp /tmp/tomadas/* tomadas/; git add -f tomadas; git commit -qm "tomadas de voz (nao aprovadas)"; git push -qf origin "$R"
