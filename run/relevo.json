@@ -1,0 +1,61 @@
+{
+ "obras": [
+  {
+   "nome": "SCHINDLER",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Osmar_Schindler_-_David_und_Goliath.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "titulo": "File:Osmar Schindler - David und Goliath.jpg",
+   "licenca": "Public domain | pd",
+   "amplia": 1
+  },
+  {
+   "nome": "GOYA",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/The_Giant_by_Goya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "titulo": "File:The Giant by Goya.jpg",
+   "licenca": "Public domain | pd",
+   "amplia": 1
+  },
+  {
+   "nome": "MICHELANGELO",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Michelangelo%2C_David_and_Goliath_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "titulo": "File:Michelangelo, David and Goliath 02.jpg",
+   "licenca": "Public domain | pd",
+   "amplia": 1
+  },
+  {
+   "nome": "TANZIO",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Tanzio_da_varallo%2C_davide_con_la_testa_di_golia%2C_1625_circa_%28pinacoteca_civica_di_varallo%29_04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "titulo": "File:Tanzio da varallo, davide con la testa di golia, 1625 circa (pinacoteca civica di varallo) 04.JPG",
+   "licenca": "CC BY 3.0 | cc-by-3.0",
+   "amplia": 0
+  },
+  {
+   "nome": "GARDNER",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/David_the_Shepherd%2C_Elizabeth_Jane_Gardner.jpg/3840px-David_the_Shepherd%2C_Elizabeth_Jane_Gardner.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "titulo": "File:David the Shepherd, Elizabeth Jane Gardner.jpg",
+   "licenca": "Public domain | pd",
+   "amplia": 0
+  },
+  {
+   "nome": "ELMO-MET",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Bronze_helmet_of_Corinthian_type_MET_GR1042.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "titulo": "File:Bronze helmet of Corinthian type MET GR1042.jpg",
+   "licenca": "CC0 | cc0",
+   "amplia": 0
+  },
+  {
+   "nome": "FUGEL",
+   "ramo": "origin/ep02-nitidez:nitidez/FUGEL.jpg",
+   "amplia": 0,
+   "titulo": "Fugel, David gegen Goliath",
+   "licenca": "Public domain"
+  },
+  {
+   "nome": "ELMO-CLE",
+   "ramo": "origin/ep02-obras:CLE-CORINTIO.jpg",
+   "amplia": 0,
+   "titulo": "Corinthian helmet, Cleveland",
+   "licenca": "CC0"
+  }
+ ],
+ "nonce": "1"
+}
